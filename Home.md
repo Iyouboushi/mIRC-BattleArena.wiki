@@ -7,7 +7,7 @@ This Wiki is written for version 3.2 beta 120816 of the bot.
 ### Player's Guide
 ***
 ==== Getting Started ====  
-[[overview|Overview]] (i.e. WHAT IS BATTLE ARENA?)  
+[[Overview|overview]] (i.e. WHAT IS BATTLE ARENA?)  
 [[startingOut|Starting Out And Character Commands]] (i.e. how do I join and what do I do?)  
   
 ==== Shopping and Special NPC Info ====  
