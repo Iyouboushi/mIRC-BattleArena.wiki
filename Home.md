@@ -4,11 +4,6 @@ Hello and welcome! If you're reading this then you're probably interested in the
   
 This Wiki is written for version 3.2 beta 120816 of the bot.  
 ***
-====== DOWNLOAD LINKS ======  
-[Iyouboushi.com](http://iyouboushi.com/projects/programs/mirc-scripts/battle-arena/)  
-[GitHub](https://github.com/Iyouboushi/mIRC-BattleArena/)  
-[Hawkee.com](http://hawkee.com/scripts/28634301/) Note: Currently seems to only be a blank page for some reason.  
-***
 ### Player's Guide
 ***
 ==== Getting Started ====  
@@ -89,7 +84,4 @@ This Wiki is written for version 3.2 beta 120816 of the bot.
 [[battlefieldsdat|Battlefields.dat]]  
 [[lstfiles|.lst Files]]  
 [[newchar|Detailed Look at new_chr.char]]  
-[[versions|Bot Versions]]  
-  
-====== #BattleArena on Esper.net ======  
-[Scoreboard](http://andriocelos.ml/irc/battlearena/scoreboard/)
+[[versions|Bot Versions]]
