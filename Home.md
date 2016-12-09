@@ -8,79 +8,79 @@ This Wiki is written for version 3.2 beta 120816 of the bot.
 ***
 ==== Getting Started ====  
 [[Overview|overview]] (i.e. WHAT IS BATTLE ARENA?)  
-[[startingOut|Starting Out And Character Commands]] (i.e. how do I join and what do I do?)  
+[[Starting Out And Character Commands|starting-out]] (i.e. how do I join and what do I do?)  
   
 ==== Shopping and Special NPC Info ====  
-[[theShop|The Shop]]  
-[[potioneffectshop|Potion Effects Shop]]  
-[[specialnpcs|Special NPCs]]  
-[[trustNPCs|Trust NPCs]]  
+[[The Shop|the-shop]]  
+[[Potion Effects Shop|potion-effects-shop]]  
+[[Special NPCs|special-npcs]]  
+[[Trust NPCs|trust-npcs]]  
   
 ==== Battle Info ====  
-[[battleCommands|Battle Info & Commands]]  
-[[statuseffects|Status Effects]]  
-[[elementalstrengths|Elemental Strength and Weakness]]  
-[[portalbattles|Portal Battle Item List]]  
-[[renkeiSystem|Renkei System]]  
-[[battlefields|Battlefields]]  
-[[dungeons|Dungeons]]  
-[[dragonhunts|Dragon Hunting]]  
+[[Battle Info & Commands|battle-commands]]  
+[[Status Effects|status-effects]]  
+[[Elemental Strength and Weakness|elemental-strengths]]  
+[[Portal Battle Item List|portal-battles]]  
+[[Renkei System|renkei-system]]  
+[[Battlefields|battlefields]]  
+[[Dungeons|dungeons]]  
+[[Dragon Hunting|dragon-hunts]]  
   
 ==== Player Inventory Items ====  
-[[weapons|Weapons]]  
-[[armor|Armor]]  
-[[shields|Shields]]  
-[[itemlist|Item List]]  
-[[accessories|Accessories]]  
+[[Weapons|weapons]]  
+[[Armor|armor]]  
+[[Shields|shields]]  
+[[Item List|item-list]]  
+[[Accessories|accessories]]  
   
 ==== Player Enhancements ====  
-[[skills|Skills]]  
-[[augments|Augments]]  
-[[ignitions|Ignitions]]  
-[[mechs|Mechs]]  
+[[Skills|skills]]  
+[[Augments|augments]]  
+[[Ignitions|gnitions]]  
+[[Mechs|mechs]]  
   
 ==== Crafting & Chests ====  
-[[crafting|Crafting And Recipes]]  
-[[treasurechests|Treasure Chests]]  
+[[Crafting And Recipes|crafting]]  
+[[Treasure Chests|treasure-chests]]  
   
 ==== Style Info ====  
-[[stylepoints|Style Points]]  
-[[playerStyles|Player Styles]]  
+[[Style Points|style-points]]  
+[[Player Styles|player-styles]]  
   
 ====  Auction House & Garden Info ====  
-[[auctionHouse|Auction House]]  
-[[garden|Allied Forces HQ Garden]]  
+[[Auction House|auction-house]]  
+[[Allied Forces HQ Garden|the-garden]]  
   
 ==== Lists ====  
-[[bossList|Boss List]]  
-[[npcList|NPC List]]  
-[[achievements|Achievements]]  
+[[Boss List|boss-list]]  
+[[NPC List|npc-list]]  
+[[Achievements|achievements]]  
   
 ==== Other Game Modes & Info ====  
-[[aibattles|AI vs AI Battles And Betting]]  
-[[miscinfo|Misc Info]]  
+[[AI vs AI Battles And Betting|ai-battles]]  
+[[Misc Info|misc-info]]  
   
 ====== Admin Guides ======  
-[[botadmincmnds|Bot Admin Commands]]  
-[[newweapons|Creating New Weapons]]  
-[[newtechs|Creating New Techniques]]  
-[[newmons|Creating New Monsters]]  
-[[newnpcs|Creating New NPCs]]  
-[[newbosses|Creating New Bosses]]  
+[[Bot Admin Commands|bot-admin-cmnds]]  
+[[Creating New Weapons|new-weapons]]  
+[[Creating New Techniques|new-techs]]  
+[[Creating New Monsters|new-mons]]  
+[[Creating New NPCs|new-npcs]]  
+[[Creating New Bosses|new-bosses]]  
   
 ====== Templates ======  
-[[weaponflags|Weapon Template and Flags]]  
-[[techflags|Technique Template and Flags]]  
-[[montemplate|Monster Template and Flags]]  
-[[npctemplate|NPC Template and Flags]]  
-[[bosstemplate|Boss Template and Flags]]  
+[[Weapon Template and Flags|weapon-flags]]  
+[[Technique Template and Flags|tech-flags]]  
+[[Monster Template and Flags|mon-template]]  
+[[NPC Template and Flags|npc-template]]  
+[[Boss Template and Flags|boss-template]]  
   
 ====== Technical Information ======  
-[[systemdat|System.dat]]  
-[[battlestatsdat|Battlestats.dat]]  
-[[shopnpcsdat|Shopnpcs.dat]]  
-[[gardendat|Garden.dat]]  
-[[battlefieldsdat|Battlefields.dat]]  
-[[lstfiles|.lst Files]]  
-[[newchar|Detailed Look at new_chr.char]]  
-[[versions|Bot Versions]]
+[[System.dat|system-dat]]  
+[[Battlestats.dat|battle-stats-dat]]  
+[[Shopnpcs.dat|shop-npcs-dat]]  
+[[Garden.dat|garden-dat]]  
+[[Battlefields.dat|battlefields-dat]]  
+[[.lst Files|lst-files]]  
+[[Detailed Look at new_chr.char|new-char]]  
+[[Bot Versions|versions]]
