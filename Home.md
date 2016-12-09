@@ -52,7 +52,6 @@ This Wiki is written for version 3.2 beta 120816 of the bot.
 [[garden|Allied Forces HQ Garden]]  
   
 ==== Lists ====  
-[[monsterList|Monster List]]  
 [[bossList|Boss List]]  
 [[npcList|NPC List]]  
 [[achievements|Achievements]]  
