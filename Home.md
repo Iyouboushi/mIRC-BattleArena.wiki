@@ -1,6 +1,6 @@
 Just a note: There will probably be a ton of BROKEN links until all of the pages are up.  
 ***
-Hello and welcome! If you're reading this then you're probably interested in the Battle Arena bot that's currently in development and is being tested in #BattleArena on Esper.net. You may have noticed that there is a !help command built into the bot, but this wiki is being created so that everyone will have an idea of what to do and how to do the various commands that are within the bot explained in better detail.  
+Hello and welcome! If you're reading this then you're probably interested in the Battle Arena bot that's currently in development and is being tested in #BattleArena on Esper.net. You may have noticed that there is a !help command built into the bot, but this wiki is being created so that everyone will have an idea of what to do and how to do the various commands that are within the bot explained in better detail. That said, the wiki here won't have as much detail as the full wiki.  
   
 This Wiki is written for version 3.2 beta 120816 of the bot.  
 ***
@@ -20,7 +20,6 @@ This Wiki is written for version 3.2 beta 120816 of the bot.
 [[Battle Info & Commands|battle-commands]]  
 [[Status Effects|status-effects]]  
 [[Elemental Strength and Weakness|elemental-strengths]]  
-[[Portal Battle Item List|portal-battles]]  
 [[Renkei System|renkei-system]]  
 [[Battlefields|battlefields]]  
 [[Dungeons|dungeons]]  
@@ -30,17 +29,16 @@ This Wiki is written for version 3.2 beta 120816 of the bot.
 [[Weapons|weapons]]  
 [[Armor|armor]]  
 [[Shields|shields]]  
-[[Item List|item-list]]  
 [[Accessories|accessories]]  
   
 ==== Player Enhancements ====  
 [[Skills|skills]]  
 [[Augments|augments]]  
-[[Ignitions|gnitions]]  
+[[Ignitions|ignitions]]  
 [[Mechs|mechs]]  
   
 ==== Crafting & Chests ====  
-[[Crafting And Recipes|crafting]]  
+[[Crafting Info|crafting]]  
 [[Treasure Chests|treasure-chests]]  
   
 ==== Style Info ====  
@@ -52,8 +50,10 @@ This Wiki is written for version 3.2 beta 120816 of the bot.
 [[Allied Forces HQ Garden|the-garden]]  
   
 ==== Lists ====  
-[[Boss List|boss-list]]  
-[[NPC List|npc-list]]  
+[[Recipes|recipes]]  
+[[Weapons list|list-of-weapons]]  
+[[Portal Battle Item List|portal-battles]]  
+[[Trust NPC List|trust-npc-list]]  
 [[Achievements|achievements]]  
   
 ==== Other Game Modes & Info ====  
