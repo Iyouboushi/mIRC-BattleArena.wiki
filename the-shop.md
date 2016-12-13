@@ -13,61 +13,65 @@ The bot will message you with something like this:
 [what to buy] Remember to remove the brackets from the command when using it.  
 [BattleArena] Your current shop level is ###  
   
-The “shop level” is basically the current level of the player. Every time you purchase something that isn't a new weapon or an item, your “shop level” will increase. Shop level affects the price of everything except those two things that I mentioned. In other words, you need to plan out your character carefully or you will find yourself out of red orbs or the price of something you really want being slightly more than you can afford.
-***
-Shop Lists
-***
-Here's how you get a list of available things to buy within the shop:  
-!shop list items - Gives a list of available items for purchase  
-!shop list techs - Gives a list of techniques for the currently equipped weapon  
-!shop list skills - Gives a list of all skills available for purchase  
-!shop list skills active - Gives a list of all active skills available for purchase  
-!shop list skills passive - Gives a list of all passive skills available for purchase  
-!shop list skills resists - Gives a list of all resist skills available for purchase  
-!shop list skills killertraits - Gives a list of all killer traits available for purchase  
-!shop list stats - Gives a list of stat upgrades  
-!shop list weapons - Gives a list of all weapons available for purchase  
-!shop list shields - Gives a list of all shields available for purchase  
-!shop list styles - Gives a list of all styles available for purchase  
-!shop list orbs - Tells you the exchange rate of black orbs to red orbs  
-!shop list ignitions - Gives a list of all ignitions available for purchase  
-!shop list portal - Gives a list of all portal battlefield items for purchase  
-!shop list misc - Gives a list of all misc/crafting items for purchase  
-!shop list gems - Gives a list of all gems available for purchase  
-!shop list alchemy - Gives a list of all crafting items available for purchase  
-!shop list enhancements - Gives a list of what you can exchange enhancing points for  
-!shop list trusts - Gives a list of the NPC Trust Items you can exchange login points for  
-!shop list potioneffects - Gives a list of purchasable potion effects if Syrup the Potion Witch is at the HQ  
-!shop list tradingcards - Gives a list of trading cards available for purchase if the Cardian NPC is at the HQ  
-!shop list dungeonkeys - Gives a list of dungeon keys available for purchase  
-!shop list Halloween - Gives a list of items in the Halloween Shop (only in October)  
-!voucher list - Shows a list of items purchasable with vouchers (obtained in portals)  
+The “shop level” is basically the current level of the player. Every time you purchase something that isn't a new weapon or an item, your “shop level” will increase. Shop level affects the price of everything except those two things that I mentioned. In other words, you need to plan out your character carefully or you will find yourself out of red orbs or the price of something you really want being slightly more than you can afford.  
+  
+**Shop Lists**  
+Here's how you get a list of available things to buy within the shop:
+  
+| Command | Information |  
+|:------- |:----------- |  
+| !shop list items | Gives a list of available items for purchase |  
+| !shop list techs | Gives a list of techniques for the currently equipped weapon |  
+| !shop list skills | Gives a list of all skills available for purchase |  
+| !shop list skills active | Gives a list of all active skills available for purchase |  
+| !shop list skills passive | Gives a list of all passive skills available for purchase |  
+| !shop list skills resists | Gives a list of all resist skills available for purchase |  
+| !shop list skills killertraits | Gives a list of all killer traits available for purchase |  
+| !shop list stats | Gives a list of stat upgrades |  
+| !shop list weapons | Gives a list of all weapons available for purchase |  
+| !shop list shields | Gives a list of all shields available for purchase |  
+| !shop list styles | Gives a list of all styles available for purchase |  
+| !shop list orbs | Tells you the exchange rate of black orbs to red orbs |  
+| !shop list ignitions | Gives a list of all ignitions available for purchase |  
+| !shop list portal | Gives a list of all portal battlefield items for purchase |  
+| !shop list misc | Gives a list of all misc/crafting items for purchase |  
+| !shop list gems | Gives a list of all gems available for purchase |  
+| !shop list alchemy | Gives a list of all crafting items available for purchase |  
+| !shop list enhancements | Gives a list of what you can exchange enhancing points for |  
+| !shop list trusts | Gives a list of the NPC Trust Items you can exchange login points for |  
+| !shop list potioneffects | Gives a list of purchasable potion effects if Syrup the Potion Witch is at the HQ |  
+| !shop list tradingcards | Gives a list of trading cards available for purchase if the Cardian NPC is at the HQ |  
+| !shop list dungeonkeys | Gives a list of dungeon keys available for purchase |  
+| !shop list Halloween | Gives a list of items in the Halloween Shop (only in October) |  
+| !voucher list | Shows a list of items purchasable with vouchers (obtained in portals) |  
   
 Most things in this game are purchased using red orbs. Red orbs are acquired by defeating enemies via participating in battles and found within red chests. Weapons, Shields, Styles, and Ignitions require black orbs. Black orbs are acquired by surviving a successful boss battle or found randomly in gold chests. Portal Items require special seals, rather than orbs, to purchase. The seals are found in chests and off of random enemies. Gems and alchemy items are purchased using Allied Notes. Allied Notes are a special currency that you can acquire by defeating the foes found within the portal items. Potion Effects require certain monster spoils found by killing monsters. Finally, NPC Trust Items are special items that can summon an NPC buddy to help you fight when you're alone. These items require login points which you accumulate every new day that you log into the game.  
-***
-Buying Something In the Shop
-***
+  
+**Buying Something In the Shop**  
 Here's how you get a list of available things to buy within the shop:  
-!shop buy item itemname - Buys an item using red orbs  
-!shop buy tech techname - Buys a technique using red orbs  
-!shop buy skill skillname - Buys a skill using red orbs  
-!shop buy stats statname - Upgrades a stat using red orbs  
-!shop buy weapon weaponname - Buys a weapon using black orbs  
-!shop buy shield shieldname - Buys a shield using black orbs  
-!shop buy style stylename - Buys a style using black orbs  
-!shop buy orbs # - Buys red orbs using black orbs  
-!shop buy ignition ignitionname - Buys an ignition using black orbs  
-!shop buy portal itemname - Buys a portal battle item using the correct seal item  
-!shop buy misc itemname - Buys a misc/crafting item using allied notes  
-!shop buy gems itemname - Buys a gem using allied notes  
-!shop buy alchemy itemname - Buys a crafting item using allied notes  
-!shop buy enhancements enhancement - Buys a character enhancement using enhancement points  
-!shop buy trusts itemname - Buys an NPC Trust Items using login points  
-!shop buy potioneffects potionname - Buys the potion effect if Syrup the Potion Witch is at the HQ  
-!shop buy tradingcards itemname - Buys a trading card/booster set if the Cardian NPC is at the HQ  
-!shop buy dungeonkeys keyname - Buys the dungeon key using the correct seal item if the Keymaster NPC is at the HQ  
-!shop buy Halloween itemname - Buys the item from the Halloween Shop (only in October)  
-!voucher buy bronze/silver/gold itemname - Purchases an item using a voucher  
+  
+| Command | Information |  
+|:------- |:----------- |  
+| !shop buy item itemname | Buys an item using red orbs |  
+| !shop buy tech techname | Buys a technique using red orbs |  
+| !shop buy skill skillname | Buys a skill using red orbs |  
+| !shop buy stats statname | Upgrades a stat using red orbs |  
+| !shop buy weapon weaponname | Buys a weapon using black orbs |  
+| !shop buy shield shieldname | Buys a shield using black orbs |  
+| !shop buy style stylename | Buys a style using black orbs |  
+| !shop buy orbs # | Buys red orbs using black orbs |  
+| !shop buy ignition ignitionname | Buys an ignition using black orbs |  
+| !shop buy portal itemname | Buys a portal battle item using the correct seal item |  
+| !shop buy misc itemname | Buys a misc/crafting item using allied notes |  
+| !shop buy gems itemname | Buys a gem using allied notes |  
+| !shop buy alchemy itemname | Buys a crafting item using allied notes |  
+| !shop buy enhancements enhancement | Buys a character enhancement using enhancement points |  
+| !shop buy trusts itemname | Buys an NPC Trust Items using login points |  
+| !shop buy potioneffects potionname | Buys the potion effect if Syrup the Potion Witch is at the HQ |  
+| !shop buy tradingcards itemname | Buys a trading card/booster set if the Cardian NPC is at the HQ |  
+| !shop buy dungeonkeys keyname | Buys the dungeon key using the correct seal item if the Keymaster NPC is at the HQ |  
+| !shop buy Halloween itemname | Buys the item from the Halloween Shop (only in October) |  
+| !voucher buy bronze/silver/gold itemname | Purchases an item using a voucher |  
   
 So let's say you want to upgrade your HP (at least one or two upgrades in HP is recommended). You can do it like this:  
   
