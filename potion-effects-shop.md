@@ -23,12 +23,12 @@ If you don't have enough of the spoils to purchase the effect, the bot will info
 ***
 Potion Effects
 ***
-Here's a list of the potion effects and what they actually do.  
-OrbBonus - Increases the amount of red orbs you will receive at the end of battle. At lower streaks it will increase them around 244%  
-DoubleLife - Causes you to start the next battle with double your max HP or double your current hp (in Players Must Die mode). The enhanced HP will wear off after the battle ends (except in Players Must Die mode since HP isn't reset in that).  
-BonusSpoils - Gives you a 100% chance of receiving a spoil if the monster you fight has something to drop and increases the amount of the item that you will receive at the end of battle.  
-AugmentBonus - Adds +1 to every augment in the game for the next battle you're in. Stacks with all other augments and bonuses towards Augments.  
-UtsusemiBonus - Will give you 6 shadows upon using the skill Utsusemi. Note that six shadows is max.  
-Dragonskin - Will give you 500 natural armor to absorb attacks with for one battle  
+Here's a list of the potion effects and what they actually do.
+- OrbBonus - Increases the amount of red orbs you will receive at the end of battle. At lower streaks it will increase them around 244%  
+- DoubleLife - Causes you to start the next battle with double your max HP or double your current hp (in Players Must Die mode). The enhanced HP will wear off after the battle ends (except in Players Must Die mode since HP isn't reset in that).  
+- BonusSpoils - Gives you a 100% chance of receiving a spoil if the monster you fight has something to drop and increases the amount of the item that you will receive at the end of battle.  
+- AugmentBonus - Adds +1 to every augment in the game for the next battle you're in. Stacks with all other augments and bonuses towards Augments.  
+- UtsusemiBonus - Will give you 6 shadows upon using the skill Utsusemi. Note that six shadows is max.  
+- Dragonskin - Will give you 500 natural armor to absorb attacks with for one battle  
   
 If you do not receive a spoil at the end of the battle the effect will remain on until you successfully receive a spoil.  
