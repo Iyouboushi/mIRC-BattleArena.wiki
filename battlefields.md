@@ -1,5 +1,5 @@
 ***
-## BATTLEFIELDS
+### BATTLEFIELDS
 ***
 These are the normal battlefields found within the Battle Arena. Most battlefields will have random objects, but I won't list those to keep it as a surprise. Objects only apply to the normal battlefields.
 - Arsenal Gear
