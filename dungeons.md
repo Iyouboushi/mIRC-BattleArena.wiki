@@ -21,11 +21,11 @@ Red Orbs are rewarded at the end of each individual battle but a large bonus rew
 These are the dungeons found within the Battle Arena.  
 
 | **Dungeon Name** | **Dungeon Item** | **Dungeon Level** | **# of Players Needed** | **NPC** |
-|:---------------- |:---------------- |:----------------- |:----------------------- |:------- |
+|:---------------- |:---------------- |:----------------- |:----------------------- | ------- |
 | Tam-Tara Deepcroft | TamTaraKey | 15 | 3 |
 | Antlion's Den | AntlionKey | 20 | 3 |
 | Haukke Manor | HaukkeManorKey | 50 | 4 |
 | Pirate's Cove | SaltyMap | 50 | 3 |
 | The Pyramid of Kan-ra | Kan-raHand | 100 | 3 |
-| Impact Crater | ChozoArtifacts | 500 | 3 | Samus Aran |
+| Impact Crater | ChozoArtifacts | 500 | 2 | Samus Aran |
 | The Tomb of Terror | TerrorKey | 1000 | 1 |
