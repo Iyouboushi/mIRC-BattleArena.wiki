@@ -1,0 +1,4 @@
+***
+### AUGMENTS
+***
+Augments are a enhancements to your character. There are three ways to receive an augment. First, most Ignition boosts will activate a temporary augment while the boost is on. Second, some pieces of armor will have augments always on while you're wearing the armor. Finally, there's a way to enhance a melee weapon of your choosing. For this method, first you must get a rune. Once you have one you can use **!augment add (weapon) (rune)**. To remove an augment: **!augment remove (weapon)**. Remember to get rid of the **( )** when using the actual commands. Use the command **!augment** by itself to see the augments you have equipped, **!augment list (player)** to see other player's augments. 
