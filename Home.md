@@ -24,6 +24,7 @@ This Wiki is written for version 3.2 of the bot.
 [[Battlefields|battlefields]]  
 [[Dungeons|dungeons]]  
 [[Dragon Hunting|dragon-hunts]]  
+[[Torment Battles|torment-battles]]  
   
 ==== Player Inventory Items ====  
 [[Weapons|weapons]]  
