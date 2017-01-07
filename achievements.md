@@ -1,0 +1,57 @@
+***
+### ACHIEVEMENTS
+***
+Like most modern games, this game has a list of achievements that you can unlock through various ways.  I encourage everyone to try different things to unlock them all.  The rewards for unlocking them vary, but usually unlock bonus red orbs.  Sometimes you will receive items from the achievements or possibly even a full IG bar as a reward.  Here's a plain list of achievements.  No, I won't spoil how to go about actually unlocking them all--that's up to you to figure out!  
+
+- JustGettingStarted
+- BigSpender
+- Don'tYouHaveAHome
+- BattleArenaAnon
+- Don'tForgetYourFriendsAndFamily
+- BossKiller
+- SirDiesALot
+- MakeMoney
+- ScardyCat
+- Cheapskate
+- Can'tKeepAGoodManDown
+- MonsterSlayer
+- PrettyGemCollector
+- MasterOfUnlocking
+- Santa'sLittleHelper
+- AreYouTheKeyMaster
+- NowYou'rePlayingWithPower
+- PartyIsGettingCrazy
+- Can'tTouchThis
+- NeverAskedForThis
+- AlliedScrub
+- AlliedSoldier
+- AlliedGeneral
+- GlassCannon
+- StoneWall
+- BloodGoneDry
+- IceIceBaby
+- DiscoInferno
+- BlindedByTheLight
+- RockYouLikeAHurricane
+- 1.21gigawatts
+- It'sAllDoomAndGloom
+- InTuneWithMotherEarth
+- TimeToBuildAnArk
+- HiHoHiHo
+- BloodGoneToHead
+- YouBringMonstersI'llBringWeapons
+- Warbound
+- ALightInTheDark
+- FillYourDarkSoulWithLight
+- IAmIronMan
+- Jackpot
+- ICanQuitBettingAnyTimeIWant
+- DoIHear500
+- SoldTotheOneInFront
+- MasteredTechnique
+- SSStylish
+- You'veGotAFriendInMe
+- OnTheEdge
+- NoOne'sPuppet
+- HarderBetterFasterStronger
+- GottaCollectThemAll
