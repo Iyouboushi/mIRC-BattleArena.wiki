@@ -1,4 +1,3 @@
-Just a note: There will probably be a ton of BROKEN links until all of the pages are up.  
 ***
 Hello and welcome! If you're reading this then you're probably interested in the Battle Arena bot that's currently in development and is being tested in #BattleArena on Esper.net. You may have noticed that there is a !help command built into the bot, but this wiki is being created so that everyone will have an idea of what to do and how to do the various commands that are within the bot explained in better detail. That said, the wiki here won't have as much detail as the full wiki.  
   
