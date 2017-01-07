@@ -17,9 +17,7 @@ This Wiki is written for version 3.2 of the bot.
 [[Trust NPCs|trust-npcs]]  
   
 ==== Battle Info ====  
-[[Monsters|monsters]]  
-[[Bossess|bosses]]  
-[[NPCs|npcs]]  
+[[Monsters, Bosses, and NPCs|monsters-bosses-npcs]]  
 [[Battle Info & Commands|battle-commands]]  
 [[Status Effects|status-effects]]  
 [[Elemental Strength and Weakness|elemental-strengths]]  
