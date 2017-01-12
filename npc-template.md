@@ -273,7 +273,7 @@ If set to true this flag allows the elemental damage message to not be shown on 
 If the monster can use certain items or not in battle.  
   
 **trust=**  
-This flag is only under optional, since not all all NPCs are trusts. However, if you do make additional trusts, then this line is **REQUIRED** for them to work properly.  
+This flag is only under optional, since not all of the NPCs are trust NPCs. However, if you do make additional trusts, then this line is **REQUIRED** for them to work properly.  
   
 ## [monster] Flags/Settings
 **type=**  
