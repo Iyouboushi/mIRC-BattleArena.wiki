@@ -66,15 +66,17 @@ This Wiki is written for version 3.2 of the bot.
 [[Creating New Weapons|new-weapons]]  
 [[Creating New Techniques|new-techs]]  
 [[Creating New Monsters|new-mons]]  
-[[Creating New NPCs|new-npcs]]  
 [[Creating New Bosses|new-bosses]]  
+[[Creating New NPCs|new-npcs]]  
+[[Creating New Summons|new-summons]]  
   
 ====== Templates ======  
 [[Weapon Template and Flags|weapon-flags]]  
 [[Technique Template and Flags|tech-flags]]  
 [[Monster Template and Flags|mon-template]]  
-[[NPC Template and Flags|npc-template]]  
 [[Boss Template and Flags|boss-template]]  
+[[NPC Template and Flags|npc-template]]  
+[[Summon Template and Flags|summon-template]]  
   
 ====== Technical Information ======  
 [[System.dat|system-dat]]  
