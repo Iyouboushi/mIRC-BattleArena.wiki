@@ -280,4 +280,4 @@ This can be left blank but if set then certain weapons will do more or less dama
 ## Difference Between Monsters and Bosses
 There's really only one major difference between a monster and boss and that's the bossquote line in [descriptions].  
   
-It is also recommended that, upon making a new boss, you add a drop (an item that will be rewarded at the end of battle) to drops.db in the \db\ folder. You can also list the drop in [stuff] under drops= and if the line is missing in drops.db it will search for it here. If you want the boss to have more than one item that the bot can randomly pick from, use periods between the items (like potion.tonic.whatever).
+It is also recommended that, upon making a new monster, you add a drop (an item that will be rewarded at the end of battle) to drops.db in the \db\ folder. You can also list the drop in [stuff] under drops= and if the line is missing in drops.db it will search for it here. If you want the monster to have more than one item that the bot can randomly pick from, use periods between the items (like potion.tonic.whatever).
