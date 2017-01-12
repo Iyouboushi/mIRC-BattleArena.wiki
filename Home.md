@@ -51,7 +51,7 @@ This Wiki is written for version 3.2 of the bot.
 [[Allied Forces HQ Garden|the-garden]]  
   
 ==== Lists ====  
-[[Items|item-list]]
+[[Items|item-list]]  
 [[Recipes|recipes]]  
 [[Weapons/Techs list|list-of-weapons]]  
 [[Portal Battle Item List|portal-battles]]  
