@@ -180,9 +180,9 @@ Bat=100
 +Water=100  
 +Dark=100  
   
-;==================================================================================  
+;===============================================  
 ; Note: The +Fire= and such are needed only for those techs that match the earlier magic modifiers.  
-;==================================================================================  
+;===============================================  
   
 ## [Info] Flags/Settings
 Note that for many of these settings you will need to uncomment them in order for them to work (i.e. remove the ; at the start of the setting).  
