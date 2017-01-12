@@ -72,9 +72,21 @@ Created=N/a
 ; CanUseItems=  
   
 [monster]  
+; Type is the type of monster it is.  
 type=  
+  
+; TechLearn is a special flag where if it's hit by a tech, it will become immune to that tech for the rest of the battle.  
+; Change it to "true" to turn it on.  
 TechLearn=false  
+  
+; Size is the size of the monster. Small/Medium/Large  
 size=  
+  
+; Elite is for monsters being elite, which gives them better stats and defense.  
+Elite=  
+  
+; Super Elite adds even more to stats when set. You should use only one, or the other, not both as they do stack to give even more stats/defense.  
+SuperElite=  
   
 [Status]  
 Poison=no  
