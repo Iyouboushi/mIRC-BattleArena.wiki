@@ -176,9 +176,9 @@ Bat=100
 +Water=100  
 +Dark=100  
   
-;==================================================================================  
+;===============================================  
 ; Note: The +Fire= and such are needed only for those techs that match the earlier magic modifiers.  
-;==================================================================================  
+;===============================================  
   
 ## [Info] Flags/Settings
 Note that for many of these settings you will need to uncomment them in order for them to work (i.e. remove the ; at the start of the setting).  
@@ -277,6 +277,11 @@ If set to true the monster will only be affected by a technique once before it w
   
 **size=**  
 This can be left blank but if set then certain weapons will do more or less damage to the monster. Valid sizes are: small, medium, large  
+  
+## MONSTER SKILLS
+**Flying=**  
+Determines if the monster can fly or not. 0 = no, 1 = yes  
+If the monster can fly, and does so, then only magic and ranged attacks will damage the monster until it lands again  
   
 ## Difference Between Monsters and Bosses
 There's really only one major difference between a monster and boss and that's the bossquote line in [descriptions].  
