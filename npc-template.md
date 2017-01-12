@@ -77,8 +77,14 @@ Created=N/a
 ; trust=$iif(%battle.type = dungeon, false, true)  
   
 [monster]  
+; Type is the type of monster it is.  
 type=  
+  
+; TechLearn is a special flag where if it's hit by a tech, it will become immune to that tech for the rest of the battle.  
+; Change it to "true" to turn it on.  
 TechLearn=false  
+  
+; Size is the size of the monster. Small/Medium/Large  
 size=  
   
 [Status]  
