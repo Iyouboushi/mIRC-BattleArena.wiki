@@ -2,6 +2,12 @@
 ### PORTAL BATTLE ITEM LIST
 ***
 Portals are special battles with unique battles and rewards. There are various types, depending on currency used.  
+- [Beastmen Seal](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles#beastmen-seal-items)
+- [Kindred Seal](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles#kindred-seal-items)
+- [Kindred Crest](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles#kindred-crest-portal-items)
+- [High Kindred Crest](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles#high-kindred-crest-portal-items)
+- [Crafted](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles#crafted-seal-items)
+- [Shadow](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles#shadow-portal-items)
 
 ## Beastmen Seal Items
 [05 Seals] [[AlliedTrainingPaper|allied-training-paper]]  
