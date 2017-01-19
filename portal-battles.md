@@ -26,6 +26,8 @@ Portals are special battles with unique battles and rewards. There are various t
 [15 Seals] [[DungeonMap|dungeon-map]]  
 [20 Seals] [[MayanMap|mayan-map]]  
   
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+  
 ## Kindred Seal Items
 [15 Seals] [[EnergyElements|energy-elements]]  
 [15 Seals] [[GemOfTheNorth|gem-of-the-north]]  
@@ -48,6 +50,8 @@ Portals are special battles with unique battles and rewards. There are various t
 [20 Seals] [[SmelterDemonSoul|smelter-demon-soul]]  
 [25 Seals] [[RottingOrb|rotting-orb]]  
   
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+  
 ##  Kindred Crest Portal Items
 [15 Crests] [[LihzahrdPowerCell|lihzahrd-power-cell]]  
 [15 Crests] [[TruffleWorm|truffle-worm]]  
@@ -58,6 +62,8 @@ Portals are special battles with unique battles and rewards. There are various t
 [20 Crests] [[EvilGuitar|evil-guitar]]  
 [20 Crests] [[StrangeMask|strange-mask]]  
   
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+  
 ## High Kindred Crest Portal Items
 [20 Crests] [[OldKingSoul|old-king-soul]]  
 [20 Crests] [[Gunbai|gunbai]]  
@@ -67,6 +73,8 @@ Portals are special battles with unique battles and rewards. There are various t
 [20 Crests] [[ObsoleteOrb|obsolete-orb]]  
 [20 Crests] [[DecayedOrb|decayed-orb]]  
   
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+  
 ## Crafted Seal Items
 [[GodSeal|god-seal]]  
 [[HyruleOrb|hyrule-orb]]  
@@ -75,6 +83,8 @@ Portals are special battles with unique battles and rewards. There are various t
 [[FortunaCrest|fortuna-crest]]  
 [[AntiDollCharm|antidoll-charm]]  
   
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+  
 ## Shadow Portal Items
 Shadow Portal Items are uncapped portals based on how the portal battles used to be before the level sync was added.  Not all of them are based on old portal battles. All of these are paid for using High Kindred Crests.  
   
@@ -82,3 +92,5 @@ Shadow Portal Items are uncapped portals based on how the portal battles used to
 [10 Crests] [[ShadowGodSeal|shadow-god-seal]]  
 [20 Crests] [[ShadowAtlantianCrystal|shadow-atlantian-crystal]]  
 [20 Crests] [[BarrierOrb|barrier-orb]]
+  
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]
