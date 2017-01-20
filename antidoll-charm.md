@@ -35,4 +35,4 @@ One of the following:
 ## Trivia
 Calcabrina is a boss from _Final Fantasy IV_, and is also the final boss of The Antitower dungeon in _Final Fantasy XIV_.  
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/antidoll-charm>)]
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/antidoll-charm>)] or [[Back to the portal list] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]
