@@ -8,6 +8,7 @@ There have been reports of a powerful creature leaving nothing but fire and brim
   
 **BowlOfEmbers**  
 - IronBowl x1 - 5000 Allied Notes (Under the Misc Items in the shop)  
+- Diamond x1  
 - LifeShard x100  
 - ReusabalePart x100  
 - ForgottenSoul x100  
@@ -30,4 +31,4 @@ One of the following:
 ## Trivia
 Ifrit has appeared in numerous _Final Fantasy_ games, along other Square-Enix games. This version is based off of the _Final Fantasy XIV_ game.  
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/bowl-of-embers>)]
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/bowl-of-embers>)] or [[Back to the portal list] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]
