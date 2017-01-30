@@ -6,6 +6,13 @@ Grahf is a mysterious person wearing a black and red outfit that covers his body
 ## Allied Intel
 To be added later.  
   
+**UnknownPowerSource**  
+- Diamond x1  
+- SilverSeal x1  
+- SoulofSight x1  
+- SoulofMight x1  
+- SoulofFright x1  
+  
 ## Level
 Current level is around **3000** (Entry is capped at level **300**)  
 Danger level is expected to be **Extremely High**  
