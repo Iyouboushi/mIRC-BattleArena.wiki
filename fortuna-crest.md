@@ -23,4 +23,6 @@ One of the following:
 - Clom'sTale04  
   
 ## Trivia
-Rusalkas, Bael, and Dagon are bosses from the _Devil May Cry 4_ video game.
+Rusalkas, Bael, and Dagon are bosses from the _Devil May Cry 4_ video game.  
+  
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/fortuna-crest>)] or [[Back to the portal list] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]
