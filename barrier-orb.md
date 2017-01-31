@@ -16,7 +16,8 @@ Danger level is expected to be **Impossible to Gauge**
 ## Battle Rewards
 Allied Notes (before splitting): **5000**  
 One of the following:  
-- Death's Breath
+- Death's Breath  
+- Gold Voucher  
   
 ## Trivia
 Asriel Dreemurr is a powerful boss from the game, _Undertale_.
