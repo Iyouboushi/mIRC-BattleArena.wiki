@@ -76,7 +76,7 @@ Created=N/a
   
 [monster]  
 type=  
-TechLearn=false  
+TechLearn=  
 size=  
 Elite=  
 SuperElite=  
