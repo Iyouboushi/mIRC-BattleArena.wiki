@@ -69,16 +69,11 @@ Created=N/a
 ; CanFlee=  
 ; IgnoreQuicksilver=  
 ; CanUseItems=  
+; BattleStats=  
   
 [monster]  
-; Type is the type of monster it is.  
 type=  
-  
-; TechLearn is a special flag where if it's hit by a tech, it will become immune to that tech for the rest of the battle.  
-; Change it to "true" to turn it on.  
-TechLearn=false  
-  
-; Size is the size of the monster. Small/Medium/Large  
+TechLearn=  
 size=  
   
 [Status]  
@@ -271,6 +266,9 @@ If set to true this flag allows the elemental damage message to not be shown on 
   
 **CanUseItems=**  
 If the monster can use certain items or not in battle.  
+  
+**BattleStats=** OR **IgnoreHP=** and **IgnoreTP=**  
+These are special flags that can allow the monster to ignore the bot formula for auto-increasing HP or TP to set custom amounts. There is only HP or TP at the moment. You can either use BattleStats=IgnoreHP.IgnoreTP, or **IgnoreHP=True/**IgnoreTP=True. Can be useful on IgnoreTP if the monster uses a lot of player techs.  
   
 ## [monster] Flags/Settings
 **type=**  
