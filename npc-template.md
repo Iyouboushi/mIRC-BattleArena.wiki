@@ -75,16 +75,11 @@ Created=N/a
 ; IgnoreQuicksilver=  
 ; CanUseItems=  
 ; trust=$iif(%battle.type = dungeon, false, true)  
+; BattleStats=  
   
 [monster]  
-; Type is the type of monster it is.  
 type=  
-  
-; TechLearn is a special flag where if it's hit by a tech, it will become immune to that tech for the rest of the battle.  
-; Change it to "true" to turn it on.  
-TechLearn=false  
-  
-; Size is the size of the monster. Small/Medium/Large  
+TechLearn=  
 size=  
   
 [Status]  
@@ -280,6 +275,9 @@ If the monster can use certain items or not in battle.
   
 **trust=**  
 This flag is only under optional, since not all of the NPCs are trust NPCs. However, if you do make additional trusts, then this line is **REQUIRED** for them to work properly.  
+  
+**BattleStats=** OR **IgnoreHP=** and **IgnoreTP=**  
+These are special flags that can allow the monster to ignore the bot formula for auto-increasing HP or TP to set custom amounts. There is only HP or TP at the moment. You can either use BattleStats=IgnoreHP.IgnoreTP, or **IgnoreHP=True/**IgnoreTP=True. Can be useful on IgnoreTP if the monster uses a lot of player techs.  
   
 ## [monster] Flags/Settings
 **type=**  
