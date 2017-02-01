@@ -24,4 +24,4 @@ One of the following:
 ## Trivia
 Skeletron is a boss from the game, _Terraria_.  
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/>)] or [[Back to the portal list] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/dungeon-map>)] or [[Back to the portal list] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]
