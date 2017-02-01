@@ -273,7 +273,7 @@ If set to true this flag allows the elemental damage message to not be shown on 
 **CanUseItems=**  
 If the monster can use certain items or not in battle.  
   
-**BattleStats=** OR **IgnoreHP=** and IgnoreTP=**  
+**BattleStats=** OR **IgnoreHP=** and **IgnoreTP=**  
 These are special flags that can allow the monster to ignore the bot formula for auto-increasing HP or TP to set custom amounts. There is only HP or TP at the moment. You can either use **BattleStats=IgnoreHP.IgnoreTP, or **IgnoreHP=True**/**IgnoreTP=True. Can be useful on IgnoreTP if the monster uses a lot of player techs.  
   
 **MinTormentLevel=**  
