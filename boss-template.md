@@ -71,22 +71,15 @@ Created=N/a
 ; CanFlee=  
 ; IgnoreQuicksilver=  
 ; CanUseItems=  
+; BattleStats=  
+; MinTormentLevel=  
+; MaxTormentLevel=  
   
 [monster]  
-; Type is the type of monster it is.  
 type=  
-  
-; TechLearn is a special flag where if it's hit by a tech, it will become immune to that tech for the rest of the battle.  
-; Change it to "true" to turn it on.  
-TechLearn=false  
-  
-; Size is the size of the monster. Small/Medium/Large  
+TechLearn=  
 size=  
-  
-; Elite is for monsters being elite, which gives them better stats and defense.  
 Elite=  
-  
-; Super Elite adds even more to stats when set. You should use only one, or the other, not both as they do stack to give even more stats/defense.  
 SuperElite=  
   
 [Status]  
@@ -280,6 +273,15 @@ If set to true this flag allows the elemental damage message to not be shown on 
 **CanUseItems=**  
 If the monster can use certain items or not in battle.  
   
+**BattleStats=** OR **IgnoreHP=** and IgnoreTP=**  
+These are special flags that can allow the monster to ignore the bot formula for auto-increasing HP or TP to set custom amounts. There is only HP or TP at the moment. You can either use **BattleStats=IgnoreHP.IgnoreTP, or **IgnoreHP=True**/**IgnoreTP=True. Can be useful on IgnoreTP if the monster uses a lot of player techs.  
+  
+**MinTormentLevel=**  
+This can be set to determine which minimum torment level for monsters to show up in. Note, the level you set for this needs to match the TormentOrb number, not the actual level. Example: **MinTormentLevel=4* would mean monsters can show up at torment level 2000, but not lower.  
+
+**MaxTormentLevel=**  
+The same as above, except the max torment level a monster can show up in.  
+  
 ## [monster] Flags/Settings
 **type=**  
 Type is what kind of monster it is. You can put anything you want here or leave it blank, but if it matches one of the killer skills types then anyone with that killer skill will do more damage against the monster. Current valid killer trait types are: dragon, undead, zombie, demon, orc, yagudo, quadav, goblin, treant, plant, android, crab, worm, bat, lizard, elemental, slime  
@@ -287,8 +289,14 @@ Type is what kind of monster it is. You can put anything you want here or leave 
 **TechLearn=**  
 If set to true the monster will only be affected by a technique once before it will no longer work (deals 0 damage). By default this is set to false.  
   
-**size=**  
+**Size=**  
 This can be left blank but if set then certain weapons will do more or less damage to the monster. Valid sizes are: small, medium, large  
+  
+**Elite=**
+Elite is for monsters being elite, which gives them better stats and defense.  
+  
+**SuperElite=**
+Super Elite adds even more to stats when set. You should use only one, or the other, not both as they do stack to give even more stats/defense.  
   
 ## MONSTER SKILLS
 **Flying=**  
