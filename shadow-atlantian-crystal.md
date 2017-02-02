@@ -1,7 +1,7 @@
 ***
 ### Shadow Ashi
 ***
-Shadow Ashi is the shadow version of Ashi Atora. He is tall young man with long flowing silver hair. His skin is as pale as the moon, but his eyes are dark and evil.  
+Shadow Ashi is the shadow version of Ashi Atora. He appears to be a tall young man with long flowing silver hair. His skin is as pale as the moon, but his eyes are dark and evil.  
   
 ## Allied Intel
 From the depths of the ocean it rose: an ancient city shimmering in gold. The powerful being Ashi had finally done it, discovered and revived the ancient city.  He has made it his home and intends to conquer and rule the world from it.  It's up to you to go put an end to the monstrous man known as Ashi Atora.  Shami can create a crystal that will allow you to enter the city for a short time, though it will cost you.  
