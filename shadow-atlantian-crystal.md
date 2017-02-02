@@ -8,7 +8,7 @@ From the depths of the ocean it rose: an ancient city shimmering in gold. The po
   
 ## Level
 Current level is around **7500**  
-Danger level is expected to be **Extremely High**  
+Danger level is expected to be **Impossible to Gauge**  
   
 ## Battle List
 - Shadow Ashi
