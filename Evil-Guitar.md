@@ -23,4 +23,4 @@ One of the following:
 ## Trivia
 I-No is the final boss from the fighting game, _Guilty Gear XX: The Midnight Carnival_, and a playable character in the same game and others released after it.  
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/evil-guitar>)] or [[Back to the portal list] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/Evil-Guitar>)] or [[Back to the portal list] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]
