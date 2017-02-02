@@ -34,7 +34,7 @@ Forces the next turn.
 This will reset the battlestats.dat back to 0's.  
   
 **!time between battles #**  
-If you want to change the time between when battles start again, use this. The # is in minutes. So if you want it in 30 seconds you can put it as 0.5.  
+If you want to change the time between when battles start again, use this. The # is in seconds. So if you want to set it to 1 minute, you can put it as `60`.  
   
 **!summon npc (name)**  
 This command will summon an NPC to come help fight. The name has to be a valid one and must not already be summoned. This command can only be used when the entering period is open (i.e. when players can use !enter).  
