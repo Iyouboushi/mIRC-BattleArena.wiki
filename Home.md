@@ -4,25 +4,25 @@ Hello and welcome! If you're reading this then you're probably interested in the
 This wiki is written for the version 4.0 beta of the bot.  
 ***
 ## Table of Contents  
-[[[Getting Started|#getting-started]]]  
-[[[Shopping & Special NPC Info|wiki#shopping--special-npc-info]]]  
-[[[Battle Info|wiki#battle-info]]]  
-[[[Player Inventory Items|wiki#player-inventory-items]]]  
-[[[Player Enhancements|wiki#player-enhancements]]]  
-[[[Crafting & Chests|wiki#crafting--chests]]]  
-[[[Style Info|wiki#style-info]]]  
-[[[Auction House & Garden Info|wiki#auction-house--garden-info]]]  
-[[[Lists|wiki#lists]]]  
-[[[Other Game Modes & Info|wiki#other-games--info]]]  
-[[[Admin Guides|wiki#admin-guides]]]  
-[[[Templates|wiki#templates]]]  
-[[[Technical Information|wiki#technical-information]]]  
+[[[Getting Started|home#getting-started]]]  
+[[[Shopping & Special NPC Info|home#shopping--special-npc-info]]]  
+[[[Battle Info|home#battle-info]]]  
+[[[Player Inventory Items|home#player-inventory-items]]]  
+[[[Player Enhancements|home#player-enhancements]]]  
+[[[Crafting & Chests|home#crafting--chests]]]  
+[[[Style Info|home#style-info]]]  
+[[[Auction House & Garden Info|home#auction-house--garden-info]]]  
+[[[Lists|home#lists]]]  
+[[[Other Game Modes & Info|home#other-games--info]]]  
+[[[Admin Guides|home#admin-guides]]]  
+[[[Templates|home#templates]]]  
+[[[Technical Information|home#technical-information]]]  
   
 ## Getting Started  
 [[Overview|overview]] (i.e. WHAT IS BATTLE ARENA?)  
 [[Starting Out And Character Commands|starting-out]] (i.e. how do I join and what do I do?)  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Shopping & Special NPC Info  
 [[The Shop|the-shop]]  
@@ -30,7 +30,7 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Special NPCs|special-npcs]]  
 [[Trust NPCs|trust-npcs]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Battle Info  
 [[Monsters, Bosses, and NPCs|monsters-bosses-npcs]]  
@@ -43,7 +43,7 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Dragon Hunting|dragon-hunts]]  
 [[Torment Battles|torment-battles]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Player Inventory Items  
 [[Weapons|weapons]]  
@@ -51,7 +51,7 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Shields|shields]]  
 [[Accessories|accessories]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
 
 ## Player Enhancements  
 [[Skills|skills]]  
@@ -59,25 +59,25 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Ignitions|ignitions]]  
 [[Mechs|mechs]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Crafting & Chests  
 [[Crafting Info|crafting]]  
 [[Treasure Chests|treasure-chests]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Style Info  
 [[Style Points|style-points]]  
 [[Player Styles|player-styles]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ##  Auction House & Garden Info  
 [[Auction House|auction-house]]  
 [[Allied Forces HQ Garden|the-garden]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Lists  
 [[Items|item-list]]  
@@ -88,13 +88,13 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Trust NPC List|trust-npc-list]]  
 [[Achievements|achievements]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Other Game Modes & Info  
 [[AI vs AI Battles And Betting|ai-battles]]  
 [[Misc Info|misc-info]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Admin Guides  
 [[Bot Admin Commands|bot-admin-cmnds]]  
@@ -105,7 +105,7 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Creating New NPCs|new-npcs]]  
 [[Creating New Summons|new-summons]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Templates  
 [[Weapon Template and Flags|weapon-flags]]  
@@ -115,7 +115,7 @@ This wiki is written for the version 4.0 beta of the bot.
 [[NPC Template and Flags|npc-template]]  
 [[Summon Template and Flags|summon-template]]  
   
-[[[Back to top|wiki#table-of-contents]]]  
+[[[Back to top|home#table-of-contents]]]  
   
 ## Technical Information  
 [[System.dat|system-dat]]  
@@ -127,5 +127,5 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Detailed Look at new_chr.char|new-char]]  
 [[Bot Versions|versions]]  
   
-[[[Back to top|wiki#table-of-contents]]]
+[[[Back to top|home#table-of-contents]]]
 ***
