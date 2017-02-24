@@ -12,5 +12,4 @@
 - Fixed a major bug in which passwords weren't being written right, making it impossible to change your password. 
   Thanks to AuXFire of Hawkee for catching that one.
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
