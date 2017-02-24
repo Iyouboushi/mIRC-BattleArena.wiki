@@ -97,5 +97,5 @@
 - Fixed a bug with Fullbring when used on +TP items.
 - Fixed a bug in which monsters killed by AOEs were giving double the style points that it should have.
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
-[[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
+[[Back to top|ver-1.3/_edit#13]]
+[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)
