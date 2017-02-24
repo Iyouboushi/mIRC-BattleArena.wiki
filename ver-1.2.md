@@ -69,5 +69,5 @@
 - Fixed the status message so that it finally shows a different message if the target is 100% immune to the status.
 - Fixed a bug in which NPCs wouldn't be cursed on a Curse Night.
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/ver-1.2>)]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
