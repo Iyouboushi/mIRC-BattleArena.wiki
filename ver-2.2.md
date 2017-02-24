@@ -103,5 +103,5 @@
 - Fixed an issue with the shop in which killer traits were being cut off if you didn't have any purchased
 - Fixed several minor issues thanks to MSLDev
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+[[[Back to top|ver-2.2#22]]]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
