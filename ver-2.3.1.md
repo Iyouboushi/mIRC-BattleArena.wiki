@@ -8,5 +8,5 @@
 - Fixed an issue of the multi-hit message showing on every hit in AOE techniques
 - Fixed an issue of not being able to use items even after a no-item limitation battle ended until the next battle began
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/ver-2.3.1>)]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
