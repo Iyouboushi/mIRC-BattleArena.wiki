@@ -81,5 +81,5 @@
 - Fixed a bug with utsusemi in which the wrong name was being shown when the player didn't have enough shihei.
 - Fixed a bug with the Fool's-Tablet accessory.
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+[[Back to top|ver-1.5#1.5]]]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
