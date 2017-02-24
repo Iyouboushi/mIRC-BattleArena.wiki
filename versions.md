@@ -4,10 +4,10 @@
   
 This page will contain other pages that will list what has changed or been added between versions.  
   
-[[Version 1](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions#version-1-updates)]
-[[Version 2](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions#version-2-updates)]
-[[Version 3](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions#version-3-updates)]
-[[Version 4](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions#version-4-updates)]
+[[Version 1](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions#version-1-updates)]
+[[Version 2](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions#version-2-updates)]
+[[Version 3](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions#version-3-updates)]
+[[Version 4](https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions#version-4-updates)]
   
 ## Version 1 updates    
 [[Version 1.0|ver-1.0]]  
