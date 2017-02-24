@@ -4,7 +4,7 @@ Hello and welcome! If you're reading this then you're probably interested in the
 This wiki is written for the version 4.0 beta of the bot.  
 ***
 ## Table of Contents  
-[[[Getting Started|wiki#getting-started]]]  
+[[[Getting Started|#getting-started]]]  
 [[[Shopping & Special NPC Info|wiki#shopping--special-npc-info]]]  
 [[[Battle Info|wiki#battle-info]]]  
 [[[Player Inventory Items|wiki#player-inventory-items]]]  
