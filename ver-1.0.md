@@ -6,4 +6,4 @@
 - Added all of the monsters, bosses and NPCs.
 - Added all of the taunts and weapon attack description texts.
   
-[[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
+[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)
