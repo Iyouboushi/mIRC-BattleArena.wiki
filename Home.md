@@ -2,19 +2,21 @@ Hello and welcome! If you're reading this then you're probably interested in the
   
 This wiki is written for the version 4.0 beta of the bot.  
 ***
-### Player's Guide
+
 ***
-==== Getting Started ====  
+## Getting Started  
 [[Overview|overview]] (i.e. WHAT IS BATTLE ARENA?)  
 [[Starting Out And Character Commands|starting-out]] (i.e. how do I join and what do I do?)  
   
-==== Shopping and Special NPC Info ====  
+[[[Back to top|wiki]]]  
+  
+## Shopping and Special NPC Info  
 [[The Shop|the-shop]]  
 [[Potion Effects Shop|potion-effects-shop]]  
 [[Special NPCs|special-npcs]]  
 [[Trust NPCs|trust-npcs]]  
   
-==== Battle Info ====  
+## Battle Info  
 [[Monsters, Bosses, and NPCs|monsters-bosses-npcs]]  
 [[Battle Info & Commands|battle-commands]]  
 [[Status Effects|status-effects]]  
@@ -25,31 +27,31 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Dragon Hunting|dragon-hunts]]  
 [[Torment Battles|torment-battles]]  
   
-==== Player Inventory Items ====  
+## Player Inventory Items  
 [[Weapons|weapons]]  
 [[Armor|armor]]  
 [[Shields|shields]]  
 [[Accessories|accessories]]  
   
-==== Player Enhancements ====  
+## Player Enhancements  
 [[Skills|skills]]  
 [[Augments|augments]]  
 [[Ignitions|ignitions]]  
 [[Mechs|mechs]]  
   
-==== Crafting & Chests ====  
+## Crafting & Chests  
 [[Crafting Info|crafting]]  
 [[Treasure Chests|treasure-chests]]  
   
-==== Style Info ====  
+## Style Info  
 [[Style Points|style-points]]  
 [[Player Styles|player-styles]]  
   
-====  Auction House & Garden Info ====  
+##  Auction House & Garden Info  
 [[Auction House|auction-house]]  
 [[Allied Forces HQ Garden|the-garden]]  
   
-==== Lists ====  
+## Lists  
 [[Items|item-list]]  
 [[Recipes|recipes]]  
 [[Weapons/Techs list|list-of-weapons]]  
@@ -58,11 +60,11 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Trust NPC List|trust-npc-list]]  
 [[Achievements|achievements]]  
   
-==== Other Game Modes & Info ====  
+## Other Game Modes & Info  
 [[AI vs AI Battles And Betting|ai-battles]]  
 [[Misc Info|misc-info]]  
   
-====== Admin Guides ======  
+## Admin Guides  
 [[Bot Admin Commands|bot-admin-cmnds]]  
 [[Creating New Weapons|new-weapons]]  
 [[Creating New Techniques|new-techs]]  
@@ -71,7 +73,7 @@ This wiki is written for the version 4.0 beta of the bot.
 [[Creating New NPCs|new-npcs]]  
 [[Creating New Summons|new-summons]]  
   
-====== Templates ======  
+## Templates  
 [[Weapon Template and Flags|weapon-flags]]  
 [[Technique Template and Flags|tech-flags]]  
 [[Monster Template and Flags|mon-template]]  
@@ -79,7 +81,7 @@ This wiki is written for the version 4.0 beta of the bot.
 [[NPC Template and Flags|npc-template]]  
 [[Summon Template and Flags|summon-template]]  
   
-====== Technical Information ======  
+## Technical Information  
 [[System.dat|system-dat]]  
 [[Battlestats.dat|battle-stats-dat]]  
 [[Shopnpcs.dat|shop-npcs-dat]]  
