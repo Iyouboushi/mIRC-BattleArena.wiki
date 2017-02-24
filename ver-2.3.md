@@ -126,5 +126,5 @@
 - Fixed some translation.dat issues.
 - Fixed !weather to work correctly now.
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+[[[Back to top|ver-2.3#23]]]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
