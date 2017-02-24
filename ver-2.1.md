@@ -87,5 +87,5 @@
 - Fixed a bug in which capped healing amounts were not working right.
 - Fixed a bug in which an error message didn't display if someone attempted to snatch a boss.
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+[[[Back to top|ver-2.1#21]]]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
