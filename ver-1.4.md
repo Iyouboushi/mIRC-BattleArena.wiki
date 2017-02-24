@@ -93,5 +93,5 @@
 - Fixed a serious bug in which techs could be spammed multiple times on a person's turn.
 - Fixed a bug with poison. It should be working properly now.
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
-[[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
+[[Back to top|ver-1.4#14]]  
+[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)
