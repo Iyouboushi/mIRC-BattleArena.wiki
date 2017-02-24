@@ -4,7 +4,7 @@
 The battlestats.dat, at the moment, keeps track of the total number of battles the bot has had, how many wins/losses, and the current winning or losing streak; as well as dragon ball information, conquest information, and AI Battle information.  
   
 ## [battle]  
-This section contains information on all the battles that the bot has had since it has started.  In here you can see the total number of battles, how many wins, how many losses, how many draws, the current winning or losing streak, the level adjust (which makes battles harder), the gauntlet record, how many empty rounds have occured, how many "game days" have passed, and how many Allied Forces Presidents have been captured/rescued/killed.  
+This section contains information on all the battles that the bot has had since it has started.  In here you can see the total number of battles, how many wins, how many losses, how many draws, the current winning or losing streak, the level adjust (which makes battles harder), the gauntlet record, how many empty rounds have occurred, how many "game days" have passed, and how many Allied Forces Presidents have been captured/rescued/killed.  
   
 This section can be completely cleared by using a bot admin command.  
   
