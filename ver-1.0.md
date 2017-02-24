@@ -6,5 +6,4 @@
 - Added all of the monsters, bosses and NPCs.
 - Added all of the taunts and weapon attack description texts.
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
