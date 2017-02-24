@@ -201,5 +201,5 @@
 - Fixed the !view-info display for weapons if the weapon has multiple hits.
 - Fixed an issue where using a tonic would remove a weapon tech boost if someone had it on.
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/portal-battles>)]  
+[[[Back to top|ver-2.0#20]]]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
