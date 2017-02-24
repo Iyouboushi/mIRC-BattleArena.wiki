@@ -17,7 +17,7 @@ This page will contain other pages that will list what has changed or been added
 [[Version 1.4|ver-1.4]]  
 [[Version 1.5|ver-1.5]]  
   
-[[Back to top|versions#battle-arena-versions]]  
+[[[Back to top|versions#battle-arena-versions]]]  
   
 ## Version 2 updates  
 [[Version 2.0|ver-2.0]]  
@@ -28,7 +28,7 @@ This page will contain other pages that will list what has changed or been added
 [[Version 2.4|ver-2.4]]  
 [[Version 2.5|ver-2.5]]  
   
-[[Back to top|versions#battle-arena-versions]]  
+[[[Back to top|versions#battle-arena-versions]]]  
   
 ## Version 3 updates  
 [[Version 3.0|ver-3.0]]  
@@ -36,11 +36,11 @@ This page will contain other pages that will list what has changed or been added
 [[Version 3.1|ver-3.1]]  
 [[Version 3.2|ver-3.2]]  
   
-[[Back to top|versions#battle-arena-versions]]  
+[[[Back to top|versions#battle-arena-versions]]]  
   
 ## Version 4 updates  
 [[Version 4.0|ver-4.0]]  
   
 **This is the current beta version, so it'll have constant changes/additions.**  
   
-[[Back to top|versions#battle-arena-versions]]
+[[[Back to top|versions#battle-arena-versions]]]
