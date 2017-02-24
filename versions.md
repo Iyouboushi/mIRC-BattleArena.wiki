@@ -41,6 +41,4 @@ This page will contain other pages that will list what has changed or been added
 ## Version 4 updates  
 [[Version 4.0|ver-4.0]]  
   
-**This is the current beta version, so it'll have constant changes/additions.**  
-  
 [[[Back to top|versions#battle-arena-versions]]]
