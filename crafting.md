@@ -17,6 +17,6 @@ The recipe list can also be found [[here] (<https://github.com/Iyouboushi/mIRC-B
   
 There is also a set of armor than can increase the chance of successfully creating certain items that have a low success rate. The parts of the armor is currently found randomly in purple chests, shown below.  
   
-Chef'sHat ApprenticeSmock ApprenticeGloves ApprenticeChausses ApprenticePattens  
+Chef'sHat - ApprenticeSmock - ApprenticeGloves - ApprenticeChausses - ApprenticePattens  
   
 [[Back to the list of contents] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/battle-arena-topics>)]
