@@ -9,7 +9,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 [[[Consumables|recpies#consumables]]]
 [[[Misc Items|recpies#misc-items]]]
 [[[Keys|recpies#keys]]]
-[[[Crafted Portals|recpies#crafte-portals]]]
+[[[Crafted Portals|recpies#crafted-portals]]]
 [[[Torment Orbs|recpies#torment-orbs]]]
 [[[Weapons|recpies#weapons]]]
 [[[Shields|recpies#shields]]]
