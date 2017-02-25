@@ -6,17 +6,16 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
   
 **!recipe search [itemname]**  
   
-[[[Consumables|recpies#consumables]]]
-[[[Misc Items|recpies#misc-items]]]
-[[[Keys|recpies#keys]]]
-[[[Crafted Portals|recpies#crafted-portals]]]
-[[[Torment Orbs|recpies#torment-orbs]]]
-[[[Weapons|recpies#weapons]]]
-[[[Shields|recpies#shields]]]
-[[[Armor|recpies#armor]]]
-[[[Accessories|recpies#accessories]]]
-[[[Mech Engines|recpies#mech-engines]]]
-  
+[[[Consumables|recipes#consumables]]]
+[[[Misc Items|recipes#misc-items]]]
+[[[Keys|recipes#keys]]]
+[[[Crafted Portals|recipes#crafted-portals]]]
+[[[Torment Orbs|recipes#torment-orbs]]]
+[[[Weapons|recipes#weapons]]]
+[[[Shields|recipes#shields]]]
+[[[Armor|recipes#armor]]]
+[[[Accessories|recipes#accessories]]]
+[[[Mech Engines|recipes#mech-engines]]]
   
 ## Consumables  
 - SuperPotion.Sapphire.Potion.X-Potion
@@ -31,7 +30,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - HolyHandGrenade.Diamond.Holy_Water.Thunder_Orb.Dynamite
 - Eggnog.Sapphire.SmallEgg.Rum.Milk
   
-[[[Back to top|recpies#recipes]]]  
+[[[Back to top|recipes#recipes]]]  
   
 ## Misc Items  
 - Paper.Emerald.AshLog.Hatchet
@@ -46,7 +45,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - LargeTitaniteSlab.Onyx.TitaniteSlab
 - ExtremeTitaniteSlab.Onyx.ArcaneDust.Lifeshard
   
-[[[Back to top|recpies#recipes]]]  
+[[[Back to top|recipes#recipes]]]  
   
 ## Keys  
 - PurpleKey.Sapphire.BlueKey.Redkey
@@ -54,7 +53,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - GoldKey.Topaz.GoldIngot.PurpleKey
 - SilverKey.Opal.SilverOre.RedKey
   
-[[[Back to top|recpies#recipes]]]  
+[[[Back to top|recipes#recipes]]]  
   
 ## Crafted Portals  
 - GodSeal.Diamond.ByakkoSeal.GenbuSeal.SeiryuSeal.SuzuakuSeal
@@ -64,7 +63,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - FortunaCrest.Diamond.SacredKindredCrest.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - AntiDollCharm.Diamond.Paper.Ink.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
   
-[[[Back to top|recpies#recipes]]]  
+[[[Back to top|recipes#recipes]]]  
   
 ## Torment Orbs  
 - TormentOrb1.Death'sBreath.GoldKey
@@ -96,7 +95,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - AnguishOrb.Death'sBreath.GoldKey
 - MiseryOrb.Death'sBreath.GoldKey
   
-[[[Back to top|recpies#recipes]]]  
+[[[Back to top|recipes#recipes]]]  
   
 ## Weapons  
 - Blueprints:SilverSword.Diamond.SilverSwordParts.Kurogane
@@ -132,7 +131,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - Hero'sWorth.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - Jedi'sTreasure.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
   
-[[[Back to top|recpies#recipes]]]  
+[[[Back to top|recipes#recipes]]]  
   
 ## Shields  
 - ShieldOfTheSavage.Diamond.BrokenShield.DarksteelOre
@@ -140,7 +139,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - Blueprints:Aegis.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - Blueprints:Ochain.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
   
-[[[Back to top|recpies#recipes]]]  
+[[[Back to top|recipes#recipes]]]  
   
 ## Armor  
 [[[Darksteel Set|recipes#darksteel-set]]]
@@ -178,7 +177,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - AtlantianMail.Diamond.AtlantianThreadSpool.JewelOfArdor.JewelOfWieldance.UnkaiDomaru+2
 - AtlantianMail+1.Diamond.AtlatnianThreadSpool.ShadowSpool.JewelOfArdor.JewelOfWieldance.AtlantianMail
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Darksteel Set  
 - DarksteelMail.Ruby.DarksteelOre.RepairHammer.RustyMail
@@ -187,7 +186,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - DarksteelBoots.Ruby.DarksteelOre.RepairHammer.RustyBoots
 - DarksteelGloves.Ruby.DarksteelOre.RepairHammer.RustyGloves
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Shadow Set  
 - ShadowHelmet.Onyx.Demonite_Ore.Shadow_Scale
@@ -196,7 +195,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - ShadowGreaves.Onyx.Demonite_Ore.Shadow_Scale
 - ShadowGauntlets.Onyx.Demonite_Ore.Shadow_Scale
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Warlock Set  
 - WarlockChapeau+1.Ruby.AncientBeastcoin.CardinalCloth.WarlockChapeau
@@ -210,7 +209,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - WarlockBoots+1.Ruby.AncientBeastcoin.CardinalCloth.WarlockBoots
 - WarlockBoots+2.Ruby.AncientBeastcoin.CardinalCloth.WarlockBoots+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Creed Set  
 - CreedArmet+1.Diamond.SnowyCerment.CoinOfBalance.CreedArmet
@@ -224,7 +223,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - CreedSabatons+1.Diamond.SnowyCerment.CoinOfBalance.CreedSabatons
 - CreedSabatons+2.Diamond.SnowyCerment.CoinOfBalance.CreedSabatons+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Tantra Set  
 - TantraCrown+1.Topaz.UtopianGoldThread.CoinOfBalance.TantraCrown
@@ -238,7 +237,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - TantraGloves+1.Topaz.UtopianGoldThread.CoinOfBalance.TantraGloves
 - TantraGloves+2.Topaz.UtopianGoldThread.CoinOfBalance.TantraGloves+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Wizard Set  
 - WizardPetasos+1.Onyx.DiabolicSilk.CoinOfBalance.WizardPetasos
@@ -252,7 +251,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - WizardGloves+1.Onyx.DiabolicSilk.CoinOfBalance.WizardGloves
 - WizardGloves+2.Onyx.DiabolicSilk.CoinOfBalance.WizardGloves+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Chaos Set  
 - ChaosBurgeonet+1.Onyx.DarkOrichalcumIngot.CoinOfBalance.ChaosBurgeonet
@@ -266,7 +265,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - ChaosSollerets+1.Onyx.DarkOrichalcumIngot.CoinOfBalance.ChaosSollerets
 - ChaosSollerets+2.Onyx.DarkOrichalcumIngot.CoinOfBalance.ChaosSollerets+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Healer Set  
 - HealerCap+1.Opal.BenedictSilk.CoinOfBalance.HealerCap
@@ -280,7 +279,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - HealerMitts+1.Opal.BenedictSilk.CoinOfBalance.HealerMitts
 - HealerMitts+2.Opal.BenedictSilk.CoinOfBalance.HealerMitts+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Scout Set  
 - ScoutBeret+1.Emerald.ChameleonYarn.CoinOfBalance.ScoutBeret
@@ -294,7 +293,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - ScoutBracers+1.Emerald.ChameleonYarn.CoinOfBalance.ScoutBracers
 - ScoutBracers+2.Emerald.ChameleonYarn.CoinOfBalance.ScoutBracers+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Summoner Set  
 - SummonerHorn+1.Sapphire.GlitteringYarn.CoinOfBalance.SummonerHorn
@@ -308,7 +307,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - SummonerBracers+1.Sapphire.GlitteringYarn.CoinOfBalance.SummonerBracers
 - SummonerBracers+2.Sapphire.GlitteringYarn.CoinOfBalance.SummonerBracers+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Estoqueur Set  
 - EstoqueurChappel.Ruby.EstoqeurArmorPiece.EstoqueurSeal
@@ -327,7 +326,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - EstoqueurGantherots+1.Ruby.JewelOfArdor.JewelOfWieldance.EstoqueurGantherots
 - EstoqueurGantherots+2.Ruby.JewelOfArdor.JewelOfWieldance.EstoqueurGantherots+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Unkai Set  
 - UnkaiKabuto.Zircon.UnkaiArmorPiece.UnkaiSeal
@@ -346,7 +345,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - UnkaiSune-Ate+1.Zircon.JewelOfArdor.JewelOfWieldance.UnkaiSune-Ate
 - UnkaiSune-Ate+2.Zircon.JewelOfArdor.JewelOfWieldance.UnkaiSune-Ate+1
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Valor Set  
 - ValorCoronet.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
@@ -355,7 +354,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - Valorcuisses.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - ValorSabatons.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Kasuga Set  
 - KasugaKabuto.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
@@ -364,7 +363,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - KasugaHaidate.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - KasugaSune-Ate.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Hattori Set  
 - HattoriZukin.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
@@ -373,7 +372,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - HattoriHakama.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - HattoriKyahan.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Archmage Set  
 - ArchmagePetasos.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
@@ -382,7 +381,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - ArchmageTonban.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - ArchmageSabots.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Ankusa Set  
 - AnkusaHelm.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
@@ -391,7 +390,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - AnkusaTrousers.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - AnkusaGaiters.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Reverence Set  
 - ReverenceCoronet.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-01.ValorCoronet
@@ -400,7 +399,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - ReverenceCuisses.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-03.ValorCuisses
 - ReverenceSabtons.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-04.ValorSabatons
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Wakido Set  
 - WakidoKabuto.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-01.KasugaKabuto
@@ -409,7 +408,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - WakidoHaidate.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-03.KasugaHaidate
 - WakidoSune-Ate.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-04.KasugaSune-Ate
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Koga Set  
 - KogaHatsuburi.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-01.HattoriZukin
@@ -418,7 +417,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - KogaHakama.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-03.HattoriHakama
 - KogaKyahan.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-04.HattoriKyahan
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Spaekona Set  
 - Spaekona'sPetasos.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-01.ArchmagePetasos
@@ -427,7 +426,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - Spaekona'sTonban.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-03.ArchmageTonban
 - Spaekona'sSabots.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-04.ArchmageSabots
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Totemic Set  
 - TotemicHelm.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-01.AnkusaHelm
@@ -436,7 +435,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - TotemicTrousers.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-03.AnkusaTrousers
 - TotemicGaiters.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-04.AnkusaGaiters
   
-[[[Back to top|recpies#recipes]]]  [[[Armor List|recipes#armor]]]  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
 ## Accessories  
 - Hero'sMedal.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
@@ -467,7 +466,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - Forbidden-Crown+1.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-06.Forbidden-Crown
 - Forbidden-Crown+2.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-06.Forbidden-Crown+1
   
-[[[Back to top|recpies#recipes]]]  
+[[[Back to top|recipes#recipes]]]  
   
 ## Mech Engines  
 - Vlar.Ruby.AdvancedFusionEngine.SoulOfMight
@@ -475,4 +474,4 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - Omni.Ruby.AdvancedFusionEngine.Vlar.Magna.SoulOfMight.AlphaWeltallCore
 - Leenex.Ruby.AdvancedFusionEngine.Omni.SoulOfMight
   
-[[[Back to top|recpies#recipes]]]
+[[[Back to top|recipes#recipes]]]
