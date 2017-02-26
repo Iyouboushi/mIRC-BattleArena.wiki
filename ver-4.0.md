@@ -26,6 +26,8 @@
 - Fixed an issue with alchemy [thanks to Pentium320]
 - Fixed an issue with +stat items [thanks to Pentium320]
 - Fixed an issue with certain items being shown under the wrong currencies [thanks to Pentium320]
+- Fixed an issue where the Elite and Super Elite flags weren't being applied to dragons.
+- Added the ability for monsters to have a number of actions per turn. The ActionsPerTurn= flag is placed under [info].
   
 [[[Back to top|ver-4.0#40]]]  
 [[Versions List] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/versions>)]
