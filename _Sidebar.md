@@ -1,12 +1,10 @@
-### Download Links  
+[[Table of contents] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/battle-arena-topics>)]  
 ***
-[Iyouboushi.com](http://iyouboushi.com/projects/programs/mirc-scripts/battle-arena/)  
-[GitHub](https://github.com/Iyouboushi/mIRC-BattleArena/)  
+## Download Links  
+[[Iyouboushi.com](http://iyouboushi.com/projects/programs/mirc-scripts/battle-arena/)]  
+[[GitHub](https://github.com/Iyouboushi/mIRC-BattleArena/)]  
 ***
-### #BattleArena on Esper.Net
+## #BattleArena on Esper.Net
+[[Scoreboard](http://andriocelos.ml/irc/battlearena/scoreboard/)]  
+[[Reddit](https://www.reddit.com/r/BattleArenaIRC/)]
 ***
-[Scoreboard](http://andriocelos.ml/irc/battlearena/scoreboard/)
-***
-[Reddit](https://www.reddit.com/r/BattleArenaIRC/)  
-***
-[Table of contents] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/battle-arena-topics>)
