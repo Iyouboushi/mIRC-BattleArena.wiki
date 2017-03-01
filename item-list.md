@@ -53,10 +53,10 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 | Name | Cost | Sell   | Skill | NPC |
 |:---- | ----:| ------:|:-----:|:---:|
 | Shihei | 500/3000 | 20 | Utsusemi |
-| Sokubaku | 100/1000 | 20 | WeaponLock | BattleMerchant |
-| Hankai | 400/2000 | 100 | SealBreak | BattleMerchant |
-| MirrorShard | 2000/6000 | 200 | MagicMirror | BattleMerchant |
-| Lockpick | 300/3000 | 50 | Lockpicking | BattleMerchant | 
+| Sokubaku | 100/1000 | 20 | WeaponLock | Battle |
+| Hankai | 400/2000 | 100 | SealBreak | Battle |
+| MirrorShard | 2000/6000 | 200 | MagicMirror | Battle |
+| Lockpick | 300/3000 | 50 | Lockpicking | Battle | 
   
 [[[Back to top|item-list#items]]]  
   
@@ -70,36 +70,66 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 | FishOilBroth | 5000/10000 | 2000 | Courier_Carrie |
 | ElvishMedallian | n/a | 2000 | Lirarian | Yes |
 | ElvishCrystal | n/a | 2000 | Lirarian | Yes |
-| AlexanderMateria | 5000/10000 | 1000 | Alexander | | BattleMerchant |
+| AlexanderMateria | 5000/10000 | 1000 | Alexander | | Battle |
 | BahamutMateria | n/a | 1000 | Bahamut |
 | BahamutZeroMateria | n/a | 2000 | BahamutZero | Yes |
-| CarbuncleMateria | 5000/10000 | 1000 | Carbuncle | | BattleMerchant |
-| SolomonRing | 5000/10000 | 1000 | Doomtrain | | BattleMerchant |
-| LuckyBroth | 5000/10000 | 1000 | Falcorr | | BattleMerchant |
-| FenrirMateria | 5000/10000 | 1000 | Fenrir | | BattleMerchant |
-| GarudaMateria | 5000/10000 | 1000 | Garuda | | BattleMerchant |
-| IfritMateria | 5000/10000 | 1000 | Ifrit | | BattleMerchant |
-| LeviathanMateria | 5000/10000 | 1000 | Leviathan | | BattleMerchant |
-| RamuhMateria | 5000/10000 | 1000 | Ramuh | | BattleMerchant |
-| ShivaMateria | 5000/10000 | 1000 | Shiva | | BattleMerchant |
-| TitanMateria | 5000/10000 | 1000 | Titan | | BattleMerchant |
+| CarbuncleMateria | 5000/10000 | 1000 | Carbuncle | | Battle |
+| SolomonRing | 5000/10000 | 1000 | Doomtrain | | Battle |
+| LuckyBroth | 5000/10000 | 1000 | Falcorr | | Battle |
+| FenrirMateria | 5000/10000 | 1000 | Fenrir | | Battle |
+| GarudaMateria | 5000/10000 | 1000 | Garuda | | Battle |
+| IfritMateria | 5000/10000 | 1000 | Ifrit | | Battle |
+| LeviathanMateria | 5000/10000 | 1000 | Leviathan | | Battle |
+| RamuhMateria | 5000/10000 | 1000 | Ramuh | | Battle |
+| ShivaMateria | 5000/10000 | 1000 | Shiva | | Battle |
+| TitanMateria | 5000/10000 | 1000 | Titan | | Battle |
 | GuardContract | 1000/5000 | 100 | Yojimbo | 
 | Pokeball | 10000 | 2000 | Random |
   
 [[[Back to top|item-list#items]]]  
   
 ## Gems  
-
+  
+| Name | Cost | Sell | Currency | Conquest |
+|:---- | ----:| ----:|:-------- |:--------:|
+| Zircon | 100 | 50 | AlliedNotes |
+| Topaz | 100 | 50 | AlliedNotes |
+| Sapphire | 100 | 50 | AlliedNotes |
+| Onyx | 100 | 50 | AlliedNotes |
+| Opal | 100 | 50 | AlliedNotes |
+| Emerald | 100 | 50 | AlliedNotes |
+| Ruby | 100 | 50 | AlliedNotes |
+| Diamond | 100 | 50 | AlliedNotes | True |
   
 [[[Back to top|item-list#items]]]  
   
 ## Keys  
-
+  
+| Name | Chest | Sell |
+|:---- |:----- | -----:|
+| Blue Key | Blue | 50 |
+| Red Key | Red | 50 |
+| Orange Key | Orange | 50 |
+| Green Key | Green | 50 |
+| Gold Key | Gold | 200 |
+| Brown Key | Brown | 80 |
+| Silver Key | Silver | 100 |
+| Purple Key | Purple | 150 |
+| Black Key | Black | 100 |
   
 [[[Back to top|item-list#items]]]  
   
 ## Shop Reset  
-
+  
+| Name | Cost | Sell | Amount | Exclusive | NPC | Conquest |
+|:---- | ----:| ----:|:------:|:---------:|:--- |:--------:|
+| XmasDiscountCard | 5.0 | 45000 | 4500 | Yes | Santa |
+| MiniDiscountCard | 5.0 | 60000 | 5000 | Yes | Discount |
+| DiscountCard | 10.0 | 100000 | 5000 | Yes | Discount |
+| Beedle'sDiscountCard | 15.0 | 140000 | 5000 | Yes | Beedle |
+| BronzeDiscountCard | 15.0 | 160000 | 5000 | Yes | Discount | True |
+| SilverDiscountCard | 20.0 | 200000 | 5000 | Yes | Discount | True |
+| UltraDiscountCard | 30.0 | 300000 | 5000 | Yes | Discount | True |
   
 [[[Back to top|item-list#items]]]  
   
