@@ -134,7 +134,27 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 [[[Back to top|item-list#items]]]  
   
 ## Runes  
-
+  
+| Name | Sell | Augment |
+|:---- | ----:|:------- |
+| EthRune | 200 | HurtEthereal |
+| MtlRune | 200 | IgnoreMetalDefense |
+| RenRune | 200 | RenkeiBonus |
+| MeRune | 200 | MeleeBonus |
+| TeRune | 200 | TechBonus |
+| MaRune | 200 | MagicBonus |
+| HiRune | 200 | AdditionalHit |
+| GeRune | 200 | GemConvert |
+| SmnRune | 200 | EnhanceSummons |
+| DrnRune | 200 | Drain |
+| ItmRune | 150 | EnhanceItems |
+| NinRune | 300 | UtsusemiBonus |
+| IgDef | 300 | IgnoreDefense |
+| IgDefRune | 300 | IgnoreDefense |
+| TurtleRune | 200 | EnhanceDefender |
+| DragonRune | 200 | EnhanceAggressor |
+| EleRune | 200 | EnhanceElementalDefense |
+| RngRune | 200 | EnhanceRanged |
   
 [[[Back to top|item-list#items]]]  
   
