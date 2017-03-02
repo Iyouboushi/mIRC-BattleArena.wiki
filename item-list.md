@@ -4,9 +4,9 @@
   
 Most items are tied to certain Shop NPCs. If they're missing or captured, then they cannot be bought until the NPC is back. Also, item prices also depend on if Kill Coins are active or not, which will be noted here. Keep in mind that these are the default prices.  
   
-[[[Healing items|healing-items]]] [[[Battle Items|battle-items]]] [[[Misc Items|misc-items]]] [[[Mech Items|mech-items]]]  
+[[[Healing items|healing-items]]] [[[Battle Items|battle-items]]] [[[Misc Items|misc-items]]] [[[Mech Items|mech-items]]] [[[Accessories|accessories-list]]]  
    
-[[[Food Items|item-list#food-items]]] [[[Consumables|item-list#consumables]]] [[[Summon|item-list#summon]]] [[[Gems|item-list#gems]]] [[[Keys|item-list#keys]]] [[[Shop Reset|item-list#shop-reset]]] [[[Runes|item-list#runes]]] [[[Accessories|item-list#accessories]]] [[[Random|item-list#random]]]  
+[[[Food Items|item-list#food-items]]] [[[Consumables|item-list#consumables]]] [[[Summon|item-list#summon]]] [[[Gems|item-list#gems]]] [[[Keys|item-list#keys]]] [[[Shop Reset|item-list#shop-reset]]] [[[Runes|item-list#runes]]] [[[Random|item-list#random]]]  
 [[[Special Items|item-list#special-items]]] [[[Instruments|item-list#instruments]]] [[[Songs|item-list#songs]]] [[[Halloween|item-list#halloween]]] [[[Torment|item-list#torment]]] [[[Ammo|item-list#ammo]]] [[[Trading Cards|item-list#trading-cards]]]  
   
 ***
@@ -50,8 +50,8 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 ## Consumables  
   
-| Name | Cost | Sell   | Skill | NPC |
-|:---- | ----:| ------:|:-----:|:---:|
+| Name | Cost | Sell   | Skill | Merchant |
+|:---- | ----:| ------:|:-----:|:--------:|
 | Shihei | 500/3000 | 20 | Utsusemi |
 | Sokubaku | 100/1000 | 20 | WeaponLock | Battle |
 | Hankai | 400/2000 | 100 | SealBreak | Battle |
@@ -62,8 +62,8 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 ## Summon  
   
-| Name | Cost | Sell   | Summon | Exclusive | NPC |
-|:---- | ----:| ------:|:------:| ---------:|:--- |
+| Name | Cost | Sell | Summon | Exclusive | Merchant |
+|:---- | ----:| ----:|:------:| ---------:|:--------:|
 | DarkMagicianCard | 5000/10000 | 1000 | Dark_Magician |
 | BusterBladerCard | 5000/10000 | 1000 | Buster_Blader |
 | BlueEyesCard | 5000/10000 | 1000 | Blue_Eyes |
@@ -121,8 +121,8 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 ## Shop Reset  
   
-| Name | Cost | Sell | Amount | Exclusive | NPC | Conquest |
-|:---- | ----:| ----:|:------:|:---------:|:--- |:--------:|
+| Name | Cost | Sell | Amount | Exclusive | Merchant | Conquest |
+|:---- | ----:| ----:|:------:|:---------:|:--------:|:--------:|
 | XmasDiscountCard | 5.0 | 45000 | 4500 | Yes | Santa |
 | MiniDiscountCard | 5.0 | 60000 | 5000 | Yes | Discount |
 | DiscountCard | 10.0 | 100000 | 5000 | Yes | Discount |
@@ -158,16 +158,11 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 [[[Back to top|item-list#items]]]  
   
-## Accessories  
-
-  
-[[[Back to top|item-list#items]]]  
-  
 ## Random  
 These items, when used, will give the target a random item in the game.  
   
-| Name | Cost | Sell | Exclusive | Currency | NPC |
-|:----- | ----:| ---:|:---------:|:-------- |:---- |
+| Name | Cost | Sell | Exclusive | Currency | Merchant |
+|:----- | ----:| ---:|:---------:|:-------- |:--------:|
 | Pirate'sPlunder | 0 | 2000 | Yes | | |
 | BronzeBoosterSet | 1000 | 1 | Yes | AlliedNotes | |
 | Present | 0/100000 | 7000 | | | Santa |
@@ -239,31 +234,124 @@ These items, when used, will give the target a random item in the game.
 [[[Back to top|item-list#items]]]  
   
 ## Instruments  
-
+  
+| Name | Cost | Sell | Merchant |
+|:---- | ----:| ----:|:--------:|
+| Flute | 2000 | 500 | Song |
+| Harp | 5000 | 1000 | Song |
+| Lute | 5000 | 1000 | Song |
+| Clarinet | 5000 | 1000 | Song |
+| Ocarina | 5000 | 1000 | Song |
   
 [[[Back to top|item-list#items]]]  
   
 ## Songs  
-
+  
+| Name | Cost | Sell | Merchant | Exclusive |
+|:---- | ----:| ----:|:--------:|:---------:|
+| Songsheet:Knight'sMinne | 10000 | 1000 | Song | Yes |
+| Songsheet:Army'sPaeon | 15000 | 1500 | Song | Yes |
+| Songsheet:FoeLullaby | 0 | 2500 | Song | Yes |
+| Songsheet:ToxicMelody | 0 | 2500 | Song | Yes |
+| Songsheet:SongOfPeace | 15000 | 2500 | Song | Yes |
   
 [[[Back to top|item-list#items]]]  
   
 ## Halloween  
-
+  
+| Name | Cost | Sell | Currency | Exclusive |
+|:---- | ----:| ----:|:--------:|:---------:|
+| SpookyHat | 25 | 0 | CandyCorn | Yes |
+| SpookyCostume | 25 | 0 | CandyCorn | Yes |
+| SpookyLeggings | 25 | 0 | CandyCorn | Yes |
+| SpookyGloves | 25 | 0 | CandyCorn | Yes |
+| SpookyBoots | 25 | 0 | CandyCorn | Yes |
+| PumpkinPie | 10 | 10 | CandyCorn | Yes |
+| BagOfCandy | 5 | 50 | CandyCorn | Yes |
+| Witch'sBrew | 10 | 50 | CandyCorn | Yes |
+| PumpkinBomb | 20 | 100 | CandyCorn |
   
 [[[Back to top|item-list#items]]]  
   
 ## Torment  
-
+  
+| Name | Torment Level | Minimum Level |
+|:---- | -------------:| -------------:|
+| TormentOrb1 | 1 | 500 |
+| TormentOrb2 | 2 | 1000 |
+| TormentOrb3 | 3 | 1500 |
+| TormentOrb4 | 4 | 2000 |
+| TormentOrb5 | 5 | 2500 |
+| TormentOrb6 | 6 | 3000 |
+| TormentOrb7 | 7 | 3500 |
+| TormentOrb8 | 8 | 4000 |
+| TormentOrb9 | 9 | 4500 |
+| TormentOrb10 | 10 | 5000 |
+| TormentOrb11 | 11 | 5500 |
+| TormentOrb12 | 12 | 6000 |
+| TormentOrb13 | 13 | 6500 |
+| TormentOrb14 | 14 | 7000 |
+| TormentOrb15 | 15 | 7500 |
+| TormentOrb20 | 20 | 10000 |
+| TormentOrb25 | 25 | 12500 |
+| TormentOrb30 | 30 | 15000 |
+| TormentOrb35 | 35 | 17500 |
+| TormentOrb40 | 40 | 20000 |
+| TormentOrb50 | 50 | 25000 |
+| TormentOrb60 | 60 | 30000 |
+| TormentOrb70 | 70 | 40000 |
+| TormentOrb80 | 80 | 50000 |
+| TormentOrb90 | 90 | 60000 |
+| TormentOrb100 | 100 | 70000 |
+| AnguishOrb | ???? | 5000 |
+| MiseryOrb | ???? | 5000 |
   
 [[[Back to top|item-list#items]]]  
   
 ## Ammo  
-
+  
+| Name | Cost | Sell | Exclusive |
+|:---- | ----:| ----:|:---------:|
+| Arrow | 2500/5000 | 250 | Yes |
+| ShotgunShell | 1250/3000 | 125 | Yes |
+| DragonfireShell | 1250/3000 | 125 | Yes |
+| Bullet | 1250/3000 | 250 | Yes |
+| IceAmmo | 2500/5000 | 250 | Yes |
+| FireAmmo | 2500/5000 | 250 | Yes |
+| ElectricAmmo | 2500/5000 | 250 | Yes |
+| ExplosionAmmo | 2500/5000 | 250 | Yes |
+| Reagent | 1250/3000 | 100 | Yes |
+| RocketAmmo | 10000/20000 | 1000 | Yes |
   
 [[[Back to top|item-list#items]]]  
   
 ## Trading Cards  
-
+These are bought with Allied Notes, though not all can be bought.  
+  
+| Name | Cost | Sell | Rarity | Numbers | Merchant |
+|:---- | ----:| ----:|:------:| -------:|:--------:|
+| TradingCard-001 | 500 | 100 | 1 | 1.2.1.1 | Cardian |
+| TradingCard-002 | 600 | 100 | 1 | 2.1.1.1 | Cardian |
+| TradingCard-003 | 700 | 100 | 1 | 4.4.2.3 | Cardian |
+| TradingCard-004 | 800 | 100 | 1 | 2.2.2.7 | Cardian |
+| TradingCard-005 | 1000 | 100 | 1 | 3.4.3.3 | Cardian |
+| TradingCard-006 | 0 | 100 | 1 | 4.2.3.4 |
+| TradingCard-007 | 0 | 100 | 2 | 5.2.4.3 |
+| TradingCard-008 | 0 | 100 | 2 | 3.5.3.4 |
+| TradingCard-009 | 0 | 100 | 1 | 3.3.4.3 |
+| TradingCard-010 | 0 | 100 | 1 | 3.4.2.5 |
+| TradingCard-011 | 0 | 100 | 1 | 4.3.3.3 |
+| TradingCard-012 | 0 | 100 | 1 | 2.5.2.5 |
+| TradingCard-013 | 0 | 100 | 1 | 5.2.5.2 |
+| TradingCard-014 | 0 | 100 | 1 | 2.2.5.5 |
+| TradingCard-015 | 0 | 100 | 1 | 1.3.7.2 |
+| TradingCard-016 | 0 | 100 | 1 | 1.1.4.7 |
+| TradingCard-017 | 0 | 100 | 1 | 4.6.1.3 |
+| TradingCard-018 | 0 | 100 | 1 | 4.2.4.5 |
+| TradingCard-019 | 0 | 100 | 1 | 6.2.2.4 |
+| TradingCard-020 | 0 | 100 | 2 | 2.3.6.7 |
+| TradingCard-021 | 0 | 100 | 2 | 7.2.3.6 |
+| TradingCard-022 | 0 | 100 | 2 | 3.6.7.2 |
+| TradingCard-042 | 0 | 100 | 5 | 12.12.12.12 |
   
 [[[Back to top|item-list#items]]]
