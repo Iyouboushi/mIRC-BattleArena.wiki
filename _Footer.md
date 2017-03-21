@@ -1,1 +1,1 @@
-[[Back to the table of contents] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/battle-arena-topics>)]
+[[[Back to the list of topics|battle-arena-topics]]]
