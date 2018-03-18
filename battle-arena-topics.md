@@ -39,6 +39,8 @@
 [[Dungeons|dungeons]]  
 [[Dragon Hunting|dragon-hunts]]  
 [[Torment Battles|torment-battles]]  
+[[Cosmic Battles|cosmic-battles]]  
+[[Mythic Weapon|mythic-weapon]]  
   
 [[[Back to top|battle-arena-topics#table-of-contents]]]  
   
