@@ -79,4 +79,9 @@ Augments: At level 5 Beastmaster gains the EnhanceBloodpact augment. At level 10
 Aim for the top of the wrestling federation and perform your stunning wrestling moves upon your enemies! This style will allow you to use **!wrestle targetname** command as many times as your style is currently leveled as well as enhance your hand to hand attacks. Note that wrestling cannot KILL a target, only hurt and stun.  
   
 Cost: 15 Black Orbs  
-Augments: At level 5 Wrestlemania gains the EnhanceHandToHand
+Augments: At level 5 Wrestlemania gains the EnhanceHandToHand  
+
+**HIGH ROLLER**  
+Info to be added soon.  
+
+Cost: 15 Black Orbs
