@@ -1,23 +1,23 @@
-- [[HandToHand] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#handtohand>)]
-- [[Swords] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#swords>)]
-- [[Whips] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#whips>)]
-- [[Guns] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#guns>)]
-- [[Rifles] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#rifles>)]
-- [[Bows] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#bows>)]
-- [[Katanas] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#katanas>)]
-- [[Wands] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#wands>)]
-- [[Staves] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#staves>)]
-- [[Glyphs] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#glyphs>)]
-- [[Spears] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#spears>)]
-- [[Scythes] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#scythes>)]
-- [[GreatSwords] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#greatswords>)]
-- [[Axes] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#axes>)]
-- [[GreatAxes] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#greataxes>)]
-- [[Daggers] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#daggers>)]
-- [[Hammers] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#hammers>)]
-- [[Lightsabers] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#lightsabers>)]
-- [[Bats] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#bats>)]
-- [[Misc] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons#misc>)]
+- [[[HandToHand|list-of-weapons#handtohand]]]
+- [[[Swords|list-of-weapons#swords]]]
+- [[[Whips|list-of-weapons#whips]]]
+- [[[Guns|list-of-weapons#guns]]]
+- [[[Rifles|list-of-weapons#rifles]]]
+- [[[Bows|list-of-weapons#bows]]]
+- [[[Katanas|list-of-weapons#katanas]]]
+- [[[Wands|list-of-weapons#wands]]]
+- [[[Staves|list-of-weapons#staves]]]
+- [[[Glyphs|list-of-weapons#glyphs]]]
+- [[[Spears|list-of-weapons#spears]]]
+- [[[Scythes|list-of-weapons#scythes]]]
+- [[[GreatSwords|list-of-weapons#greatswords]]]
+- [[[Axes|list-of-weapons#axes]]]
+- [[[GreatAxes|list-of-weapons#greataxes]]]
+- [[[Daggers|list-of-weapons#daggers]]]
+- [[[Hammers|list-of-weapons#hammers]]]
+- [[Lightsabers|list-of-weapons#lightsabers]]]
+- [[[Bats|list-of-weapons#bats]]]
+- [[[Misc|list-of-weapons#misc]]]
   
 ***
   
@@ -32,7 +32,7 @@
 - Oatixur
 - AntlionClaws
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Swords
 - ForgedSword
@@ -55,7 +55,7 @@
 - Z-Sword+1
 - Mastermune
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Whips
 - BlackWhip
@@ -68,7 +68,7 @@
 - Vampire_Killer+1
 - DemonWhip+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Guns
 - HandGun
@@ -86,7 +86,7 @@
 - SamuraiEdge-E
 - SamuraiEdge-M
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Rifles
 - HuntingRifle
@@ -101,7 +101,7 @@
 - RocketLauncher
 - Thunderclap
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Bows
 - WoodenBow
@@ -114,7 +114,7 @@
 - CompoundBow
 - CompoundBow+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Katanas
 - SmallKatana
@@ -136,7 +136,7 @@
 - Lazarus
 - Ichimonji-Yofusa
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Wands
 - WoodenWand
@@ -149,7 +149,7 @@
 - Aedold
 - Seveneyes
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Staves
 - WoodenStaff
@@ -160,14 +160,14 @@
 - Laevatein+1
 - BahamutsStaff+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Glyphs
 - MagicGlyphs
 - Glyphs
 - Glyphs+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Spears
 - FightingSpear
@@ -180,7 +180,7 @@
 - Upukirex
 - Ryunohige+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Scythes
 - FightingScythe
@@ -191,7 +191,7 @@
 - Xbalanque
 - Apocalypse+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## GreatSwords
 - GreatForgedSword
@@ -204,7 +204,7 @@
 - Macbain
 - Ragnarok+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Axes
 - IronAxe
@@ -213,7 +213,7 @@
 - Kerehcatl
 - Guttler+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## GreatAxes
 - GreatIronAxe
@@ -222,7 +222,7 @@
 - Lightreaver
 - Bravura+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Daggers
 - SmallDagger
@@ -237,7 +237,7 @@
 - Kikoku+1
 - Kannagi+1
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Hammers
 - BronzeHammer
@@ -248,22 +248,22 @@
 - Daedalus+1
 - Mjolnir
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Lightsabers
 - BlueLightsaber
 - Lightsaber
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Bats
 - BaseballBat
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ## Misc
 - ProtonPack
 
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/list-of-weapons>)]
+[[[Back to top|list-of-weapons]]]
 
 ***
