@@ -9,7 +9,7 @@ This skill will allow you to use gems to create items. Each level of this skill 
   
 Use **!view-info alchemy list** to get a list of items you can craft and **!view-info alchemy (item)** to view the ingredients necessary.  
   
-The recipe list can also be found [[[here|recipes]]].  
+The recipe list can also be found [[[here.|recipes]]]  
   
 **Base Cost:** 400 Red Orbs  
 **Type:** Passive  
