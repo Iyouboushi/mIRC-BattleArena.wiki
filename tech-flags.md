@@ -104,7 +104,7 @@ CanDodge is a flag that allows a tech to be able to be dodged or not. If set to 
 **DeathChance=**  
 Used for Death or Death-AOE techs. This works as a percent, from 1 up to 100.  
   
-**Spell=**
+**Spell=**  
 This is used to mark spells for the DoubleCast and SwiftCast skills.
   
 **Prescript=**  
