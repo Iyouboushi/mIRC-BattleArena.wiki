@@ -1,6 +1,7 @@
 ***
 ### Mythic Weapons
 ***
+[[[Mythic Upgrades|mythic-weapon#upgrade-costs]]]  
 Mythic weapons are weapons that you can adjust the properties and upgrade using a special currency known as Odinmarks. Odinmarks are found by fighting Cosmic Battles.  
 
 Here is a list of commands for Mythic Weapons:
@@ -36,7 +37,7 @@ Here is a list of commands for Mythic Weapons:
 >!mythic tech remove techname
 - To remove a technique from the mythic.  
 
-**UPGRADE COSTS**
+#### UPGRADE COSTS
 - +5 BasePower - 10 OdinMarks
 - +1 Hit - 50 OdinMarks
 - +1 IgnoreDefense - 50 OdinMarks
@@ -47,4 +48,6 @@ Here is a list of commands for Mythic Weapons:
 There is a limit to each of these, which the bot should tell you when you try to upgrade. You can only have ONE element, but it can be changed at anytime as long as you have 10 Odinmarks.  
 
 **Technique Restrictions**  
-Mythics can only have 10 techniques total. Valid techniques are any technique in the game that you can buy via the shop (it must have a cost) and that you already know. If you need more you can remove an old one first.
+Mythics can only have 10 techniques total. Valid techniques are any technique in the game that you can buy via the shop (it must have a cost) and that you already know. If you need more you can remove an old one first.  
+
+[[[Back to top|mythic-weapon#mythic-weapons]]]
