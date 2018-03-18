@@ -1,7 +1,7 @@
 ***
 ### TORMENT BATTLES
 ***
-Torment Battles, aka the end game idea, are special battles where players have to defeat three waves of monsters (5 monsters each way, though waves 2 and 3 have a 50% chance of replacing 1 monster with a boss). The monsters that can show up can literally be any non-generated boss or monster that is currently in the game.  
+Torment Battles, aka the end game idea, are special battles where players have to defeat three waves of monsters (5 monsters each wave, though waves 2 and 3 have a 50% chance of replacing 1 monster with a boss). The monsters that can show up can literally be any non-generated boss or monster that is currently in the game.  
   
 **HOW TO ENTER**  
 To enter a Torment Battle a player needs a Torment Orb. Currently there are up to level 60 orbs (TormentOrb1, TormentOrb2, etc) and each one increases the Torment Level by 1, until Torment Level 25. After that, it increases by 5 up until Torment Level 40, where it increases by 10. Each level represents level 500, so a Torment Orb 2 is level 1000 monsters inside the battle. A Torment Orb 5 is level 2500 and a level 10 is 5000.  
