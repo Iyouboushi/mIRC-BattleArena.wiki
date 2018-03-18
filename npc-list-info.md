@@ -260,4 +260,4 @@ The younger brother of Yoruichi Shihouin and the 23rd head of the Shihouin Clan.
 **Zero – protagonist from the Mega Man X game series**  
 A robot who wears red and white armor with blonde hair and wields a powerful beam saber in hand.  
   
-[[Back to top] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/npc-list-info>)]
+[[[Back to top|npc-list-info]]]
