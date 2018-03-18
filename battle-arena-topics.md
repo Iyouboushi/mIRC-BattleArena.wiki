@@ -18,6 +18,7 @@
 ## Getting Started  
 [[Overview|overview]] (i.e. WHAT IS BATTLE ARENA?)  
 [[Starting Out And Character Commands|starting-out]] (i.e. how do I join and what do I do?)  
+[[Daily Login|daily-logins]]  
   
 [[[Back to top|battle-arena-topics#table-of-contents]]]  
   
