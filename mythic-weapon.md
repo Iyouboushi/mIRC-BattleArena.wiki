@@ -38,6 +38,7 @@ Here is a list of commands for Mythic Weapons:
 - To remove a technique from the mythic.  
 
 #### UPGRADE COSTS
+***
 - +5 BasePower - 10 OdinMarks
 - +1 Hit - 50 OdinMarks
 - +1 IgnoreDefense - 50 OdinMarks
