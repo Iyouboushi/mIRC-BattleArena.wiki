@@ -78,4 +78,7 @@ These are the special items that can be crafted using the items from the Horadri
 | WakidoSune-Ate | KogaKyahan | Spaekona'sSabots |
 | TotemicGaiters |
 
+| Ultimate Armor |
+|:-------------- |
+| DensetsuNoYoroi |
 - Note: Reforged Legendary Armor requires a certain Clom's Tale number.
