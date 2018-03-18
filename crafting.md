@@ -9,7 +9,7 @@ This skill will allow you to use gems to create items. Each level of this skill 
   
 Use **!view-info alchemy list** to get a list of items you can craft and **!view-info alchemy (item)** to view the ingredients necessary.  
   
-The recipe list can also be found [[here] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/recipes>)].  
+The recipe list can also be found [[[here|recipes]]].  
   
 **Base Cost:** 400 Red Orbs  
 **Type:** Passive  
@@ -19,4 +19,4 @@ There is also a set of armor than can increase the chance of successfully creati
   
 Chef'sHat - ApprenticeSmock - ApprenticeGloves - ApprenticeChausses - ApprenticePattens  
   
-[[Back to the list of contents] (<https://github.com/Iyouboushi/mIRC-BattleArena/wiki/battle-arena-topics>)]
+[[[Back to the list of contents|battle-arena-topics]]]
