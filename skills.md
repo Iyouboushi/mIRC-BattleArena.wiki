@@ -116,7 +116,7 @@ This skill will increase overall damage against monsters by 2% per skill level
 **DieHard** [Enhancement Point Skill]  
 You are a little harder to kill. With this skill there is a 1% chance per skill level of surviving a blow that would normally kill you.  
   
-[Back to top|skills#skills]  
+[[[Back to top|skills#skills]]]  
   
 ***
 ### Active Skills
@@ -286,7 +286,7 @@ This skill will allow players to gain a natural armor in battle. The amount it w
 **TabulaRasa - !tabularasa (target)** [Enhancement Point Skill]  
 This skill will attempt to inflict a target with amensia. The chance of success is 40 + (skill level) %  
   
-[Back to top|skills#skills]  
+[[[Back to top|skills#skills]]]  
   
 ***
 ### Resistance Skills
@@ -301,7 +301,7 @@ Like Passive skills, these skills are always on.  All of them do the same thing 
 
 - There is one exception.  Resist-Curse will not protect you when a terrible curse falls upon the battlefield (an occasional event).  
   
-[Back to top|skills#skills]  
+[[[Back to top|skills#skills]]]  
   
 ***
 ### Killer Trait Skills
