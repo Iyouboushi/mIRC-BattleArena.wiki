@@ -4,10 +4,10 @@
 ***
 There are four types of skills in this bot: Passive Skills that are always on, Active Skills that have commands, Resists that help you resist against various status types found in the bot and Killer Traits that help you deal more melee damage to certain monster families. Each skill has a maximum level that you can obtain in it. Some active skills can only be used once every certain number of minutes. Of course you must first purchase the skills in the shop before you can use them. Certain active skills need to be equipped. More on that in the active skills section.
   
-[Passive Skills|skills#passive-skills]  
-[Active Skills|skills#active-skills]  
-[Resistance Skills|skills#resistance-skills]  
-[Killer Skills|skills#killer-trait-skills]  
+[[[Passive Skills|skills#passive-skills]]]  
+[[[Active Skills|skills#active-skills]]]  
+[[[Resistance Skills|skills#resistance-skills]]]  
+[[[Killer Skills|skills#killer-trait-skills]]]  
   
 ***
 ### Passive Skills
