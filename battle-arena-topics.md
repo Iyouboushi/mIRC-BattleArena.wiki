@@ -42,6 +42,7 @@
 [[Torment Battles|torment-battles]]  
 [[Cosmic Battles|cosmic-battles]]  
 [[Mythic Weapon|mythic-weapon]]  
+[[Besieged Battles|besieged-battles]]  
   
 [[[Back to top|battle-arena-topics#table-of-contents]]]  
   
