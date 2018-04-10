@@ -183,6 +183,9 @@ Will return a list of active dragons hiding in lairs across the world, if there 
 !dragon hunt  
 This command will attempt to search for a dragon's lair. If found it will begin a battle that players can join in order to try and defeat the dragon. This command can be used once an hour.  
   
+!monster strength  
+This command will show the estimated strength of the monster army, which can signal when a Besieged battle will happen.  
+  
 ## DCC Chat exclusive Commands
 
 These commands will only work if the bot is running in DCC Chat mode.  
