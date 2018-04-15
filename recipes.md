@@ -28,7 +28,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - DunceCap.Cloth.Ectoplasm
 - Dyanmite.Ruby.Red_Fang.Fire_Flower
 - HolyHandGrenade.Diamond.Holy_Water.Thunder_Orb.Dynamite
-- Eggnog.Sapphire.SmallEgg.Rum.Milk
+- Eggnog.Sapphire.SmallEgg.SpicedRum.Milk
   
 [[[Back to top|recipes#recipes]]]  
   
