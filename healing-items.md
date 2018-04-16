@@ -7,8 +7,8 @@
   
 Below is a list of healing items. Single healing amount is based on HP percents. Some items will have a different base cost depending on if you use the kill coin system or not. The items are single target, unless they can be used with the Fullbring skill. You need a certain skill level for most items. Certain items being available also depends on if players or monsters are in control of the conquest. The Senzu item cost depends on the garden's level.  
 
-| Name | Heal Amount | Cost | Sell | Fullbring | Level | Amount | Conquest/Season |
-|:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:---------------:|
+| Name | Heal Amount | Cost | Sell | Fullbring | Level | Amount | Conquest |
+|:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
 Potion | 3% | 30 | 15 | Yes | 1 | 50 | No
 Vital Star | 10% | 150 | 40 | Yes | 1 | 75| No
 X-Potion | 15% | 300/3000 | 100 | Yes | 2 | 150 | No
@@ -42,8 +42,8 @@ Super-Ether | 320 | 1500/15,000 | 750 | Yes | 5 | 100 | Yes
 ***
 A small list of the IG Gauge restore items.  
 
-| Name | Amount | Cost | Sell | Conquest/Season |
-|:----:|:------:|:----:|:----:|:-------------:|
+| Name | Amount | Cost | Sell | Conquest |
+|:----:|:------:|:----:|:----:|:--------:|
 Ignition Star | 20 | 4000/30,000 | 1000 | No
 Large Ignition Star | 50 | 7000/50,000 | 1500 | Yes
 Xmas Star | 10 | 1000 | 800 | December
