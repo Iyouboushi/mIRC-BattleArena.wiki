@@ -20,7 +20,7 @@ Bruce's Juice | Single | 100% | Chest only | 3000 | Yes | 5 | 2000 | No
 Candy Corn | Single | 4% | n/a | 50 | No | n/a | n/a | October
 Candy Cane | Single | 40% | 1750 | 200 | Yes | 5 | 1500 | December
   
-[[[Back to top|healing-items]]]  
+[[[Back to top|healing-items#healing-items]]]  
   
 ***
 #### TP Restore Items  
@@ -35,7 +35,7 @@ Mid-Ether | Single | 120 | 500/5000 | 200 | Yes | 3 | 60 | Yes
 Hi-Ether | Single | 160 | 750/7500 | 350 | Yes | 5 | 80 | Yes
 Super-Ether | Single | 320 | 1500/15,000 | 750 | Yes | 5 | 100 | Yes
   
-[[[Back to top|healing-items]]]  
+[[[Back to top|healing-items#healing-items]]]  
   
 ***
 #### IG Restore Items  
@@ -47,7 +47,7 @@ Ignition Star | Single | 20 | 4000/30,000 | 1000 | No
 Large Ignition Star | Single | 50 | 7000/50,000 | 1500 | Yes
 Xmas Star | Single | 10 | 1000 | 800 | December
   
-[[[Back to top|healing-items]]]  
+[[[Back to top|healing-items#healing-items]]]  
   
 ***
 #### Other Healing Items
@@ -60,3 +60,5 @@ Box of Tissues | Single | Clear Status | n/a | 100 | No
 Bottled Fairy | Single | Revive (35%) | 5000/15,000 | 2000 | No
 Phoenix Down | Single | Revive (50%) | 7000/20,000 | 2000 | No
 Gold Orb | Single | Auto-Revive (50%) | 3000/10,000 | 1000 | No
+  
+[[[Back to top|healing-items#healing-items]]]  
