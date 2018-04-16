@@ -1,10 +1,10 @@
-[[[Healing Items|healing-items#healing-items]]]  
-[[[TP Restore|healing-items#tp-restore-items]]]  
-[[[IG Restore|healing-items#ig-restore-items]]]  
-[[[Other Healing Items|healing-items#other-healing-items]]]  
 ***
 #### Healing Items  
 ***
+[[[TP Restore|healing-items#tp-restore-items]]]
+[[[IG Restore|healing-items#ig-restore-items]]]
+[[[Other Healing Items|healing-items#other-healing-items]]]  
+  
 Below is a list of healing items. Single healing amount is based on HP percents. Some items will have a different base cost depending on if you use the kill coin system or not. The items are single target, unless they can be used with the Fullbring skill. You need a certain skill level for most items. Certain items being available also depends on if players or monsters are in control of the conquest. The Senzu item cost depends on the garden's level.  
 
 | Name | Target | Heal Amount | Cost | Sell | Fullbring | Level | Amount | Conquest Item |
