@@ -29,8 +29,12 @@ These are the dungeons found within the Battle Arena.
 | Antlion's Den | AntlionKey | 20 | 3 |
 | Haukke Manor | HaukkeManorKey | 50 | 4 |
 | Pirate's Cove | SaltyMap | 50 | 3 |
+| The Phantom Train | TrainTicket | 100 | 3 |
 | The Pyramid of Kan-ra | Kan-raHand | 100 | 3 |
 | Lost City of the Ancients | AncientMap | 100 | 3 |
+| The Lost Tower of the Ancients fl 1 | LostTowerKey-01 | 100 | 3 |
+| The Lost Tower of the Ancients fl 2 | LostTowerKey-02 | 100 | 3 | Wandering Bard | 
+| The Lost Tower of the Ancients fl 3 | LostTowerKey-03 | 100 | 3 |
 | Impact Crater | ChozoArtifacts | 500 | 2 | Samus Aran |
 | The Tomb of Terror | TerrorKey | 1000 | 3 |
 | Hullbreaker Isle | Hullbreaker_Isle-Map | 5000 | 3 | Lara Croft or Jack Sparrow |
