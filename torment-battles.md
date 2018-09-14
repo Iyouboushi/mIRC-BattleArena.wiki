@@ -53,6 +53,7 @@ These are the special items that can be crafted using the items from the Horadri
 | Blueprints:Mandau+1 | Blueprints:Kikoku+1 | Blueprints:Kannagi+1 |
 | Blueprints:Daedalus+1 | Blueprints:Seveneyes | Blueprints:Thunderclap |
 | Blueprints:Mastermune | Hero'sWorth | Jedi'sTreasure |
+| CodexOfTheHoradric | 
 
 |      | Legendary Armor |      |
 |:---- |:--------------- |:---- |
