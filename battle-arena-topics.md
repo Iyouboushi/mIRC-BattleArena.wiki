@@ -119,8 +119,8 @@
 [[[Back to top|battle-arena-topics#table-of-contents]]]  
   
 ## Bot Modes 
-[[DCC Mode|dccmode]]  
-[[Twitch Mode|twitchmode]]  
+[[DCC Mode|dcc-mode]]  
+[[Twitch Mode|twitch-mode]]  
 [[[Back to top|battle-arena-topics#table-of-contents]]] 
 
 ## Technical Information 
