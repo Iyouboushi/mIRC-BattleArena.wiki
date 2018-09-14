@@ -24,49 +24,51 @@ So now you're wondering what the various styles are and what they do in-game. He
 **TRICKSTER**  
 This style will enhance the amount of style points you get for taunting. Higher levels of Trickster will increase the amount of style points you get. It'll also give you a bonus to your speed when the bot generates the turn order. Higher levels of the style will result in a bigger increase in speed, thus giving you a better chance of getting your turn earlier. When equipped with this style there's also a (style level)% chance of dodging attacks.
 
-| Cost | Augments | Additional Skills | 
+| Cost | Augments | Additional Skills/Commands | 
 |:---- |:----:|:------:| 
 | Start with this style | EnhanceDodge at level 5, EnhanceStylePoints at 10 | None |
 
-
-Cost: – Players start with this style  
-Augments: At level 5 Trickster will gain the EnhanceDodge augment. At level 10 it will have EnhanceDodge and EnhanceStylePoints  
-  
 **WEAPONMASTER**  
 The Weapon Master will enhance melee attacks of all weapon types. It does this by increasing the random damage added onto every melee attack and by enhancing the mastery skill slightly. The amount increases each time the style levels.  
   
-Cost: – Players start with this style  
-Augments: At level 5 Weaponmaster will gain the EnhanceParry augment.  
-  
+| Cost | Augments | Additional Skills/Commands | 
+|:---- |:----:|:------:| 
+| Start with this style | EnhanceParry at level 5 | None |
+ 
 **GUARDIAN**  
 This style will decrease the amount of damage you take by a percent each level (up to 60% max).  
-  
-Cost: – Players start with this style  
-Augments: At level 5 Guardian will gain the EnhanceBlocking augment. At level 10 it will have EnhanceBlocking and EnhanceDefender.  
+
+| Cost | Augments | Additional Skills/Commands | 
+|:---- |:----:|:------:| 
+| Start with this style | EnhanceBlocking at level 5, EnhanceDefender at 10 | None |  
   
 **SPELLMASTER**  
 This will enhance magic by roughly 11% per level (up to 90% max).  
-  
-Cost: 6 Black Orbs  
-Augments: At level 5 Guardian will gain the EnhanceBloodSpirit augment. At level 10 it will have EnhanceBloodSpirit, EnhanceStaff, EnhanceWand, and EnhanceGlyph.  
+
+| Cost | Augments | Additional Skills/Commands | 
+|:---- |:----:|:------:| 
+| 6 Black Orbs | EnhanceBloodSpirit at level 5, EnhanceStaff, EnhanceWand and EndhanceGlyph at 10 | None |  
   
 **DOPPELGANGER**  
 This style will enhance your shadow clone ability, giving your clone more health. The amount of health the clone gets goes up with each level of the style, up to 100%. Also, with this style equipped it is possible to control your shadow clones by using the !shadow command on the clone's turn. Shadow commands are: **!shadow attack (target)**, **!shadow taunt (target)**, **!shadow tech (tech name) (target)**, **!shadow skill (skillname) (target if necessary)**  
-  
-Cost: 5 Black Orbs  
-Augments: This style has no aguments.  
+ 
+| Cost | Augments | Additional Skills/Commands | 
+|:---- |:----:|:------:| 
+| 5 Black Orbs | none | !Shadow Attack, !Shadow Taunt, !Shadow Tech, !Shadow Skill |
   
 **HITEN MITSURUGI-RYU**  
 This style will enhance melee and tech damage done with katana weapons and enhance speed at battle turn generation.  
-  
-Cost: 5 Black Orbs  
-Augments: At level 5 this style will gain the EnhanceDodge augment.  
+
+| Cost | Augments | Additional Skills/Commands | 
+|:---- |:----:|:------:| 
+| 5 Black Orbs | EnhanceDodge at level 5 | none |
   
 **QUICKSILVER**  
 This style will allow you to access the **!quicksilver** command that freezes everyone except you in battle, effectively giving you an extra turn. You can use the !quicksilver command as many times as your style is currently leveled.  
-  
-Cost: 10 Black Orbs  
-Augments: This style has no aguments.  
+
+| Cost | Augments | Additional Skills/Commands | 
+|:---- |:----:|:------:| 
+| 10 Black Orbs | none | !quicksilver |  
   
 **COUNTERSTANCE**  
 This style will enhance the chance of doing a counter attack by 2% each level. It also allows you to use **!perfectcounter** once per battle in which you will be able to counter a single melee attack.  
