@@ -35,7 +35,7 @@ Many of the styles will gain augment bonuses once leveled high enough. These aug
 | Beastmaster | 5 Black Orbs | EnhanceBloodpact at level 5, EnhanceSummons at 10 | summon control | 
 | Wrestlemania | 15 Black Orbs | EnhanceHandToHand at level 5 | !wrestle | 
 | High Roller | 15 Black Orbs | EnhancedRanged at level 5 | !cardshark |
-| Treasure Hunter | 15 Black Orbs | EnhanceSteal & Enhance Dagger at level 1, EnhanceTreasureHunter at 5 | !TrickAttack & !SneakAttack 
+| Treasure Hunter | 15 Black Orbs | EnhanceSteal & Enhance Dagger at level 1, EnhanceTreasureHunter at 5 | !TrickAttack & !SneakAttack |
 
  
   
