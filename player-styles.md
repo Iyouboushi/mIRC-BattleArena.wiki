@@ -22,8 +22,12 @@ Many of the styles will gain augment bonuses once leveled high enough. These aug
 So now you're wondering what the various styles are and what they do in-game. Here's a list.  
   
 **TRICKSTER**  
-This style will enhance the amount of style points you get for taunting. Higher levels of Trickster will increase the amount of style points you get. It'll also give you a bonus to your speed when the bot generates the turn order. Higher levels of the style will result in a bigger increase in speed, thus giving you a better chance of getting your turn earlier. When equipped with this style there's also a (style level)% chance of dodging attacks. Finally, it will enhance the steal % by a random amount (style level doesn't matter in this case, it's the same random chance each time).  
+This style will enhance the amount of style points you get for taunting. Higher levels of Trickster will increase the amount of style points you get. It'll also give you a bonus to your speed when the bot generates the turn order. Higher levels of the style will result in a bigger increase in speed, thus giving you a better chance of getting your turn earlier. When equipped with this style there's also a (style level)% chance of dodging attacks.
   
+| Cost | Augments | Additional Skills |
+| Start with this style | EnhanceDodge at level 5, EnhanceStylePoints at 10 | |
+
+
 Cost: – Players start with this style  
 Augments: At level 5 Trickster will gain the EnhanceDodge augment. At level 10 it will have EnhanceDodge and EnhanceStylePoints  
   
