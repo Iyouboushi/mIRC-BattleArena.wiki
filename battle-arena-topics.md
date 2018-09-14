@@ -121,6 +121,7 @@
 ## Bot Modes 
 [[DCC Mode|dcc-mode]]  
 [[Twitch Mode|twitch-mode]]  
+
 [[[Back to top|battle-arena-topics#table-of-contents]]] 
 
 ## Technical Information 
@@ -131,6 +132,7 @@
 [[Battlefields.dat|battlefields-dat]]  
 [[.lst Files|lst-files]]  
 [[Detailed Look at new_chr.char|new-char]]  
+[[Known Bugs|known-bugs]]  
 [[Bot Versions|versions]]  
   
 [[[Back to top|battle-arena-topics#table-of-contents]]]
