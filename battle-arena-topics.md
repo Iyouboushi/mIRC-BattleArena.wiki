@@ -118,7 +118,12 @@
   
 [[[Back to top|battle-arena-topics#table-of-contents]]]  
   
-## Technical Information  
+## Bot Modes 
+[[DCC Mode|dccmode]]
+[[Twitch Mode|twitchmode]]
+[[[Back to top|battle-arena-topics#table-of-contents]]] 
+
+## Technical Information 
 [[System.dat|system-dat]]  
 [[Battlestats.dat|battle-stats-dat]]  
 [[Shopnpcs.dat|shop-npcs-dat]]  
