@@ -32,7 +32,7 @@ BossQuote=$iif(%battletype = dungeon, [text here])
 npcQuote=$iif(%battletype = dungeon, [text here])
 ;======================================================  
 ; Note: The above will allow a NPC spawned in a dungeon to have an optional quote.  
-; If you want no quote at all, then just delete that line. You need BOTH lines as a
+; If you want no quote at all, then just delete that line. You need BOTH lines as a  
 ; temporary fix until an official one happens.  
 ;======================================================  
   
