@@ -28,7 +28,7 @@ RageCountDown=0
 [Descriptions]  
 Char=set a character desc here that appears when the monster is summoned.  
 Rage=screams in rage  
-BossQuote=$iif(%battletype = dungeon, [text here])
+BossQuote=$iif(%battletype = dungeon, [text here])  
 npcQuote=$iif(%battletype = dungeon, [text here])
 ;======================================================  
 ; Note: The above will allow a NPC spawned in a dungeon to have an optional quote.  
