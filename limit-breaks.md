@@ -11,6 +11,10 @@ to use a limit break. All limits will reset the meter to 0% no matter how much i
 `!view-info LimitBreak name`  
 To view information on said limit break name.  
  
+`!shop list limitbreaks`  
+`!shop buy limitbreaks name`  
+to view and buy limit breaks.  
+ 
 ***
 ### List of current Limit Breaks  
 ***
