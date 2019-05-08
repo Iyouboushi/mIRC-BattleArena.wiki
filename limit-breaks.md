@@ -8,6 +8,9 @@ Use:
 `/me limit breaks [targetname] with [limitbreakname]`  
 to use a limit break. All limits will reset the meter to 0% no matter how much it needs.  
  
+`!view-info LimitBreak name`  
+To view information on said limit break name.  
+ 
 ***
 ### List of current Limit Breaks  
 ***
