@@ -9,7 +9,7 @@ Use:
 to use a limit break. All limits will reset the meter to 0% no matter how much it needs.  
  
 `!view-info LimitBreak name`  
-To view information on said limit break name.  
+to view information on said limit break.  
  
 `!shop list limitbreaks`  
 `!shop buy limitbreaks name`  
