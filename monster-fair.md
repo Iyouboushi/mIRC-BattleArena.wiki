@@ -25,7 +25,7 @@ _Day 1: Worms_
 **Monsters**: Bigmouth Billy, Stone Eater, Rock Eater, Ore Eater  
 **Restrictions**: no-ignition, no-mech, no-singing  
  
-_Day 2: Orcs May Die_  
+_Day 2: Orcs Must Die_  
 **Monsters**: Ashmaker Gotblut, Orcish Impaler, Orcish Predator, Orcish Neckchopper  
 **Restrictions** no-ignition, no-mech  
  
