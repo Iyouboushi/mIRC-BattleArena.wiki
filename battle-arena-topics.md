@@ -53,6 +53,7 @@
 [[Armor|armor]]  
 [[Shields|shields]]  
 [[Accessories|accessories]]  
+[[Mythic Weapons|mythic-weapons]]  
   
 [[[Back to top|battle-arena-topics#table-of-contents]]]  
 
