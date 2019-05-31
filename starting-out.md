@@ -40,6 +40,9 @@ Tells you how many black and red orbs you have as well as how many you've spent 
 !allied notes  
 Tells you how many Allied Notes you have collected. Allied notes are used in the shop for certain items, to place bets on 1vs1 AI battles and to bid in auctions via the auction house.  
   
+!odinmarks or !odin marks  
+Tells you how many Odin Marks you currently have. Can also use !odinmarks playername or !odin marks playername to see Odin Marks for other players.  
+  
 !loginpoints  
 Tells you how many Login Points you have collected. Login Points are used in the shop to purchase Trust NPCS.  
   
