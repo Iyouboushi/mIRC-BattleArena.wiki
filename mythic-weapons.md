@@ -13,6 +13,9 @@ To purchase a mythic.
 Valid weapon types are: HandToHand, Sword, Whip, Gun, Rifle, Bow, Katana, Wand, Stave, Glyph, Spear, Scythe, GreatSword, GreatAxe, Axe, Dagger, Hammer.  
 **WARNING** - Once this is set, this **cannot** be changed without **completely resetting** your mythic weapon. So choose wisely. Currently, once an element is set, you **CANNOT** remove it. Take care if you choose an element.  
   
+`!mythic type <type>`  
+Costs 10 odinmarks to change the weapon type. **WARNING** - this will **DELETE** all of the techs that the current mythic has. USe with caution.  
+  
 `!mythic reset yes`  
 This will completely **RESET** your mythic. Doing so will **erase it entirely** and you will have to start **100%** over. 
    
