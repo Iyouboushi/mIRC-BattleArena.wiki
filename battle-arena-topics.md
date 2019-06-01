@@ -41,7 +41,6 @@
 [[Dragon Hunting|dragon-hunts]]  
 [[Torment Battles|torment-battles]]  
 [[Cosmic Battles|cosmic-battles]]  
-[[Mythic Weapon|mythic-weapon]]  
 [[Besieged Battles|besieged-battles]]  
 [[Limit Breaks|limit-breaks]]  
 [[Monster Fair|monster-fair]]  
