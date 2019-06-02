@@ -151,8 +151,18 @@ This command will allow a "message of the day" to be shown when players log into
 This command simply shows the average player level in the channel.  
 
 **@edit character [filename] [ini section] [ini item] [value]**  
+**@edit dat [datfile].dat [ini section] [ini item] [ini value]**  
 This admin command will let you change things in a character file without opening the file itself. **WARNING** - only use this if you **know exactly what you're doing**, as you can mess up the file if you use it wrong. An example usage of the command:  
   
 `@edit character Tiranadel mythic ignoredefense 100`  
   
 The above command would edit the `Ignoredefense=` part of the character's `[Mythic]` weapon, if they have one. Ini section refers to things as: [Battle], [Weapons], and such in the character file.  
+  
+Also, the @edit command can modify the .dat files. Unlike the character edit, you need the entire .dat file name. An example:  
+  
+`@edit dat garden.dat GardenStats xp 1000`  
+  
+That edits the exp for the garden file. Once again, only use this if you **know exactly what you're doing**, especially with the .dat files since it can cause major issues on the bot otherwise.  
+  
+**@npc rescue**  
+This command randomly chooses a NPC that's captured and rescues them. Will need to use it several times to get all of them.  
