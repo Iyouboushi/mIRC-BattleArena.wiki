@@ -145,4 +145,14 @@ This will reset the player's password and send the player what the new password 
 This command will force the bot to do a system.dat defaults check.  The bot normally does this check when mIRC is loaded if the version information has changed in version.ver vs what is stored in system.dat.  However, there may be certain times when you would want to force the bot to do this check.  
   
 **!motd add/remove (message here for add)**  
-This command will allow a "message of the day" to be shown when players log into their characters.  Only one message can be set but it can be changed at any time.
+This command will allow a "message of the day" to be shown when players log into their characters.  Only one message can be set but it can be changed at any time.  
+  
+**!apl**  
+This command simply shows the average player level in the channel.  
+
+**@edit character [filename] [ini section] [ini item] [value]**  
+This admin command will let you change things in a character file without opening the file itself. **WARNING** - only use this if you **know exactly what you're doing**, as you can mess up the file if you use it wrong. An example usage of the command:  
+  
+`@edit character Tiranadel mythic ignoredefense 100`  
+  
+The above command would edit the `Ignoredefense=` part of the character's `[Mythic]` weapon, if they have one. Ini section refers to things as: [Battle], [Weapons], and such in the character file.  
