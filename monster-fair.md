@@ -19,7 +19,6 @@ For a list of current items and to buy an item.
  
 Full list of Monster Fair battles and restrictions  
 ------
-**_Note: One or more of this will change when the appropriate monsters are created._**  
  
 _Day 1: Worms_  
 **Monsters**: Bigmouth Billy, Stone Eater, Rock Eater, Ore Eater  
@@ -77,8 +76,8 @@ _Day 14: Nature's Fury_
 **Monsters**: Ahtu, Strolling Sapling, Prancing Sapling, Roaming Sapling  
 **Restrictions**: no-ignition, no-mech, no-fire  
  
-_Day 15: The most important day in your life_  
-**Monsters**: M. Bison, Ninja Assassin, Ravager  
+_Day 15: The Four Heavenly Kings_  
+**Monsters**: M. Bison, Balrog, Vega, Sagat  
 **Restrictions**: no-ignition, no-mech  
  
 _Day 16: Eye See You_  
