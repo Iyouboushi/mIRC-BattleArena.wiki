@@ -82,7 +82,7 @@ _Day 15: The Four Heavenly Kings_
  
 _Day 16: Eye See You_  
 **Monsters**: Beholder, Cyclops Guard, Cyclops Impaler, Cyclops Warrior  
-**Restrictions**: =no-ignition, no-mech  
+**Restrictions**: no-ignition, no-mech  
  
 _Day 17: Ice Age_  
 **Monsters**: Cerberus, Sabertooth Tiger, Baby Hydra  
@@ -126,7 +126,7 @@ _Day 26: Demonic Chess_
  
 _Day 27: EXTERMINATE_  
 **Monsters**: Cyber Lord, Cyberman, Dalek Emperor, Dalek  
-**Restrictions**: =no-ignition, no-mech  
+**Restrictions**: no-ignition, no-mech  
  
 _Day 28: Animal Farm_  
 **Monsters**: Dark Ixion, Infernal Bovine, Minotaur, Moblin  
