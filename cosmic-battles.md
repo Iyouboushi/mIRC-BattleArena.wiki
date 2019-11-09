@@ -10,9 +10,15 @@ An important note is that only TORMENT WEAPONS will hurt Cosmic Bosses. If the w
 Cosmic Orb recipe is: `Diamond x1 + LifeShard x500 + ArcaneDust x500 + ForgottenSoul x500 + ReusablePart x500`.  
 This will also be listed on the recipe page.  
 
-There are currently **_SIX_** Cosmic Bosses, with more to be added eventually. Below will have the current list or Cosmic Bosses.
+There are currently **_24_** Cosmic Bosses. Below will have the current list of Cosmic Bosses.
 
 |     | COSMIC BOSSES |     |
 |:---:|:-------------:|:---:|
-| Cosmic_Aris | Cosmic_Cerberus | Cosmic_Jester |
-| Cosmic_Byakko | Neo_Shinryu | Omega_MkII |
+| Cosmic_Aris | Cosmic_Asriel | Cosmic_Beholder |
+| Cosmic_Bison | Cosmic_Bloodless | Cosmic Byakko |
+| Cosmic_Cerberus | Cosmic_Count | Cosmic_Death |
+| Cosmic_Dracula | Cosmic_DynamisLord | Cosmic_Exdeath |
+| Cosmic_Flowey | Cosmic_Jester | Cosmic_Jevil |
+| cosmic_sans | DeltaStarHyoh | GodKefka |
+| Nelo_Angelo | Neo_Exdeath | Neo_Shinryu |
+| Nutsy-XIV | Omega_MKII | ZenosYaeGalvus |
