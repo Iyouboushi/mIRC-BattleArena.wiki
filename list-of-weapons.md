@@ -18,6 +18,8 @@
 - [[Lightsabers|list-of-weapons#lightsabers]]]
 - [[[Bats|list-of-weapons#bats]]]
 - [[[Misc|list-of-weapons#misc]]]
+- [[[Gunblades|list-of-weapons#gunblades]]]
+- [[[Chakrams|list-of-weapons#chakrams]]]
   
 ***
   
@@ -263,6 +265,24 @@
 
 ## Misc
 - ProtonPack
+
+[[[Back to top|list-of-weapons]]]
+
+## Gunblades
+- BronzeGunblade
+- SteelGunblade
+- SilverGunblade
+- CobaltGunblade
+- Lionheart
+
+[[[Back to top|list-of-weapons]]]
+
+## Chakrams
+- BronzeChakrams
+- SteelChakrams
+- SilverChakrams
+- CobaltChakrams
+- Krishna
 
 [[[Back to top|list-of-weapons]]]
 
