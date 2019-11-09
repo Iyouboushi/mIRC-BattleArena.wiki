@@ -29,4 +29,5 @@ One of the following:
 ## Trivia
 Grahf is a recurring boss/antagonist from the _Xenogears_ game.  
   
-[[[Back to top|unknown-power-source]]] or [[[Back to the portal list|portal-battles]]]
+[[[Back to top|unknown-power-source]]]  
+[[[Back to the portal list|portal-battles]]]
