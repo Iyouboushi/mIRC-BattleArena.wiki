@@ -46,5 +46,5 @@ Level 5+
 ------
 **_50 Black Orbs, varying multiplier, 100% meter needed, also requires 100 uses to unlock. May need other requirements_**  
 None yet.  
- 
-**_Note: Will update the Level 3+ meters later, just a placeholder for now._**  
+  
+[[[Back to top|limit-breaks#limit-breaks]]]
