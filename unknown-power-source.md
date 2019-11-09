@@ -19,7 +19,7 @@ Danger level is expected to be **Extremely High**
 **Note: This portal fight is made to utilize maximum level/upgraded mechs.**  
   
 ## Battle List
-- Grahf
+- Alpha Weltall
   
 ## Battle Rewards
 Allied Notes (before splitting): **3000**  
