@@ -10,7 +10,7 @@ An important note is that only TORMENT WEAPONS will hurt Cosmic Bosses. If the w
 Cosmic Orb recipe is: `Diamond x1 + LifeShard x500 + ArcaneDust x500 + ForgottenSoul x500 + ReusablePart x500`.  
 This will also be listed on the recipe page.  
 
-There are currently **_24_** Cosmic Bosses. Below will have the current list of Cosmic Bosses.
+There are currently **_24_** Cosmic Bosses, which are listed below.
 
 |     | COSMIC BOSSES |     |
 |:---:|:-------------:|:---:|
