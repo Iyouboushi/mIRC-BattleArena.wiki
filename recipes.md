@@ -44,6 +44,8 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - OsirisFragment.Zircon.Kan-RaFragment
 - LargeTitaniteSlab.Onyx.TitaniteSlab
 - ExtremeTitaniteSlab.Onyx.ArcaneDust.Lifeshard
+- OrbCrystal.Ruby.RedOrbs
+- WeaponCrystal.Onyx.BlackOrbs
   
 [[[Back to top|recipes#recipes]]]  
   
@@ -65,7 +67,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
   
 [[[Back to top|recipes#recipes]]]  
   
-## Torment Orbs  
+## Torment Orbs and Cosmic Orb  
 - TormentOrb1.Death'sBreath.GoldKey
 - TormentOrb2.Death'sBreath.GoldKey
 - TormentOrb3.Death'sBreath.GoldKey
@@ -94,6 +96,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - TormentOrb100.Death'sBreath.GoldKey
 - AnguishOrb.Death'sBreath.GoldKey
 - MiseryOrb.Death'sBreath.GoldKey
+- CosmicOrb.Diamond.LifeShard.ArcaneDust.ForgottenSoul.ReusablePart
   
 [[[Back to top|recipes#recipes]]]  
   
@@ -125,6 +128,8 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - Blueprints:Daedalus+1.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - Blueprints:Seveneyes.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
 - Blueprints:Glyphs+1.Onyx.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
+- Blueprints:Lionheart.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.WeaponCrystal
+- Blueprints:Krishna.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.WeaponCrystal
 - AntlionClaws.Ruby.AntlionMandible.DarksteelOre
 - Cutlass.Ruby.CutlassHandle.DarksteelOre
 - ProtonPack.Diamond.Ectoplasm.E-Tank.QuadavShell.FireGem
@@ -164,6 +169,8 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 [[[Koga Set|recipes#koga-set]]]
 [[[Spaekona Set|recipes#spaekona-set]]]
 [[[Totemic Set|recipes#totemic-set]]]
+[[[Bodyguard Set|recipes#bodyguard-set]]]
+[[[Dancer Set|recipes#dancer-set]]]
   
 - EggHelm.Ruby.RustyHelmet.SmallEgg.HardBoiledEgg
 - ClothRobe.Topaz.TornRobe.Cloth
@@ -176,6 +183,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - AtlantianRobe+1.Diamond.AtlantianThreadSpool.ShadowSpool.JewelOfArdor.JewelOfWieldance.AtlantianRobe
 - AtlantianMail.Diamond.AtlantianThreadSpool.JewelOfArdor.JewelOfWieldance.UnkaiDomaru+2
 - AtlantianMail+1.Diamond.AtlatnianThreadSpool.ShadowSpool.JewelOfArdor.JewelOfWieldance.AtlantianMail
+- DensetsuNoYoroi.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.OdinMark.TotemicJackcoat.Spaekona'sCoat.KogaNingi.WakidoDomaru.ReverenceSurcoat
   
 [[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
@@ -434,6 +442,24 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - TotemicGloves.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-05.AnkusaGloves
 - TotemicTrousers.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-03.AnkusaTrousers
 - TotemicGaiters.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Clom'sTale-04.AnkusaGaiters
+  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
+  
+## Bodyguard Set  
+- Bodyguard'sBlinder.Sapphire.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
+- Bodyguard'sCoat.Sapphire.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
+- Bodyguard'sFingerlessGloves.Sapphire.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
+- Bodyguard'sTrousers.Sapphire.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
+- Bodyguard'sThighboots.Sapphire.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
+  
+[[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
+  
+## Dancer Set  
+- Dancer'sHeaddress.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
+- Dancer'sCasaque.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
+- Dancer'sArmlets.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
+- Dancer'sBottoms.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
+- Dancer'sShoes.Ruby.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.orbcrystal
   
 [[[Back to top|recipes#recipes]]]  [[[Armor List|recipes#armor]]]  
   
