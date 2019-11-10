@@ -5,7 +5,7 @@
   
 Below is a list of items that are used in battle to deal damage. Certain items being available also depends on if players or monsters are in control of the conquest.
   
-| Name | Damage Amount | Cost | Sell | Fullbring | Level | Amount | Conquest |
+| Name | Damage Amount | Orb Cost | Sell | Fullbring | Level | Amount | Conquest |
 |:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
 | Holy_Water | 150 | 200/2000 | 100 | Yes | 2 | 75 | False |
 | Red_Fang | 150 | 200/2000 | 100 | Yes | 2 | 75 | False |
@@ -27,7 +27,7 @@ Below is a list of items that are used in battle to deal damage. Certain items b
   
 This is a list of items that apply various status effects.
 
-| Name | Damage Amount | Cost | Sell | Fullbring | Level | Amount | Status |
+| Name | Damage Amount | Orb Cost | Sell | Fullbring | Level | Amount | Status |
 |:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
 | Stop_Watch | 10 | 150/1500 | 50 | Yes | 3 | 5 | False | Stop |
 | Hour_Glass | 10 | 200/2000 | 50 | Yes | 3 | 5 | False | Slow |
@@ -52,7 +52,7 @@ This is a list of items that apply various status effects.
   
 This is a list of bombs. All bombs ignore metal defense.
 
-| Name | Damage Amount | Cost | Sell | Fullbring | Level | Amount | Conquest |
+| Name | Damage Amount | Orb Cost | Sell | Fullbring | Level | Amount | Conquest |
 |:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
 | BombFlower | 200 | 3000/7000 | 50 | Yes | 4 | 80 | False |
 | Dynamite | 310 | 0 | 1000 | Yes | 4 | 250 | True |
