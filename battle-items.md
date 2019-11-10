@@ -43,7 +43,6 @@ This is a list of items that apply various status effects.
 | Coffee | 0 | 0 | 5000 | No | - | - | False | SpeedUp |
 | FlyingDraught | 0 | 0 | 1000 | No | - | - | False | Flying |
 | Grappling_Hook | 1 | 500/3000 | 200 | No | - | - | False | Snatch (Shield) |
-| Name | Damage Amount | Cost | Sell | Fullbring | Level | Amount | Conquest |
 
 [[[Back to top|battle-items#battle-items]]]
 
