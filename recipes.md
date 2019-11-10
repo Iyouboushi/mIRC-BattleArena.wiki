@@ -4,7 +4,7 @@
   
 This is a list of every thing that can be crafted in Battle Arena. If you want to see the exact number of items needed, you can use this command:  
   
-**!recipe search [itemname]**  
+**!view-info Alchemy [item name]**  
   
 [[[Consumables|recipes#consumables]]]
 [[[Misc Items|recipes#misc-items]]]
