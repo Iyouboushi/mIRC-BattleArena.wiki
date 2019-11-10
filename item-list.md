@@ -170,7 +170,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 ## Random  
 These items, when used, will give the target a random item in the game.  
   
-| Name | Cost | Sell | Exclusive | Currency | Merchant |
+| Name | Orb or Allied Note | Sell | Exclusive | Currency | Merchant |
 |:----- | ----:| ---:|:---------:|:-------- |:--------:|
 | Pirate'sPlunder | 0 | 2000 | Yes | | |
 | GobbieSpoil | 0 | 2000 | Yes | | |
