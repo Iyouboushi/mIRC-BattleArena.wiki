@@ -58,7 +58,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 ## Consumables  
   
-| Name | Cost | Sell   | Skill | Merchant |
+| Name | Orb Cost | Sell | Skill | Merchant |
 |:---- | ----:| ------:|:-----:|:--------:|
 | Shihei | 500/3000 | 20 | Utsusemi |
 | Sokubaku | 100/1000 | 20 | WeaponLock | Battle |
@@ -70,7 +70,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 ## Summon  
   
-| Name | Cost | Sell | Summon | Exclusive | Merchant |
+| Name | Orb Cost | Sell | Summon | Exclusive | Merchant |
 |:---- | ----:| ----:|:------:| ---------:|:--------:|
 | DarkMagicianCard | 5000/10000 | 1000 | Dark_Magician |
 | BusterBladerCard | 5000/10000 | 1000 | Buster_Blader |
@@ -99,7 +99,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 ## Gems  
   
-| Name | Cost | Sell | Currency | Conquest |
+| Name | Allied Notes | Sell | Currency | Conquest |
 |:---- | ----:| ----:|:-------- |:--------:|
 | Zircon | 100 | 50 | AlliedNotes |
 | Topaz | 100 | 50 | AlliedNotes |
@@ -130,7 +130,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 ## Shop Reset  
   
-| Name | Discount | Cost | Sell | Exclusive | Merchant | Conquest |
+| Name | Discount | Orb Cost | Sell | Exclusive | Merchant | Conquest |
 |:---- | ----:| ----:|:------:|:---------:|:--------:|:--------:|
 | XmasDiscountCard | 5.0 | 45000 | 4500 | Yes | Santa |
 | MiniDiscountCard | 5.0 | 60000 | 5000 | Yes | Discount |
@@ -253,7 +253,7 @@ These items, when used, will give the target a random item in the game.
   
 ## Instruments  
   
-| Name | Cost | Sell | Merchant |
+| Name | Orb Cost | Sell | Merchant |
 |:---- | ----:| ----:|:--------:|
 | Flute | 2000 | 500 | Song |
 | Harp | 5000 | 1000 | Song |
@@ -265,7 +265,7 @@ These items, when used, will give the target a random item in the game.
   
 ## Songs  
   
-| Name | Cost | Sell | Merchant | Exclusive |
+| Name | Orb Cost | Sell | Merchant | Exclusive |
 |:---- | ----:| ----:|:--------:|:---------:|
 | Songsheet:Knight'sMinne | 10000 | 1000 | Song | Yes |
 | Songsheet:Army'sPaeon | 15000 | 1500 | Song | Yes |
@@ -278,7 +278,7 @@ These items, when used, will give the target a random item in the game.
   
 ## Halloween  
   
-| Name | Cost | Sell | Currency | Exclusive |
+| Name | Candy Corn | Sell | Currency | Exclusive |
 |:---- | ----:| ----:|:--------:|:---------:|
 | SpookyHat | 25 | 0 | CandyCorn | Yes |
 | SpookyCostume | 25 | 0 | CandyCorn | Yes |
@@ -332,7 +332,7 @@ These items, when used, will give the target a random item in the game.
   
 ## Ammo  
   
-| Name | Cost | Sell | Exclusive |
+| Name | Orb Cost | Sell | Exclusive |
 |:---- | ----:| ----:|:---------:|
 | Arrow | 2500/5000 | 250 | Yes |
 | ShotgunShell | 1250/3000 | 125 | Yes |
@@ -350,7 +350,7 @@ These items, when used, will give the target a random item in the game.
 ## Trading Cards  
 These are bought with Allied Notes, though not all can be bought.  
   
-| Name | Cost | Sell | Rarity | Numbers | Merchant |
+| Name | Allied Notes | Sell | Rarity | Numbers | Merchant |
 |:---- | ----:| ----:|:------:| -------:|:--------:|
 | TradingCard-001 | 500 | 100 | 1 | 1.2.1.1 | Cardian |
 | TradingCard-002 | 600 | 100 | 1 | 2.1.1.1 | Cardian |
