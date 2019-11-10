@@ -130,7 +130,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 ## Shop Reset  
   
-| Name | Cost | Sell | Amount | Exclusive | Merchant | Conquest |
+| Name | Discount | Cost | Sell | Exclusive | Merchant | Conquest |
 |:---- | ----:| ----:|:------:|:---------:|:--------:|:--------:|
 | XmasDiscountCard | 5.0 | 45000 | 4500 | Yes | Santa |
 | MiniDiscountCard | 5.0 | 60000 | 5000 | Yes | Discount |
