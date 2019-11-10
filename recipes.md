@@ -29,6 +29,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - Dyanmite.Ruby.Red_Fang.Fire_Flower
 - HolyHandGrenade.Diamond.Holy_Water.Thunder_Orb.Dynamite
 - Eggnog.Sapphire.SmallEgg.SpicedRum.Milk
+- CodexOfTheHoradric.Diamond.Paper.Ink.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust
   
 [[[Back to top|recipes#recipes]]]  
   
@@ -44,6 +45,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - OsirisFragment.Zircon.Kan-RaFragment
 - LargeTitaniteSlab.Onyx.TitaniteSlab
 - ExtremeTitaniteSlab.Onyx.ArcaneDust.Lifeshard
+- Mega_Stone-Prototype.Diamond.LifeShard.ReusablePart.ForgottenSoul.ArcaneDust.Vanadium
 - OrbCrystal.Ruby.RedOrbs
 - WeaponCrystal.Onyx.BlackOrbs
   
