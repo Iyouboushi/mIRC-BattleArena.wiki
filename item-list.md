@@ -4,7 +4,7 @@
   
 Most items are tied to certain Shop NPCs. If they're missing or captured, then they cannot be bought until the NPC is back. Also, item prices also depend on if Kill Coins are active or not, which will be noted here. Keep in mind that these are the default prices.  
   
-[[[Healing items|healing-items]]] [[[Battle Items|battle-items]]] [[[Misc Items|misc-items]]] [[[Mech Items|mech-items]]] [[[Accessories|accessories-list]]]  
+[[[Healing items|healing-items]]] [[[Battle Items|battle-items]]] [[[Misc Items|misc-items]]] [[[Mech Items|mech-items]]] [[[Accessories|accessories-list]]] [[[Dungeons|dungeons-list]]] [[[Learn Skill|learnskill-list]]]  
    
 [[[Food Items|item-list#food-items]]] [[[Consumables|item-list#consumables]]] [[[Summon|item-list#summon]]] [[[Gems|item-list#gems]]] [[[Keys|item-list#keys]]] [[[Shop Reset|item-list#shop-reset]]] [[[Runes|item-list#runes]]] [[[Random|item-list#random]]]  
 [[[Special Items|item-list#special-items]]] [[[Instruments|item-list#instruments]]] [[[Songs|item-list#songs]]] [[[Halloween|item-list#halloween]]] [[[Torment|item-list#torment]]] [[[Ammo|item-list#ammo]]] [[[Trading Cards|item-list#trading-cards]]]  
@@ -34,6 +34,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 | KnowledgeSource | INT | 10 | 1000 |
 | SoulPainting | INT | 10 | 1000 |
 | FishAndChips | INT | 10 | 1000 |
+| Jack-o-Lantern | INT | 10 | 1000 |
 | BloodyHeart | HP | 100 | 5000 |
 | Slurm | Style | 15 | 2000 |
 | SilverApple | Style | 10 | 2000 |
@@ -45,6 +46,13 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 | BurntScroll | BlackOrbs | 1 ~ 2 | 1000 |
 | TreasureMap | RedOrbs | 1000 ~ 2000 | 50 |
 | BookOfSkulls | INT | 10 | 1000 |
+| CodexOfBooetics | Tech | 1 | 1 |
+| CodexOfPoetics | Tech | 1 | 2000 |
+| CodexOfLore | Tech | 5 | 2000 |
+| CodexOfScripture | Tech | 10 | 2000 |
+| CodexOfVerity | Tech | 20 | 2000 |
+| CodexOfCreation | Tech | 50 | 2000 |
+| CodexOfTheHoradric | Tech | 75 | 2000 |
   
 [[[Back to top|item-list#items]]]  
   
@@ -85,6 +93,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 | TitanMateria | 5000/10000 | 1000 | Titan | | Battle |
 | GuardContract | 1000/5000 | 100 | Yojimbo | 
 | Pokeball | 10000 | 2000 | Random |
+| BigBooCharm | 10 | 1000 | Big Boo | | Halloween |
   
 [[[Back to top|item-list#items]]]  
   
@@ -164,11 +173,17 @@ These items, when used, will give the target a random item in the game.
 | Name | Cost | Sell | Exclusive | Currency | Merchant |
 |:----- | ----:| ---:|:---------:|:-------- |:--------:|
 | Pirate'sPlunder | 0 | 2000 | Yes | | |
+| GobbieSpoil | 0 | 2000 | Yes | | |
 | BronzeBoosterSet | 1000 | 1 | Yes | AlliedNotes | |
-| Present | 0/100000 | 7000 | | | Santa |
+| Present | 200000 | 7000 | | | Santa |
 | AnniGift | 0 | 9000 | | | |
 | HoradricCache | 0 | 1 | Yes | | |
 | HoradricStash | 0 | 1 | Yes | | |
+| Bronze-trimmedSack | 0 | 2000 | Yes | | |
+| Silver-trimmedSack | 0 | 2000 | Yes | | |
+| Gold-trimmedSack | 0 | 2000 | Yes | | |
+| AlliedLockBox | 0 | 5000 | Yes | | |
+| SpookyTreatBag | 0 | 1 | Yes | | |
   
 [[[Back to top|item-list#items]]]  
   
@@ -227,6 +242,9 @@ These items, when used, will give the target a random item in the game.
 | Jedi'sTreasure | 10000 | GainWeapon | Yes |
 | Blueprints:Thunderclap | 10000 | GainWeapon | Yes |
 | Blueprints:MasterMune | 10000 | GainWeapon | Yes |
+| Blueprints:RakshasaGreatBow | 10000 | GainWeapon | Yes |
+| Blueprints:Lionheart | 10000 | GainWeapon | Yes |
+| Blueprints:Krishna | 10000 | GainWeapon | Yes |
 | Blueprints:Genbu'sShield | 5000 | GainWeapon | Yes |
 | Blueprints:Aegis | 10000 | GainWeapon | Yes |
 | Blueprints:Ochain | 10000 | GainWeapon | Yes |
@@ -254,6 +272,7 @@ These items, when used, will give the target a random item in the game.
 | Songsheet:FoeLullaby | 0 | 2500 | Song | Yes |
 | Songsheet:ToxicMelody | 0 | 2500 | Song | Yes |
 | Songsheet:SongOfPeace | 15000 | 2500 | Song | Yes |
+| Songsheet:Swiftsong | 0 | 5000 | Song | Yes |
   
 [[[Back to top|item-list#items]]]  
   
@@ -270,12 +289,14 @@ These items, when used, will give the target a random item in the game.
 | BagOfCandy | 5 | 50 | CandyCorn | Yes |
 | Witch'sBrew | 10 | 50 | CandyCorn | Yes |
 | PumpkinBomb | 20 | 100 | CandyCorn |
+| BigBooCharm | 10 | 1000 | CandyCorn |
+| Jack-o-Lantern | 50 | 1000 | CandyCorn | Yes |
   
 [[[Back to top|item-list#items]]]  
   
-## Torment  
+## Torment and Cosmic  
   
-| Name | Torment Level | Minimum Level |
+| Name | Level | Minimum Level |
 |:---- | -------------:| -------------:|
 | TormentOrb1 | 1 | 500 |
 | TormentOrb2 | 2 | 1000 |
@@ -305,6 +326,7 @@ These items, when used, will give the target a random item in the game.
 | TormentOrb100 | 100 | 70000 |
 | AnguishOrb | ???? | 5000 |
 | MiseryOrb | ???? | 5000 |
+| CosmicOrb | ???? | 500 |
   
 [[[Back to top|item-list#items]]]  
   
@@ -352,6 +374,9 @@ These are bought with Allied Notes, though not all can be bought.
 | TradingCard-020 | 0 | 100 | 2 | 2.3.6.7 |
 | TradingCard-021 | 0 | 100 | 2 | 7.2.3.6 |
 | TradingCard-022 | 0 | 100 | 2 | 3.6.7.2 |
+| TradingCard-023 | 0 | 100 | 2 | 4.5.6.3 |
+| TradingCard-030 | 0 | 100 | 4 | 8.3.3.6 |
+| TradingCard-035 | 0 | 100 | 4 | 7.2.5.4 |
 | TradingCard-042 | 0 | 100 | 5 | 12.12.12.12 |
   
 [[[Back to top|item-list#items]]]
