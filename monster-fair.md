@@ -20,7 +20,7 @@ For a list of current items and to buy an item.
 Full list of Monster Fair battles and restrictions  
 ------
  
-_Day 1: Worms_  
+_Day 1: Wormsign_  
 **Monsters**: Bigmouth Billy, Stone Eater, Rock Eater, Ore Eater  
 **Restrictions**: no-ignition, no-mech, no-singing  
  
