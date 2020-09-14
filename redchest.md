@@ -22,4 +22,7 @@ Orb Tiers go up to 10 at max. Shenron's Wish being active will add +1 to the orb
 
 So for example, at streak 1000 - 1200, you can get between 375 to 1750 red orbs, with the default setting. At streak 5000 and above, you can get between 600 to 2800 red orbs with the default setting.  
 
-[[Treasure Chests|treasure-chests]]  
+[[Black Chest|blackchest]] | [[Blue Chest|bluechest]] | [[Brown Chest|brownchest]]  
+[[Gold Chest|goldchest]] | [[Green Chest|greenchest]] | [[Mimic|mimic]]  
+[[Orange Chest|orangechest]] | [[Purple Chest|purplechest]] | [[Rainbow Chest|rainbowchest]]  
+[[Silver Chest|silverchest]]  
