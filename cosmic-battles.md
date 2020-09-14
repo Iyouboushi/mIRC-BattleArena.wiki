@@ -10,15 +10,20 @@ An important note is that only TORMENT WEAPONS will hurt Cosmic Bosses. If the w
 Cosmic Orb recipe is: `Diamond x1 + LifeShard x500 + ArcaneDust x500 + ForgottenSoul x500 + ReusablePart x500`.  
 This will also be listed on the recipe page.  
 
-There are currently **_24_** Cosmic Bosses, which are listed below.
+There are currently **_38_** Cosmic Bosses, which are listed below.
 
 |     | COSMIC BOSSES |     |
 |:---:|:-------------:|:---:|
-| Cosmic_Aris | Cosmic_Asriel | Cosmic_Beholder |
-| Cosmic_Bison | Cosmic_Bloodless | Cosmic Byakko |
-| Cosmic_Cerberus | Cosmic_Count | Cosmic_Death |
-| Cosmic_Dracula | Cosmic_DynamisLord | Cosmic_Exdeath |
-| Cosmic_Flowey | Cosmic_Jester | Cosmic_Jevil |
-| cosmic_sans | DeltaStarHyoh | GodKefka |
-| Nelo_Angelo | Neo_Exdeath | Neo_Shinryu |
-| Nutsy-XIV | Omega_MKII | ZenosYaeGalvus |
+| Air Buster MkII | Cosmic Aris | Cosmic Asriel |
+| Cosmic Beholder | Cosmic Bison | Cosmic Bloodless |
+| Cosmic Byakko | Cosmic Cerberus | Cosmic Count |
+| Cosmic Death | Cosmic Dracula | Cosmic Dynamis Lord |
+| Cosmic Exdeath | Cosmic Flowey | Cosmic Jester |
+| Cosmic Jevil | cosmic sans | Delta Star Hyoh |
+| Diamond Weapon | Dullahan | El Pollo Diablo |
+| Elven Spellcaster | Elven Swordmaster | Emerald Weapon |
+| God Kefka | Grahf | Guard Daos |
+| Jenova Synthesis | Jenova Dreamweaver | Nelo Angelo |
+| Neo Shinryu | Nutsy-XIV | Ruby Weapon |
+| Safer Sephiroth | Omega MkII | Ultimate Weapon |
+| Wheel Of Fortune | Zenos Yae Galvus |
