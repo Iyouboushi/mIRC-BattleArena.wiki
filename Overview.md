@@ -9,4 +9,6 @@ There’s a bunch of weapons that can be bought and each weapon has a few techni
   
 That’s really the gist of the game.  
   
-One more thing to mention here in the “overview” is that the bot is currently unbalanced. New players will probably find themselves dying a lot while older players will probably dominate almost everything (to a point). Some weapons are overpowered, others aren't strong enough. Hopefully things will improve in those areas later on down the road.
+One more thing to mention here in the “overview” is that the bot is currently unbalanced. New players will probably find themselves dying a lot while older players will probably dominate almost everything (to a point). Some weapons are overpowered, others aren't strong enough. Hopefully things will improve in those areas later on down the road.  
+
+Another thing to mention is that most things can be changed, removed, or edited if you don't want the default stuff the bot has. Most of the files can be edited with the text editor of your choice, such as Notepad or Notepad++ for example. However, keep in mind that any changes you make will be **overwritten** if you update. So if you use an edited version of Battle Arena, then **make a back up copy of your version first** and re-apply your edits.  
