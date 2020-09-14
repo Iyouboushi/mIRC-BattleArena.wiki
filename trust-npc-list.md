@@ -1,16 +1,17 @@
 | Trust Item | NPC Summoned |
 |:---------- |:------------ |
-| BigWhoop | Guybrush Threepwood |
-| StarCoin | Mario |
-| BelmontMedallian | Simon Belmont |
-| GlazedDonut | Vash the Stampede |
-| PowerPellet | Pac-Man |
-| S-MartNameTag | Ash Williams |
-| ShinigamiBadge | Ichigo Kurosaki |
-| ProudSoulNecklace | Dante |
-| GoddessCrystal | Fi |
-| Strawberry-Lollipop | Bayonetta |
+| Big Whoop | Guybrush Threepwood |
+| Star Coin | Mario |
+| Belmont Medallion | Simon Belmont |
+| Glazed Donut | Vash the Stampede |
+| Power Pellet | Pac-Man |
+| S-Mart NameTag | Ash Williams |
+| Shinigami Badge | Ichigo Kurosaki |
+| Proud Soul Necklace | Dante |
+| Goddess Crystal | Fi |
+| Strawberry Lollipop | Bayonetta |
 | Codec | Solid Snake |
-| BlackRock | Magus |
-| StrangeCoconut | French Taunter |
-| ChozoMedallion | Samus Aran |
+| Black Rock | Magus |
+| Strange Coconut | French Taunter |
+| Chozo Medallion | Samus Aran |
+| Strange Pizza | Random Ninja Turtle |
