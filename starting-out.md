@@ -2,7 +2,7 @@
 ### STARTING OUT AND CHARACTER COMMANDS  
 (i.e. how do I join and what do I do first?)
 ***
-So you've decided to join the bot. Great! How do you go about doing that and what are you supposed to do at first?  
+So you've decided to join the Allied Forces to fight the enemy hordes. Great! How do you go about doing that and what are you supposed to do at first?  
   
 ## Creating A New Character
 
