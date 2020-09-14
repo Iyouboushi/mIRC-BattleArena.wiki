@@ -14,4 +14,5 @@ You can edit the time for a chest to vanish without being opened in the "system.
 [[Orange Chest|orangechest]]  
 [[Purple Chest|purplechest]]  
 [[Rainbow Chest|rainbowchest]]  
+[[Red Chest|redchest]]  
 [[Silver Chest|silverchest]]  
