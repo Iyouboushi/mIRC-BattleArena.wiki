@@ -1,16 +1,68 @@
 ***
 ### ITEMS  
 ***
-  
+
 Most items are tied to certain Shop NPCs. If they're missing or captured, then they cannot be bought until the NPC is back. Also, item prices also depend on if Kill Coins are active or not, which will be noted here. Keep in mind that these are the default prices.  
-  
-[[[Healing items|healing-items]]] [[[Battle Items|battle-items]]] [[[Misc Items|misc-items]]] [[[Mech Items|mech-items]]] [[[Accessories|accessories-list]]] [[[Dungeons|dungeons-list]]] [[[Learn Skill|learnskill-list]]]  
-   
-[[[Food Items|item-list#food-items]]] [[[Consumables|item-list#consumables]]] [[[Summon|item-list#summon]]] [[[Gems|item-list#gems]]] [[[Keys|item-list#keys]]] [[[Shop Reset|item-list#shop-reset]]] [[[Runes|item-list#runes]]] [[[Random|item-list#random]]]  
-[[[Special Items|item-list#special-items]]] [[[Instruments|item-list#instruments]]] [[[Songs|item-list#songs]]] [[[Halloween|item-list#halloween]]] [[[Torment|item-list#torment]]] [[[Ammo|item-list#ammo]]] [[[Trading Cards|item-list#trading-cards]]]  
-  
+
+[[[Accessories|accessories-list]]] | [[[Battle Items|battle-items]]] | [[[Dungeons|dungeons-list]]] | [[[Healing items|healing-items]]] | [[[Learn Skill|learnskill-list]]] | [[[Mech Items|mech-items]]] | [[[Misc Items|misc-items]]]  
+
+[[[Ammo|item-list#ammo]]] | 
+[[[Character Reset|item-list#character-reset]]] | 
+[[[Consumables|item-list#consumables]]] | 
+[[[Food Items|item-list#food-items]]] | 
+[[[Gems|item-list#gems]]] | 
+[[[Halloween|item-list#halloween]]] | 
+[[[Instruments|item-list#instruments]]] | 
+[[[Keys|item-list#keys]]] | 
+[[[Random|item-list#random]]] | 
+[[[Runes|item-list#runes]]] | 
+[[[Shop Reset|item-list#shop-reset]]] | 
+[[[Special Items|item-list#special-items]]] | 
+[[[Summon|item-list#summon]]] | 
+[[[Songs|item-list#songs]]] | 
+[[[Trading Cards|item-list#trading-cards]]] | 
+[[[Torment and Cosmic|item-list#torment]]]
+
 ***
+
+## Ammo  
   
+| Name | Orb Cost | Sell | Exclusive |
+|:---- | ----:| ----:|:---------:|
+| Arrow | 2500/5000 | 250 | Yes |
+| ShotgunShell | 1250/3000 | 125 | Yes |
+| DragonfireShell | 1250/3000 | 125 | Yes |
+| Bullet | 1250/3000 | 250 | Yes |
+| IceAmmo | 2500/5000 | 250 | Yes |
+| FireAmmo | 2500/5000 | 250 | Yes |
+| ElectricAmmo | 2500/5000 | 250 | Yes |
+| ExplosionAmmo | 2500/5000 | 250 | Yes |
+| Reagent | 1250/3000 | 100 | Yes |
+| RocketAmmo | 10000/20000 | 1000 | Yes |
+  
+[[[Back to top|item-list#items]]]  
+  
+## Character Reset  
+The following item will be the NEW way to reset your character, instead of using the reset techniques.  
+
+| Name | Orb Cost | Sell |
+|:---- | ----:| ----:|
+| Character Reset Potion | 10,000 | 0 |
+  
+[[[Back to top|item-list#items]]]  
+
+## Consumables  
+  
+| Name | Orb Cost | Sell | Skill | Merchant |
+|:---- | ----:| ------:|:-----:|:--------:|
+| Shihei | 500/3000 | 20 | Utsusemi |
+| Sokubaku | 100/1000 | 20 | WeaponLock | Battle |
+| Hankai | 400/2000 | 100 | SealBreak | Battle |
+| MirrorShard | 2000/6000 | 200 | MagicMirror | Battle |
+| Lockpick | 300/3000 | 50 | Lockpicking | Battle | 
+  
+[[[Back to top|item-list#items]]]  
+
 ## Food Items  
 These items are usually stolen from monsters, or gotten as drops/spoils.  
   
@@ -56,47 +108,6 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
   
 [[[Back to top|item-list#items]]]  
   
-## Consumables  
-  
-| Name | Orb Cost | Sell | Skill | Merchant |
-|:---- | ----:| ------:|:-----:|:--------:|
-| Shihei | 500/3000 | 20 | Utsusemi |
-| Sokubaku | 100/1000 | 20 | WeaponLock | Battle |
-| Hankai | 400/2000 | 100 | SealBreak | Battle |
-| MirrorShard | 2000/6000 | 200 | MagicMirror | Battle |
-| Lockpick | 300/3000 | 50 | Lockpicking | Battle | 
-  
-[[[Back to top|item-list#items]]]  
-  
-## Summon  
-  
-| Name | Orb Cost | Sell | Summon | Exclusive | Merchant |
-|:---- | ----:| ----:|:------:| ---------:|:--------:|
-| DarkMagicianCard | 5000/10000 | 1000 | Dark_Magician |
-| BusterBladerCard | 5000/10000 | 1000 | Buster_Blader |
-| BlueEyesCard | 5000/10000 | 1000 | Blue_Eyes |
-| FishOilBroth | 5000/10000 | 2000 | Courier_Carrie |
-| ElvishMedallian | n/a | 2000 | Lirarian | Yes |
-| ElvishCrystal | n/a | 2000 | Lirarian | Yes |
-| AlexanderMateria | 5000/10000 | 1000 | Alexander | | Battle |
-| BahamutMateria | n/a | 1000 | Bahamut |
-| BahamutZeroMateria | n/a | 2000 | BahamutZero | Yes |
-| CarbuncleMateria | 5000/10000 | 1000 | Carbuncle | | Battle |
-| SolomonRing | 5000/10000 | 1000 | Doomtrain | | Battle |
-| LuckyBroth | 5000/10000 | 1000 | Falcorr | | Battle |
-| FenrirMateria | 5000/10000 | 1000 | Fenrir | | Battle |
-| GarudaMateria | 5000/10000 | 1000 | Garuda | | Battle |
-| IfritMateria | 5000/10000 | 1000 | Ifrit | | Battle |
-| LeviathanMateria | 5000/10000 | 1000 | Leviathan | | Battle |
-| RamuhMateria | 5000/10000 | 1000 | Ramuh | | Battle |
-| ShivaMateria | 5000/10000 | 1000 | Shiva | | Battle |
-| TitanMateria | 5000/10000 | 1000 | Titan | | Battle |
-| GuardContract | 1000/5000 | 100 | Yojimbo | 
-| Pokeball | 10000 | 2000 | Random |
-| BigBooCharm | 10 | 1000 | Big Boo | | Halloween |
-  
-[[[Back to top|item-list#items]]]  
-  
 ## Gems  
   
 | Name | Allied Notes | Sell | Currency | Conquest |
@@ -111,7 +122,37 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 | Diamond | 100 | 50 | AlliedNotes | True |
   
 [[[Back to top|item-list#items]]]  
+
+## Halloween  
   
+| Name | Candy Corn | Sell | Currency | Exclusive |
+|:---- | ----:| ----:|:--------:|:---------:|
+| SpookyHat | 25 | 0 | CandyCorn | Yes |
+| SpookyCostume | 25 | 0 | CandyCorn | Yes |
+| SpookyLeggings | 25 | 0 | CandyCorn | Yes |
+| SpookyGloves | 25 | 0 | CandyCorn | Yes |
+| SpookyBoots | 25 | 0 | CandyCorn | Yes |
+| PumpkinPie | 10 | 10 | CandyCorn | Yes |
+| BagOfCandy | 5 | 50 | CandyCorn | Yes |
+| Witch'sBrew | 10 | 50 | CandyCorn | Yes |
+| PumpkinBomb | 20 | 100 | CandyCorn |
+| BigBooCharm | 10 | 1000 | CandyCorn |
+| Jack-o-Lantern | 50 | 1000 | CandyCorn | Yes |
+  
+[[[Back to top|item-list#items]]]  
+
+## Instruments  
+  
+| Name | Orb Cost | Sell | Merchant |
+|:---- | ----:| ----:|:--------:|
+| Flute | 2000 | 500 | Song |
+| Harp | 5000 | 1000 | Song |
+| Lute | 5000 | 1000 | Song |
+| Clarinet | 5000 | 1000 | Song |
+| Ocarina | 5000 | 1000 | Song |
+  
+[[[Back to top|item-list#items]]]  
+
 ## Keys  
   
 | Name | Chest | Sell |
@@ -127,21 +168,27 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 | Black Key | Black | 100 |
   
 [[[Back to top|item-list#items]]]  
+
+## Random  
+These items, when used, will give the target a random item in the game.  
   
-## Shop Reset  
-  
-| Name | Discount | Orb Cost | Sell | Exclusive | Merchant | Conquest |
-|:---- | ----:| ----:|:------:|:---------:|:--------:|:--------:|
-| XmasDiscountCard | 5.0 | 45000 | 4500 | Yes | Santa |
-| MiniDiscountCard | 5.0 | 60000 | 5000 | Yes | Discount |
-| DiscountCard | 10.0 | 100000 | 5000 | Yes | Discount |
-| Beedle'sDiscountCard | 15.0 | 140000 | 5000 | Yes | Beedle |
-| BronzeDiscountCard | 15.0 | 160000 | 5000 | Yes | Discount | True |
-| SilverDiscountCard | 20.0 | 200000 | 5000 | Yes | Discount | True |
-| UltraDiscountCard | 30.0 | 300000 | 5000 | Yes | Discount | True |
+| Name | Orb or Allied Note | Sell | Exclusive | Currency | Merchant |
+|:----- | ----:| ---:|:---------:|:-------- |:--------:|
+| Pirate'sPlunder | 0 | 2000 | Yes | | |
+| GobbieSpoil | 0 | 2000 | Yes | | |
+| BronzeBoosterSet | 1000 | 1 | Yes | AlliedNotes | |
+| Present | 200000 | 7000 | | | Santa |
+| AnniGift | 0 | 9000 | | | |
+| HoradricCache | 0 | 1 | Yes | | |
+| HoradricStash | 0 | 1 | Yes | | |
+| Bronze-trimmedSack | 0 | 2000 | Yes | | |
+| Silver-trimmedSack | 0 | 2000 | Yes | | |
+| Gold-trimmedSack | 0 | 2000 | Yes | | |
+| AlliedLockBox | 0 | 5000 | Yes | | |
+| SpookyTreatBag | 0 | 1 | Yes | | |
   
 [[[Back to top|item-list#items]]]  
-  
+
 ## Runes  
   
 | Name | Sell | Augment |
@@ -164,29 +211,36 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 | DragonRune | 200 | EnhanceAggressor |
 | EleRune | 200 | EnhanceElementalDefense |
 | RngRune | 200 | EnhanceRanged |
+
+[[[Back to top|item-list#items]]]  
+
+## Shop Reset  
+  
+| Name | Discount | Orb Cost | Sell | Exclusive | Merchant | Conquest |
+|:---- | ----:| ----:|:------:|:---------:|:--------:|:--------:|
+| XmasDiscountCard | 5.0 | 45000 | 4500 | Yes | Santa |
+| MiniDiscountCard | 5.0 | 60000 | 5000 | Yes | Discount |
+| DiscountCard | 10.0 | 100000 | 5000 | Yes | Discount |
+| Beedle'sDiscountCard | 15.0 | 140000 | 5000 | Yes | Beedle |
+| BronzeDiscountCard | 15.0 | 160000 | 5000 | Yes | Discount | True |
+| SilverDiscountCard | 20.0 | 200000 | 5000 | Yes | Discount | True |
+| UltraDiscountCard | 30.0 | 300000 | 5000 | Yes | Discount | True |
   
 [[[Back to top|item-list#items]]]  
+
+## Songs  
   
-## Random  
-These items, when used, will give the target a random item in the game.  
-  
-| Name | Orb or Allied Note | Sell | Exclusive | Currency | Merchant |
-|:----- | ----:| ---:|:---------:|:-------- |:--------:|
-| Pirate'sPlunder | 0 | 2000 | Yes | | |
-| GobbieSpoil | 0 | 2000 | Yes | | |
-| BronzeBoosterSet | 1000 | 1 | Yes | AlliedNotes | |
-| Present | 200000 | 7000 | | | Santa |
-| AnniGift | 0 | 9000 | | | |
-| HoradricCache | 0 | 1 | Yes | | |
-| HoradricStash | 0 | 1 | Yes | | |
-| Bronze-trimmedSack | 0 | 2000 | Yes | | |
-| Silver-trimmedSack | 0 | 2000 | Yes | | |
-| Gold-trimmedSack | 0 | 2000 | Yes | | |
-| AlliedLockBox | 0 | 5000 | Yes | | |
-| SpookyTreatBag | 0 | 1 | Yes | | |
+| Name | Orb Cost | Sell | Merchant | Exclusive |
+|:---- | ----:| ----:|:--------:|:---------:|
+| Songsheet:Knight'sMinne | 10000 | 1000 | Song | Yes |
+| Songsheet:Army'sPaeon | 15000 | 1500 | Song | Yes |
+| Songsheet:FoeLullaby | 0 | 2500 | Song | Yes |
+| Songsheet:ToxicMelody | 0 | 2500 | Song | Yes |
+| Songsheet:SongOfPeace | 15000 | 2500 | Song | Yes |
+| Songsheet:Swiftsong | 0 | 5000 | Song | Yes |
   
 [[[Back to top|item-list#items]]]  
-  
+
 ## Special Items  
   
 | Name | Sell | Type | Exclusive |
@@ -250,50 +304,36 @@ These items, when used, will give the target a random item in the game.
 | Blueprints:Ochain | 10000 | GainWeapon | Yes |
   
 [[[Back to top|item-list#items]]]  
+
+## Summon  
   
-## Instruments  
-  
-| Name | Orb Cost | Sell | Merchant |
-|:---- | ----:| ----:|:--------:|
-| Flute | 2000 | 500 | Song |
-| Harp | 5000 | 1000 | Song |
-| Lute | 5000 | 1000 | Song |
-| Clarinet | 5000 | 1000 | Song |
-| Ocarina | 5000 | 1000 | Song |
-  
-[[[Back to top|item-list#items]]]  
-  
-## Songs  
-  
-| Name | Orb Cost | Sell | Merchant | Exclusive |
-|:---- | ----:| ----:|:--------:|:---------:|
-| Songsheet:Knight'sMinne | 10000 | 1000 | Song | Yes |
-| Songsheet:Army'sPaeon | 15000 | 1500 | Song | Yes |
-| Songsheet:FoeLullaby | 0 | 2500 | Song | Yes |
-| Songsheet:ToxicMelody | 0 | 2500 | Song | Yes |
-| Songsheet:SongOfPeace | 15000 | 2500 | Song | Yes |
-| Songsheet:Swiftsong | 0 | 5000 | Song | Yes |
-  
-[[[Back to top|item-list#items]]]  
-  
-## Halloween  
-  
-| Name | Candy Corn | Sell | Currency | Exclusive |
-|:---- | ----:| ----:|:--------:|:---------:|
-| SpookyHat | 25 | 0 | CandyCorn | Yes |
-| SpookyCostume | 25 | 0 | CandyCorn | Yes |
-| SpookyLeggings | 25 | 0 | CandyCorn | Yes |
-| SpookyGloves | 25 | 0 | CandyCorn | Yes |
-| SpookyBoots | 25 | 0 | CandyCorn | Yes |
-| PumpkinPie | 10 | 10 | CandyCorn | Yes |
-| BagOfCandy | 5 | 50 | CandyCorn | Yes |
-| Witch'sBrew | 10 | 50 | CandyCorn | Yes |
-| PumpkinBomb | 20 | 100 | CandyCorn |
-| BigBooCharm | 10 | 1000 | CandyCorn |
-| Jack-o-Lantern | 50 | 1000 | CandyCorn | Yes |
+| Name | Orb Cost | Sell | Summon | Exclusive | Merchant |
+|:---- | ----:| ----:|:------:| ---------:|:--------:|
+| DarkMagicianCard | 5000/10000 | 1000 | Dark_Magician |
+| BusterBladerCard | 5000/10000 | 1000 | Buster_Blader |
+| BlueEyesCard | 5000/10000 | 1000 | Blue_Eyes |
+| FishOilBroth | 5000/10000 | 2000 | Courier_Carrie |
+| ElvishMedallian | n/a | 2000 | Lirarian | Yes |
+| ElvishCrystal | n/a | 2000 | Lirarian | Yes |
+| AlexanderMateria | 5000/10000 | 1000 | Alexander | | Battle |
+| BahamutMateria | n/a | 1000 | Bahamut |
+| BahamutZeroMateria | n/a | 2000 | BahamutZero | Yes |
+| CarbuncleMateria | 5000/10000 | 1000 | Carbuncle | | Battle |
+| SolomonRing | 5000/10000 | 1000 | Doomtrain | | Battle |
+| LuckyBroth | 5000/10000 | 1000 | Falcorr | | Battle |
+| FenrirMateria | 5000/10000 | 1000 | Fenrir | | Battle |
+| GarudaMateria | 5000/10000 | 1000 | Garuda | | Battle |
+| IfritMateria | 5000/10000 | 1000 | Ifrit | | Battle |
+| LeviathanMateria | 5000/10000 | 1000 | Leviathan | | Battle |
+| RamuhMateria | 5000/10000 | 1000 | Ramuh | | Battle |
+| ShivaMateria | 5000/10000 | 1000 | Shiva | | Battle |
+| TitanMateria | 5000/10000 | 1000 | Titan | | Battle |
+| GuardContract | 1000/5000 | 100 | Yojimbo | 
+| Pokeball | 10000 | 2000 | Random |
+| BigBooCharm | 10 | 1000 | Big Boo | | Halloween |
   
 [[[Back to top|item-list#items]]]  
-  
+
 ## Torment and Cosmic  
   
 | Name | Level | Minimum Level |
@@ -330,23 +370,6 @@ These items, when used, will give the target a random item in the game.
   
 [[[Back to top|item-list#items]]]  
   
-## Ammo  
-  
-| Name | Orb Cost | Sell | Exclusive |
-|:---- | ----:| ----:|:---------:|
-| Arrow | 2500/5000 | 250 | Yes |
-| ShotgunShell | 1250/3000 | 125 | Yes |
-| DragonfireShell | 1250/3000 | 125 | Yes |
-| Bullet | 1250/3000 | 250 | Yes |
-| IceAmmo | 2500/5000 | 250 | Yes |
-| FireAmmo | 2500/5000 | 250 | Yes |
-| ElectricAmmo | 2500/5000 | 250 | Yes |
-| ExplosionAmmo | 2500/5000 | 250 | Yes |
-| Reagent | 1250/3000 | 100 | Yes |
-| RocketAmmo | 10000/20000 | 1000 | Yes |
-  
-[[[Back to top|item-list#items]]]  
-  
 ## Trading Cards  
 These are bought with Allied Notes, though not all can be bought.  
   
@@ -379,4 +402,4 @@ These are bought with Allied Notes, though not all can be bought.
 | TradingCard-035 | 0 | 100 | 4 | 7.2.5.4 |
 | TradingCard-042 | 0 | 100 | 5 | 12.12.12.12 |
   
-[[[Back to top|item-list#items]]]
+[[[Back to top|item-list#items]]]  
