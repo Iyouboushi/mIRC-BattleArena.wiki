@@ -23,6 +23,8 @@ The Haunted Hayride dungeon can only be entered during the month of October.
 
 The Zohar Cave dungeon is now a **MECH ONLY** dungeon. Do not enter it unless you have a mech, otherwise you'll lose on the first battle.  
 
+The Mirror Trial dungeon is for ONE person only.  
+
 ***
 ### DUNGEON LIST
 ***
