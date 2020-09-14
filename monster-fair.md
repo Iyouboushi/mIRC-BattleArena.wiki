@@ -113,8 +113,8 @@ _Day 23: Leaping Lizards_
 **Restrictions**: no-ignition, no-mech  
  
 _Day 24: A weapon to surpass Metal Gear_  
-**Monsters**: Metal Gear Rex, Metal Gear Ray, Gekko  
-**Restrictions** no-ignition, no-mech  
+**Monsters**: Metal Gear Rex, Metal Gear Ray
+**Restrictions** no-ignition
  
 _Day 25: Full Moon_  
 **Monsters**: Anders, Gray Werewolf, White Werewolf, Small Werewolf  
