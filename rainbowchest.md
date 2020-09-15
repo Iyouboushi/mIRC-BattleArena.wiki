@@ -21,6 +21,8 @@ The Rainbow Chest contains items from every chest, aside from the Blue Chest. It
 | Codex Of Creation | Codex Of The Horadric | Codex Of Mythology |
 | Thief's Map | Random Healing Item | Random Seal or Portal Item |
 
+***
+
 [[Black Chest|blackchest]] | [[Blue Chest|bluechest]] | [[Brown Chest|brownchest]]  
 [[Gold Chest|goldchest]] | [[Green Chest|greenchest]] | [[Mimic|mimic]]  
 [[Orange Chest|orangechest]] | [[Purple Chest|purplechest]] | [[Red Chest|redchest]]  
