@@ -51,7 +51,9 @@
 - Soulsaber
 - Almace
 - SilverSword
+- SilverSword+1
 - MasterSword
+- TrueMasterSword
 - Xiutleato
 - Z-Sword
 - Z-Sword+1
@@ -115,6 +117,7 @@
 - HomesteadBow
 - CompoundBow
 - CompoundBow+1
+- RakshasaGreatBow
 
 [[[Back to top|list-of-weapons]]]
 
