@@ -2,7 +2,7 @@
 ### Blue Chest
 ***
 
-The Blue Chest contains various healing items and gems. It can be opened with a Blue Key, or if you're feeling lucky, a lockpick.Listed below is the items that you can potentially get.  
+The Blue Chest contains various healing items and gems. It can be opened with a Blue Key, or if you're feeling lucky, a lockpick. Listed below is the items that you can potentially get.  
 
 |           | Item Name |           |
 |:---------:|:---------:|:---------:|
