@@ -2,7 +2,7 @@
 ### Rainbow Chest
 ***
 
-The Rainbow Chest contains items from every chest, aside from the Blue Chest. It can only be opened with a Rainbow Key. In addition, the amount of an item you can get varies between 2 and 5. For example, you can potentially get 5 Silver Apples, or 3 Herrings. Listed below is the items that you can potentially get.  
+The Rainbow Chest contains nearly every item from each chest type. It can only be opened with a Rainbow Key. In addition, the amount of an item you can get varies between 2 and 5. For example, you can potentially get 5 Silver Apples, or 3 Herrings. Listed below is the items that you can potentially get.  
 
 |           | Item Name |           |
 |:---------:|:---------:|:---------:|
