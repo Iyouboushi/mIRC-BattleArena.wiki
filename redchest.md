@@ -2,7 +2,7 @@
 ### Red Chest
 ***
 
-Red Chests simply contains a random amount of orbs. The base amount by default is 150 to 700, which is then multiplied by an orb tier, which varied based on the battle streak levels. The default amount can be changed in the "system.dat" file.  
+Red Chests simply contains a random amount of orbs. It can be opened with a Red Key, or if you're feeling lucky, a lockpick. The base amount by default is 150 to 700, which is then multiplied by an orb tier, which varied based on the battle streak levels. The default amount can be changed in the "system.dat" file.  
 
 Orb Tiers go up to 10 at max. Shenron's Wish being active will add +1 to the orb tiers. Therefore it is possible to get Orb Tier 11, but only on high level battles.  
 
