@@ -7,17 +7,17 @@ Below is a list of items that are used in battle to deal damage. Certain items b
   
 | Name | Damage Amount | Orb Cost | Sell | Fullbring | Level | Amount | Conquest |
 |:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
-| Holy_Water | 150 | 200/2000 | 100 | Yes | 2 | 75 | False |
-| Red_Fang | 150 | 200/2000 | 100 | Yes | 2 | 75 | False |
-| Blue_Fang | 150 | 200/2000 | 100 | Yes | 2 | 75 | False |
-| Thunder_Orb | 150 | 200/2000 | 100 | Yes | 2 | 75 | False |
-| Fire_Flower | 300 | 400/4000 | 200 | Yes | 3 | 150 | False |
-| Ice_Coin | 300 | 400/4000 | 200 | Yes | 3 | 150 | False |
-| Wind_Vane | 300 | 400/4000 | 200 | Yes | 3 | 150 | False |
-| Dark-Matter | 300 | 0 | 0 | No | - | - | False |
-| Shuriken | 500 | 3000/9000 | 1000 | No | - | - | True |
-| FumaShuriken | 700 | 5000/12000 | 1500 | No | - | - | True |
-| KogaShuriken | 1000 | 7000/15000 | 2000 | No | - | - | True |
+| Blue_Fang | 200 | 200/2000 | 100 | Yes | 2 | 100 | False |
+| Dark-Matter | 500 | 0 | 0 | No | - | - | False |
+| Fire_Flower | 400 | 400/4000 | 200 | Yes | 3 | 200 | False |
+| FumaShuriken | 900 | 5000/12000 | 1500 | Yes | 4 | 450 | True |
+| Holy_Water | 200 | 200/2000 | 100 | Yes | 2 | 100 | False |
+| Ice_Coin | 400 | 400/4000 | 200 | Yes | 3 | 200 | False |
+| KogaShuriken | 1500 | 7000/15000 | 2000 | Yes | 5 | 750 | True |
+| Red_Fang | 200 | 200/2000 | 100 | Yes | 2 | 100 | False |
+| Shuriken | 700 | 3000/9000 | 1000 | Yes | 3 | 350 | True |
+| Thunder_Orb | 200 | 200/2000 | 100 | Yes | 2 | 100 | False |
+| Wind_Vane | 400 | 400/4000 | 200 | Yes | 3 | 200 | False |
 
 [[[Back to top|battle-items#battle-items]]]
 
@@ -29,20 +29,20 @@ This is a list of items that apply various status effects.
 
 | Name | Damage Amount | Orb Cost | Sell | Fullbring | Level | Amount | Status |
 |:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
-| Stop_Watch | 10 | 150/1500 | 50 | Yes | 3 | 5 | False | Stop |
-| Hour_Glass | 10 | 200/2000 | 50 | Yes | 3 | 5 | False | Slow |
-| Angon | 150 | 2000/8000 | 50 | Yes | 5 | 100 | False | DefenseDown |
-| SlimeOil | 200 | 0 | 1000 | No | - | - | False | Heavy |
-| RottingMeat | 100 | 0 | 2000 | No | - | - | False | Poison |
-| PoisonPotion | 50 | 2500/6000 | 500 | No | - | - | False | Poison |
-| SauceAmpulla | 150 | 2000/8000 | 50 | Yes | 5 | 100 | False | StrengthDown |
-| DunceCap | 150 | 2000/8000 | 50 | Yes | 5 | 100 | False | IntDown |
-| Love_Potion | 100 | 0 | 5000 | No | - | - | False | Charm |
+| Angon | 200 | 2000/8000 | 50 | Yes | 5 | 100 | False | DefenseDown |
+| DunceCap | 200 | 2000/8000 | 50 | Yes | 5 | 100 | False | IntDown |
+| Coffee | 0 | 0 | 5000 | No | - | - | False | SpeedUp |
 | Eggnog | 50 | 0 | 5000 | No | - | - | False | Drunk |
 | Flash_Grenade | 1 | 0 | 2500 | Yes | 5 | 1 | False | Blind |
-| Coffee | 0 | 0 | 5000 | No | - | - | False | SpeedUp |
 | FlyingDraught | 0 | 0 | 1000 | No | - | - | False | Flying |
 | Grappling_Hook | 1 | 500/3000 | 200 | No | - | - | False | Snatch (Shield) |
+| Hour_Glass | 10 | 200/2000 | 50 | Yes | 3 | 5 | False | Slow |
+| Love_Potion | 100 | 0 | 5000 | No | - | - | False | Charm |
+| PoisonPotion | 200 | 2500/6000 | 500 | No | - | - | False | Poison |
+| RottingMeat | 300 | 0 | 2000 | No | - | - | False | Poison |
+| SauceAmpulla | 200 | 2000/8000 | 50 | Yes | 5 | 100 | False | StrengthDown |
+| SlimeOil | 200 | 0 | 1000 | No | - | - | False | Heavy |
+| Stop_Watch | 10 | 150/1500 | 50 | Yes | 3 | 5 | False | Stop |
 
 [[[Back to top|battle-items#battle-items]]]
 
@@ -54,11 +54,11 @@ This is a list of bombs. All bombs ignore metal defense.
 
 | Name | Damage Amount | Orb Cost | Sell | Fullbring | Level | Amount | Conquest |
 |:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
-| BombFlower | 200 | 3000/7000 | 50 | Yes | 4 | 80 | False |
-| Dynamite | 310 | 0 | 1000 | Yes | 4 | 250 | True |
-| BombFragment | 2000 | 0 | 1500 | Yes | 4 | 1800 | True |
-| HolyHandGrenade | 2500 | 0 | 2000 | No | - | - | False |
+| BombFlower | 300 | 3000/7000 | 50 | Yes | 4 | 150 | False |
+| BombFragment | 2500 | 0 | 1500 | Yes | 4 | 1750 | True |
+| C4 | 600 | 0 | 2500 | No | - | - | False |
+| Dynamite | 500 | 0 | 1000 | Yes | 4 | 250 | True |
+| HolyHandGrenade | 4000 | 0 | 2000 | No | - | - | False |
 | XmasGrenade | 1500 | 1500 | 500 | No | - | - | False |
-| C4 | 300 | 0 | 2500 | No | - | - | False |
 
 [[[Back to top|battle-items#battle-items]]]
