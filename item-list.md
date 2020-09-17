@@ -28,7 +28,7 @@ Most items are tied to certain Shop NPCs. If they're missing or captured, then t
 ## Ammo  
 
 | Name | Orb Cost | Sell | Exclusive |
-|:---- | ----:| ----:|:---------:|
+|:----:|:----:|:----:|:--------- |
 | Arrow | 2500/5000 | 250 | Yes |
 | Bullet | 1250/3000 | 250 | Yes |
 | DragonfireShell | 1250/3000 | 125 | Yes |
@@ -46,7 +46,7 @@ Most items are tied to certain Shop NPCs. If they're missing or captured, then t
 The following item will be the NEW way to reset your character, instead of using the reset techniques. The character reset potion will reset your character back to level 1 while allowing you to only keep your items and armor.  
 
 | Name | Orb Cost | Sell |
-|:---- | ----:| ----:|
+|:----:|:----:|:----:|
 | Character Reset Potion | 10,000 | 0 |
 
 [[[Back to top|item-list#items]]]  
@@ -54,7 +54,7 @@ The following item will be the NEW way to reset your character, instead of using
 ## Consumables  
 
 | Name | Orb Cost | Sell | Skill | Merchant |
-|:---- | ----:| ------:|:-----:|:--------:|
+|:----:|:----:|:------:|:-----:|:--------:|
 | Hankai | 400/2000 | 100 | SealBreak | Battle |
 | Lockpick | 300/3000 | 50 | Lockpicking | Battle |
 | MirrorShard | 2000/6000 | 200 | MagicMirror | Battle |
@@ -85,7 +85,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 | CodexOfScripture | Tech | 10 | 2000 |
 | CodexOfTheHoradric | Tech | 75 | 2000 |
 | CodexOfVerity | Tech | 20 | 2000 |
-| Codex Of Mythology | Tech | 100 | 2000 |
+| CodexOfMythology | Tech | 100 | 2000 |
 | DefenseSource | DEF | 10 | 1000 |
 | DragonMeat | STR | 10 | 1000 |
 | FireDragonWine | DEF | 10 | 1000 |
@@ -112,7 +112,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 ## Gems  
 
 | Name | Allied Notes | Sell | Currency | Conquest |
-|:---- | ----:| ----:|:-------- |:--------:|
+|:----:|:----:|:----:|:--------:|:--------:|
 | Diamond | 100 | 50 | AlliedNotes | True |
 | Emerald | 100 | 50 | AlliedNotes |
 | Opal | 100 | 50 | AlliedNotes |
@@ -127,7 +127,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 ## Halloween  
 
 | Name | Candy Corn | Sell | Currency | Exclusive |
-|:---- | ----:| ----:|:--------:|:---------:|
+|:----:|:----:|:----:|:--------:|:---------:|
 | BagOfCandy | 5 | 50 | CandyCorn | Yes |
 | BigBooCharm | 10 | 1000 | CandyCorn |
 | Jack-o-Lantern | 50 | 1000 | CandyCorn | Yes |
@@ -145,7 +145,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 ## Instruments  
 
 | Name | Orb Cost | Sell | Merchant |
-|:---- | ----:| ----:|:--------:|
+|:----:|:----:|:----:|:--------:|
 | Clarinet | 5000 | 1000 | Song |
 | Flute | 2000 | 500 | Song |
 | Harp | 5000 | 1000 | Song |
@@ -157,7 +157,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 ## Keys  
 
 | Name | Chest | Sell |
-|:---- |:----- | -----:|
+|:----:|:-----:|:-----:|
 | Black Key | Black | 100 |
 | Blue Key | Blue | 50 |
 | Brown Key | Brown | 80 |
@@ -175,7 +175,7 @@ These items are usually stolen from monsters, or gotten as drops/spoils.
 These items, when used, will give the target a random item in the game.  
   
 | Name | Orb or Allied Note | Sell | Exclusive | Currency | Merchant |
-|:----- | ----:| ---:|:---------:|:-------- |:--------:|
+|:-----:|:----:|:---:|:---------:|:--------:|:--------:|
 | AlliedLockBox | 0 | 5000 | Yes | | |
 | AnniGift | 0 | 9000 | | | |
 | BronzeBoosterSet | 1000 | 1 | Yes | AlliedNotes | |
@@ -195,7 +195,7 @@ These items, when used, will give the target a random item in the game.
 ## Runes  
 
 | Name | Sell | Augment |
-|:---- | ----:|:------- |
+|:----:|:----:|:-------:|
 | DragonRune | 200 | EnhanceAggressor |
 | DrnRune | 200 | Drain |
 | EleRune | 200 | EnhanceElementalDefense |
@@ -220,7 +220,7 @@ These items, when used, will give the target a random item in the game.
 ## Shop Reset  
 
 | Name | Discount | Orb Cost | Sell | Exclusive | Merchant | Conquest |
-|:---- | ----:| ----:|:------:|:---------:|:--------:|:--------:|
+|:----:|:----:|:----:|:------:|:---------:|:--------:|:--------:|
 | Beedle'sDiscountCard | 15.0 | 140000 | 5000 | Yes | Beedle |
 | BronzeDiscountCard | 15.0 | 160000 | 5000 | Yes | Discount | True |
 | DiscountCard | 10.0 | 100000 | 5000 | Yes | Discount |
@@ -234,7 +234,7 @@ These items, when used, will give the target a random item in the game.
 ## Songs  
   
 | Name | Orb Cost | Sell | Merchant | Exclusive |
-|:---- | ----:| ----:|:--------:|:---------:|
+|:----:|:----:|:----:|:--------:|:---------:|
 | Songsheet:Army'sPaeon | 15000 | 1500 | Song | Yes |
 | Songsheet:FoeLullaby | 0 | 2500 | Song | Yes |
 | Songsheet:Knight'sMinne | 10000 | 1000 | Song | Yes |
@@ -247,7 +247,7 @@ These items, when used, will give the target a random item in the game.
 ## Special Items  
   
 | Name | Sell | Type | Exclusive |
-|:----- | ---:|:----:|:--------:|
+|:-----:|:---:|:----:|:--------:|
 | Blueprints:Aedold | 5000 | GainWeapon | Yes |
 | Blueprints:Aegis | 10000 | GainWeapon | Yes |
 | Blueprints:Apocalypse+1 | 5000 | GainWeapon | Yes |
@@ -313,8 +313,8 @@ These items, when used, will give the target a random item in the game.
 | Name | Orb Cost | Sell | Summon | Exclusive | Where |
 |:----:|:----:|:----:|:------:|:---------:|:--------:|
 | AlexanderMateria | 5000/10000 | 1000 | Alexander | | Shop |
-| BahamutMateria | 7500/15000 | 1000 | Bahamut | Shop/Battles |
-| BahamutZeroMateria | n/a | 2000 | BahamutZero | Yes/Alchemy/Battles |
+| BahamutMateria | 7500/15000 | 1000 | Bahamut | | Shop/Battles |
+| BahamutZeroMateria | n/a | 2000 | BahamutZero | Yes | Alchemy/Battles |
 | BigBooCharm | 10 | 1000 | Big Boo | | Halloween Shop |
 | BlueEyesCard | 5000/10000 | 1000 | Blue_Eyes | | Shop |
 | BusterBladerCard | 5000/10000 | 1000 | Buster_Blader | | Shop |
@@ -340,7 +340,7 @@ These items, when used, will give the target a random item in the game.
 ## Torment and Cosmic  
   
 | Name | Level | Minimum Level |
-|:---- | -------------:| -------------:|
+|:----:|:-------------:|:-------------:|
 | TormentOrb1 | 1 | 500 |
 | TormentOrb2 | 2 | 1000 |
 | TormentOrb3 | 3 | 1500 |
@@ -377,7 +377,7 @@ These items, when used, will give the target a random item in the game.
 These are bought with Allied Notes, though not all can be bought.  
   
 | Name | Allied Notes | Sell | Rarity | Numbers | Merchant |
-|:---- | ----:| ----:|:------:| -------:|:--------:|
+|:----:|:----:|:----:|:------:| -------:|:--------:|
 | TradingCard-001 | 500 | 100 | 1 | 1.2.1.1 | Cardian |
 | TradingCard-002 | 600 | 100 | 1 | 2.1.1.1 | Cardian |
 | TradingCard-003 | 700 | 100 | 1 | 4.4.2.3 | Cardian |
