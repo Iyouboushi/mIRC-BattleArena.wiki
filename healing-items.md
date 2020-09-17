@@ -9,16 +9,16 @@ Below is a list of healing items. Single healing amount is based on HP percents.
 
 | Name | Heal Amount | Orb Cost | Sell | Fullbring | Level | Amount | Conquest |
 |:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
+Bruce's Juice | 100% | Chest only | 3000 | Yes | 5 | 2000 | No
+Candy Cane | 40% | 1750 | 200 | Yes | 5 | 1500 | December
+Candy Corn | 4% | n/a | 50 | No | n/a | n/a | October
+Mega Potion | 50% | 2000/20,000 | 750 | Yes | 5 | 1500 | Yes
 Potion | 3% | 30 | 15 | Yes | 1 | 50 | No
-Vital Star | 10% | 150 | 40 | Yes | 1 | 75| No
-X-Potion | 15% | 300/3000 | 100 | Yes | 2 | 150 | No
 Root Beer | 20% | 500/5000 | 30 | Yes | 3 | 250 | No
 Senzu | 30% | 1500/1000 | 400 | Yes | 4 | 500 | No
 Super Potion | 40% | 1500/15,000 | 750 | Yes | 5 | 750 | Yes
-Mega Potion | 50% | 2000/20,000 | 750 | Yes | 5 | 1500 | Yes
-Bruce's Juice | 100% | Chest only | 3000 | Yes | 5 | 2000 | No
-Candy Corn | 4% | n/a | 50 | No | n/a | n/a | October
-Candy Cane | 40% | 1750 | 200 | Yes | 5 | 1500 | December
+Vital Star | 10% | 150 | 40 | Yes | 1 | 75| No
+X-Potion | 15% | 300/3000 | 100 | Yes | 2 | 150 | No
   
 [[[Back to top|healing-items#healing-items]]]  
   
@@ -31,8 +31,8 @@ Below is a list of the TP restore items. Unlike healing items, they restore TP i
 |:----:|:------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
 Dusty Wing | 30 | 100/1000 | 40 | Yes | 1 | 15 | No
 Ether | 60 | 250/2500 | 100 | Yes | 2 | 30 | No
-Mid-Ether | 120 | 500/5000 | 200 | Yes | 3 | 60 | Yes
 Hi-Ether | 160 | 750/7500 | 350 | Yes | 5 | 80 | Yes
+Mid-Ether | 120 | 500/5000 | 200 | Yes | 3 | 60 | Yes
 Super-Ether | 320 | 1500/15,000 | 750 | Yes | 5 | 100 | Yes
   
 [[[Back to top|healing-items#healing-items]]]  
@@ -57,10 +57,10 @@ This is a list of items that have other effects.
 
 | Name | Type | Orb Cost | Sell | Conquest |
 |:----:|:----:|:----:|:----:|:--------:|
-Tonic | Clear Status | 1000/5000 | 320 | No
-Box of Tissues | Clear Status | n/a | 100 | No
 Bottled Fairy | Revive (35%) | 5000/15,000 | 2000 | No
-Phoenix Down | Revive (50%) | 7000/20,000 | 2000 | No
+Box of Tissues | Clear Status | n/a | 100 | No
 Gold Orb | Auto-Revive (50%) | 3000/10,000 | 1000 | No
+Phoenix Down | Revive (50%) | 7000/20,000 | 2000 | No
+Tonic | Clear Status | 1000/5000 | 320 | No
   
 [[[Back to top|healing-items#healing-items]]]  
