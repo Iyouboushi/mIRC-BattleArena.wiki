@@ -17,4 +17,4 @@ AncientMystery:Tensai | Tensai | 0 | 5000 | Yes
 AncientMystery:LucidDreaming | Lucid Dreaming | 0 | 5000 | Yes
 AncientMystery:SoftBlows | Soft Blows | 0 | 5000 | Yes
 
-[[Items|item-list]]  
+[[[Items|item-list]]]  
