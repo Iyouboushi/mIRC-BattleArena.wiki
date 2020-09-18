@@ -19,7 +19,7 @@ Below is a list of items that are used in battle to deal damage. Certain items b
 | Thunder_Orb | 200 | 200/2000 | 100 | Yes | 2 | 100 | False |
 | Wind_Vane | 400 | 400/4000 | 200 | Yes | 3 | 200 | False |
 
-[[[Back to top|battle-items#battle-items]]]
+[[[Back to top|battle-items#battle-items]]] [[[Items|item-list]]]  
 
 ***
 #### Status
@@ -44,7 +44,7 @@ This is a list of items that apply various status effects.
 | SlimeOil | 200 | 0 | 1000 | No | - | - | False | Heavy |
 | Stop_Watch | 10 | 150/1500 | 50 | Yes | 3 | 5 | False | Stop |
 
-[[[Back to top|battle-items#battle-items]]]
+[[[Back to top|battle-items#battle-items]]] [[[Items|item-list]]]  
 
 ***
 #### Bombs
@@ -61,4 +61,4 @@ This is a list of bombs. All bombs ignore metal defense.
 | HolyHandGrenade | 4000 | 0 | 2000 | No | - | - | False |
 | XmasGrenade | 1500 | 1500 | 500 | No | - | - | False |
 
-[[[Back to top|battle-items#battle-items]]]
+[[[Back to top|battle-items#battle-items]]] [[[Items|item-list]]]  
