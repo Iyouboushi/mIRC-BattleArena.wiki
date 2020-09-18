@@ -77,3 +77,5 @@ WorldHeavyWeight-Belt | IncreaseWrestlingDamage | 0 | 1000 | - | -
 TeruTeruBozu | IncreaseRedOrbs - Stylish - IncreaseHealing | 0 | 5000 | Yes | -
 Train-Ring | IncreaseMechEngineLevel - IncreaseWrestlingDamage | 0 | 5000 | Yes | -
 Valor-Ring | IncreaseCriticalHits - ElementalDefense - EnhanceBlocking - IncreaseIGGain | 0 | 5000 | - | -
+
+[[Items|item-list]]  
