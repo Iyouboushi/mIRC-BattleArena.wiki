@@ -4,7 +4,7 @@
   
 Below is a list of items that are used for mechs, along with the weapons. Mech recovery items are bought with Allied Seals while Mech Weapons are bought with Red Orbs.  
 
-[[[Mech Recovery|mech-recovery]]] [[[Mech Weapons|Mech-Weapons]]]  
+[[[Mech Recovery|mech-items#mech-recovery]]] [[[Mech Weapons|mech-items#Mech-Weapons]]]  
 
 ***
 #### Mech Recovery
