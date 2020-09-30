@@ -56,6 +56,7 @@ This is a list of every thing that can be crafted in Battle Arena. If you want t
 - GoldKey.Topaz.GoldOre.RedKey
 - GoldKey.Topaz.GoldIngot.PurpleKey
 - SilverKey.Opal.SilverOre.RedKey
+- RainbowKey.Ruby.BlueKey.BrownKey.RedKey.OrangeKey.GreenKey.GoldKey.SilverKey.PurpleKey.BlackKey
   
 [[[Back to top|recipes#recipes]]]  
   
