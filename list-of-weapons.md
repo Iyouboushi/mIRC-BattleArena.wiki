@@ -1,3 +1,8 @@
+***
+### Weapons
+***
+This is a list of weapons that the players can get. It will show the weapon stats and the techniques they have, if any. Not all weapons will have techs. Also, some weapons will share techs. For example, the Spharai weapon will have some of the same techs that the Fists weapon has. For full information, you can use ``!view-info weapon namehere`` and ``!view-info tech namehere``.
+
 - [[[HandToHand|list-of-weapons#handtohand]]]
 - [[[Swords|list-of-weapons#swords]]]
 - [[[Whips|list-of-weapons#whips]]]
@@ -25,14 +30,32 @@
   
 ## HandToHand
 - Fists
+  - Power: 10 - Hits: 2 - Cost: 0 (Starting Weapon) - Element: None - Upgrade: 2000 - 2Handed: True - Torment: False
+  - DoublePunch - ShoulderTackle - SpinningAttack
 - Cerberus
+  - Power: 40 - Hits: 1 - Cost: 20 - Element: Ice - Upgrade: 2000 - 2Handed: True - Torment: False
+  - Revolver - Windmill - Crystal
 - Ifrit
+  - Power: 40 - Hits: 1 or 2 - Cost: 40 - Element: Fire - Upgrade: 2000 - 2Handed: True - Torment: False
+  - RollingBlaze - MagmaDrive - Inferno
 - Verethragna
+  - Power: 60 - Hits: 2 - Cost: 60 - Element: None - Upgrade: 3000 - 2Handed: True - Torment: False
+  - VictorySmite - ShoulderTackle - ShinjinSpiral - SpinningAttack - TornadoKick
 - Spharai
+  - Power: 80 - Hits: 2 - Cost: 70 - Element: None - Upgrade: 3500 - 2Handed: True - Torment: False
+  - FinalHeaven - ShoulderTackle - AsuranFists - SpinningAttack - OneInchPunch
 - Spharai+1
+  - Power: 200 (600 in Torment) - Hits: 2 - Cost: Crafted - Element: None - Upgrade: 7000 - 2Handed: True - Torment: True
+  - FinalHeaven - ShoulderTackle - AsuranFists - OneInchPunch
 - KaiserKnuckles
+  - Power: 50 - Hits: 2 - Cost: 50 - Element: None - Upgrade: 2500 - 2Handed: True - Torment: False
+  - ShoulderTackle - TornadoKick - OneInchPunch - SpinningAttack
 - Oatixur
+  - Power: 120 - Hits: 2 - Cost: Crafted - Element: None - Upgrade: 6000 - 2Handed: True - Torment: False
+  - TornadoKick - ShinjinSpiral - ShoulderTackle - SpinningAttack
 - AntlionClaws
+  - Power: 50 - Hits: 2 - Cost: Crafted - Element: None - Upgrade: 4000 - 2Handed: True - Torment: False
+  - SpinningAttack - AsuranFists
 
 [[[Back to top|list-of-weapons]]]
 
