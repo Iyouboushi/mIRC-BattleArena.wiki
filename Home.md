@@ -1,4 +1,3 @@
-***
 Hello and welcome!  
   
 If you're reading this then you're probably interested in the Battle Arena bot that's currently in development and is being tested in #BattleArena on Esper.net.  
