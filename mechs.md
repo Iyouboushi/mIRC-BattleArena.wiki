@@ -22,7 +22,7 @@ This will show you the cost for a basic mech. Right now it's set to 1000 but tha
 This will buy your basic mech.  
   
 - !shop list mech items  
-This will show you a list of items for your mech that you can purchase. Cores and Weapons are listed here.  
+This will show you a list of items for your mech that you can purchase. Cores and Weapons are listed here: [[[Mech Items|mech-items]]].  
   
 - !shop buy mech items item name amount  
 Here's how you buy the cores and weapons for your mech.  
