@@ -9,11 +9,11 @@ Below is a list of healing items. Single healing amount is based on HP percents.
 
 | Name | Heal Amount | Orb Cost | Sell | Fullbring | Level | Amount | Conquest |
 |:----:|:-----------:|:----:|:----:|:---------:|:-----:|:------:|:--------:|
-Refreshing Juice | 100% | Chest only | 3000 | Yes | 5 | 2000 | No
 Candy Cane | 40% | 1750 | 200 | Yes | 5 | 1500 | December
 Candy Corn | 4% | n/a | 50 | No | n/a | n/a | October
 Mega Potion | 50% | 2000/20,000 | 750 | Yes | 5 | 1500 | Yes
 Potion | 3% | 30 | 15 | Yes | 1 | 50 | No
+Refreshing Juice | 100% | Chest only | 3000 | Yes | 5 | 2000 | No
 Root Beer | 20% | 500/5000 | 30 | Yes | 3 | 250 | No
 Senzu | 30% | 1500/1000 | 400 | Yes | 4 | 500 | No
 Super Potion | 40% | 1500/15,000 | 750 | Yes | 5 | 750 | Yes
