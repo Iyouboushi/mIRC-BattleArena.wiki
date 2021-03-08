@@ -15,7 +15,7 @@ The deadly treasure Mimic can spawn from any chest type when opening with a key 
 | Thief-Ring | Fool's-Tablet | Ribbon |
 | Aztec-Goldcoin | Lucky-Rabbit's Foot | HiRune |
 | GeRune | NinRune | IgDefRune |
-| Super Potion | Mega Potion | Bruce's Juice |
+| Super Potion | Mega Potion | Refreshing Juice |
 | Treasure-Ring | Blood Scroll | Burnt Scroll |
 | Songsheet: ToxicMelody | Songsheet: FoeLullaby | Dragon Charm |
 | Thief's Map | Random Black Chest Item |
