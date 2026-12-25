@@ -1,5 +1,5 @@
 ## Table of Contents  
-[[[Battle Arena Topics|battle-arena-topics]]]  
+[[[Top of Page|battle-arena-topics]]]  
 [[[Getting Started|battle-arena-topics#getting-started]]]  
 [[[Shopping & Special NPC Info|battle-arena-topics#shopping--special-npc-info]]]  
 [[[Battle Info|battle-arena-topics#battle-info]]]  
