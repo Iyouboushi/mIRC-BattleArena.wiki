@@ -1,1 +1,1 @@
-[[[Back to top|battle-arena-topics#table-of-contents]]]
+[[[Back to top|battle-arena-topics]]]
