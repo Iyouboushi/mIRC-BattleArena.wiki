@@ -1,1 +1,0 @@
-[[[Back to the list of topics|battle-arena-topics]]]
