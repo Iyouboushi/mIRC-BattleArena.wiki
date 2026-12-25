@@ -4,6 +4,12 @@ The following will be a list of techs for the weapon type. Different weapons of 
 
 For full information on a technique, you can use ``!view-info tech namehere``  
 
+[[[Axe|list-of-playertechs#axe]]] | [[[Bow|list-of-playertechs#bow]]] | [[[Chakram|list-of-playertechs#chakram]]] | [[[Dagger|list-of-playertechs#dagger]]] | [[[Glyph|list-of-playertechs#glyph]]]
+ | [[[GreatAxe|list-of-playertechs#greataxe]]] | [[[GreatSword|list-of-playertechs#greatsword]]] | [[[Gunblade|list-of-playertechs#gunblade]]] | [[[Gun|list-of-playertechs#gun]]] | [[[Hammer|list-of-playertechs#hammer]]]  
+
+[[[HandToHand|list-of-playertechs#handtohand]]] | [[[Katana|list-of-playertechs#katana]]] | [[[Lightsaber|list-of-playertechs#lightsaber]]] | [[[Rifle|list-of-playertechs#rifle]]] | [[[Scythe|list-of-playertechs#scythe]]]
+ | [[[Spear|list-of-playertechs#spear]]] | [[[Staff|list-of-playertechs#staff]]] | [[[Sword|list-of-playertechs#sword]]] | [[[Wand|list-of-playertechs#wand]]] | [[[Whip|list-of-playertechs#whip]]]
+
 ***
 ### Axe
 | | | | | |
