@@ -1,6 +1,4 @@
-***
-### OVERVIEW (i.e. WHAT IS THIS?)
-***
+## OVERVIEW (i.e. WHAT IS THIS?)  
 Battle Arena is an mIRC game created by James “Iyouboushi” of irc.esper.net. In this game you create a character to kill monsters and bosses to gain orbs and new weapons/skills/techniques. It's similar to Devil May Cry, as that's really the inspiration, but it includes more than just DMC monsters/bosses/weapons/items. The whole purpose was to make an mIRC game that is completely automated in terms of the battle system.  
   
 In Battle Arena players join the battle when the bot announces an open battle. After a few minutes, it will generate monsters/bosses and have them join the battle and the battle will start. When it’s a monster’s or boss’ turn, they will automatically do their things. When it’s the player’s turn, there’s a few commands you can do (attack with a weapon, attack with a technique, do a skill, use an item). If the player idles for too long the bot will force their turn and skip over them. This is done so that someone can’t disappear for an hour and cause the battle to drag on forever.  
