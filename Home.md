@@ -7,4 +7,3 @@ You may have noticed that there is a !help command built into the bot, but this 
 This wiki is written for the beta version 4.1_091220.
   
 [[[Click here for a list of topics|battle-arena-topics]]]
-***
