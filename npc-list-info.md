@@ -1,34 +1,30 @@
-***
-### Full NPC list as of September 2020
-***
-
-[[[Aerith Gainsborough|AerithGainsborough-npc]]] | [[[Adam Jensen|AdamJensen-npc]]] | [[[Albus|Albus-npc]]] | [[[Alucard|Alucard-npc]]]  
-[[[Artea|Artea-npc]]] | [[[Arucard|Arucard-npc]]] | [[[Ash Williams|AshWilliams-npc]]] | [[[Barret Wallace|BarretWallace-npc]]]  
-[[[Bayonetta|Bayonetta-npc]]] | [[[BloodRayne|Rayne-npc]]] | [[[Captain Jack Sparrow|JackSparrow-npc]]] | [[[chaos|chaos-npc]]]  
-[[[Chun-Li|Chun-Li-npc]]] | [[[Cid Highwind|CidHighwind-npc]]] | [[[Cloud Strife|CloudStrife-npc]]] | [[[Crow T. Robot|Crow-npc]]]  
-[[[Cryptkeeper|Cryptkeeper-npc]]] | [[[Curry Man|CurryMan-npc]]] | [[[Dante|Dante-npc]]] | [[[Darkwing Duck|DarkwingDuck-npc]]]  
-[[[Dart Feld|DartFeld-npc]]] | [[[Deadpool|Deadpool-npc]]] | [[[Dekar|Dekar-npc]]] | [[[Donatello|Donatello-npc]]]  
-[[[Dovahkiin|Dovakiin-npc]]] | [[[Fi|Fi-npc]]] | [[[French Taunter|FrenchTaunter-npc]]]  
-[[[Frog|Frog-npc]]] | [[[Gaignun Kukai Jr. (Rubedo)|Rubedo-npc]]] | [[[Genryuusai Shigekuni Yamamoto|GenryuusaiYamamoto-npc]]] | [[[Gladiolus Amicitia|GladiolusAmicitia-npc]]]  
-[[[Guy|Guy-npc]]] | [[[Guybrush Threepwood|Guybrush-npc]]] | [[[Harry Dresden|HarryDresden-npc]]] | [[[Hrist|Hrist-npc]]] | [[[Ichigo Kurosaki|IchigoKurosaki-npc]]]  
-[[[Ignis Scientia|IgnisScientia-npc]]] | [[[Indiana Jones|IndianaJones-npc]]] | [[[Iori Yagami|IoriYagami-npc]]]  
-[[[Jin Uzuki|JinUzuki-npc]]] | [[[John Cena|JohnCena-npc]]] | [[[Jotaro Kujo|JotaroKujo-npc]]] | [[[Judge Dredd|JudgeDredd-npc]]]  
-[[[Juliet Starling|JulietStarling-npc]]] | [[[Julius Belmont|JuliusBelmont-npc]]] | [[[Kaien Shiba|KaienShiba-npc]]] | [[[Kain Highwind|KainHighwind-npc]]]  
-[[[Kaylona|Kaylona-npc]]] | [[[Ken Masters|KenMasters-npc]]] | [[[KOS-MOS|KOS-MOS-npc]]] | [[[Koumouri Kuroko|KoumouriKuroko-npc]]]  
-[[[Ky Kiske|KyKiske-npc]]] | [[[Laguna Loire|LagunaLoire-npc]]] | [[[Lara Croft|LaraCroft-npc]]] | [[[Lenneth|Lenneth-npc]]]  
-[[[Leonardo|Leonardo-npc]]] | [[[Lightning|Lightning-npc]]] | [[[Link|Link-npc]]] | [[[Maat|Maat-npc]]]  
-[[[Magus|Magus-npc]]] | [[[Maria Renard|MariaRenard-npc]]] | [[[Mario|Mario-npc]]] | [[[Maxim|Maxim-npc]]]  
-[[[Mega Man|MegaMan-npc]]] | [[[Mega Man X|MegaManX-npc]]] | [[[Michelangelo|Michelangelo-npc]]] | [[[Midna|Midna-npc]]]  
-[[[Mr. Satan|MrSatan-npc]]] | [[[Misaomaru 'Don' Kanonji|DonKanonji-npc]]] | [[[Noctis Lucis Caelum|NoctisLucisCaelum-npc]]]  
-[[[Orihime Inoue|OrihimeInoue-npc]]] | [[[Orphen|Orphen-npc]]] | [[[Pac-Man|Pac-Man-npc]]] | [[[Prishe|Prishe-npc]]]  
-[[[Prompto Argentum|PromptoArgentum-npc]]] | [[[Raphael|Raphael-npc]]] | [[[Rare Akuma|RareAkuma-npc]]] | [[[Richter Belmont|RichterBelmont-npc]]]  
-[[[Robocop|Robocop-npc]]] | [[[The Rock|TheRock-npc]]] | [[[Rose|Rose-npc]]] | [[[Rukia Kuchiki|RukiaKuchiki-npc]]] | [[[Ryu|Ryu-npc]]]  
-[[[Ryudo|Ryudo-npc]]] | [[[Samus Aran|SamusAran-npc]]] | [[[Selan|Selan-npc]]] | [[[Shanoa|Shanoa-npc]]]  
-[[[Shantotto|Shantotto-npc]]] | [[[Simon Belmont|SimonBelmont-npc]]] | [[[Sol Badguy|SolBadguy-npc]]] | [[[Solid Snake|SolidSnake-npc]]]  
-[[[Soma Cruz|SomaCruz-npc]]] | [[[Son Goku|SonGoku-npc]]] | [[[Squall Leonhart|SquallLionheart-npc]]] | [[[Sui-Feng|Sui-Feng-npc]]]  
-[[[Terry Bogard|TerryBogard-npc]]] | [[[Tia|Tia-npc]]] | [[[Tifa Lockhart|TifaLockhart-npc]]] | [[[Tom Servo|TomServo-npc]]]  
-[[[Urahara Kisuke|UraharaKisuke-npc]]] | [[[Vash the Stampede|Vash-npc]]] | [[[Vejitto|Vejitto-npc]]] | [[[Vyse|Vyse-npc]]]  
-[[[Wandering Bard|WanderingBard-npc]]] | [[[Yoko Belnades|YokoBelnades-npc]]] | [[[Yoruichi Shihouin|YoruichiShihouin-npc]]] | [[[Yuushirou Shihouin|YuushirouShihouin-npc]]]  
-[[[Zangetsu|Zangetsu-npc]]] | [[[Zero|Zero-npc]]]  
-  
-[[[Back to top|npc-list-info]]]
+This is not the full list of NPCs. A future update will remove a few and add some more.  
+| NPC Name |  |  |  |
+|:---------- |:---------- |:---------- |:---------- |
+| Aerith Gainsborough | Adam Jensen | Albus | Alucard (Castlevania) |
+| Alucard (Hellsing) | Artea | Ash Williams | Barret Wallace |
+| Bayonetta | chaos | Chun-Li | Cid Highwind |
+| Cloud Strife | Crow T. Robot | Cryptkeeper | Dante |
+| Darkwing Duck | Dart Feld | Deadpool | Dekar |
+| Donatello | Dovahkiin | Fi | French Taunter |
+| Frog | Genryuusai Shigekuni Yamamoto | Gladiolus Amicitia | Guy |
+| Guybrush Threepwood | Harry Dresden | Hrist | Ichigo Kurosaki |
+| Ignis Scientia | Indiana Jones | Iori Yagami | Jack Sparrow |
+| Jin Uzuki | Jotaro Kujo | Judge Dredd | Juliet Starling |
+| Julius Belmont | Kaien Shiba | Kain Highwind | Kaylona |
+| Ken Masters | KOS-MOS | Koumouri Kuroko | Ky Kiske |
+| Laguna Loire | Lara Croft | Lenneth | Leonardo |
+| Lightning | Link | Maat | Magus |
+| Maria Renard | Mario | Maxim | Mega Man |
+| Mega Man X | Michelangelo | Midna | Mr. Satan |
+| Misaomaru 'Don' Kanonji | Noctis Lucis Caelum | Orihime Inoue | Orphen |
+| Pac-Man | Prishe | Prompto Argentum | Raphael |
+| Rare Akuma | Rayne | Richter Belmont | Robocop |
+| Rose | Rubedo | Rukia Kuchiki | Ryu |
+| Ryudo | Samus Aran | Selan | Shanoa |
+| Shantotto | Simon Belmont | Sol Badguy | Solid Snake |
+| Soma Cruz | Son Goku | Squall Leonhart | Sui-Feng |
+| Terry Bogard | Tia | Tifa Lockhart | Tom Servo |
+| Urahara Kisuke | Vash the Stampede | Vejitto | Vyse |
+| Wandering Bard | Yoko Belnades | Yoruichi Shihouin | Yuushirou Shihouin |
+| Zangetsu | Zero |
