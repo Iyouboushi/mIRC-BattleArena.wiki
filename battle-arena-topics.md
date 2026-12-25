@@ -1,17 +1,3 @@
-## Table of Contents  
-[[[Getting Started|battle-arena-topics#getting-started]]]  
-[[[Shopping & Special NPC Info|battle-arena-topics#shopping--special-npc-info]]]  
-[[[Battle Info|battle-arena-topics#battle-info]]]  
-[[[Player Inventory Items|battle-arena-topics#player-inventory-items]]]  
-[[[Player Enhancements|battle-arena-topics#player-enhancements]]]  
-[[[Crafting & Chests|battle-arena-topics#crafting--chests]]]  
-[[[Style Info|battle-arena-topics#style-info]]]  
-[[[Auction House & Garden Info|battle-arena-topics#auction-house--garden-info]]]  
-[[[Lists|battle-arena-topics#lists]]]  
-[[[Other Game Modes & Info|battle-arena-topics#other-games--info]]]  
-[[[Admin Guides|battle-arena-topics#admin-guides]]]  
-[[[Templates|battle-arena-topics#templates]]]  
-[[[Technical Information|battle-arena-topics#technical-information]]]  
 ## Getting Started  
 [[Overview|overview]] (i.e. WHAT IS BATTLE ARENA?)  
 [[Starting Out And Character Commands|starting-out]] (i.e. how do I join and what do I do?)  
