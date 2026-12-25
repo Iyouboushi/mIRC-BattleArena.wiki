@@ -79,6 +79,4 @@
 [[.lst Files|lst-files]]  
 [[Detailed Look at new_chr.char|new-char]]  
 [[Known Bugs|known-bugs]]  
-[[Bot Versions|versions]]  
-
-[[[Back to top|battle-arena-topics#table-of-contents]]]
+[[Bot Versions|versions]]
